@@ -1,0 +1,947 @@
+{
+  "models": [
+    {
+      "id": "qwen3-asr-0.6b-int8",
+      "name": "Qwen3-ASR 0.6B",
+      "kind": "asr",
+      "engine": "sherpa-onnx",
+      "group": null,
+      "providedBySystem": false,
+      "runsInCloud": false,
+      "namedPaths": {
+        "conv_frontend": "sherpa-onnx-qwen3-asr-0.6B-int8-2026-03-25/conv_frontend.onnx",
+        "encoder": "sherpa-onnx-qwen3-asr-0.6B-int8-2026-03-25/encoder.int8.onnx",
+        "decoder": "sherpa-onnx-qwen3-asr-0.6B-int8-2026-03-25/decoder.int8.onnx",
+        "tokenizer": "sherpa-onnx-qwen3-asr-0.6B-int8-2026-03-25/tokenizer"
+      },
+      "engineSettings": {
+        "family": "qwen3-asr",
+        "sampleRateHz": 16000,
+        "featureDim": 80,
+        "maxAudioSecs": 20,
+        "languageMixing": "mixed",
+        "audioTokensPerSec": 13,
+        "promptTokens": 15,
+        "maxNewTokens": 256,
+        "maxTotalLen": 1024,
+        "temperature": 0.000001,
+        "topP": 0.8,
+        "seed": 42,
+        "supportsHotwords": "false",
+        "languageName.zh": "Chinese",
+        "languageName.en": "English",
+        "languageName.yue": "Cantonese",
+        "languageName.ar": "Arabic",
+        "languageName.de": "German",
+        "languageName.fr": "French",
+        "languageName.es": "Spanish",
+        "languageName.pt": "Portuguese",
+        "languageName.id": "Indonesian",
+        "languageName.it": "Italian",
+        "languageName.ko": "Korean",
+        "languageName.ru": "Russian",
+        "languageName.th": "Thai",
+        "languageName.vi": "Vietnamese",
+        "languageName.ja": "Japanese",
+        "languageName.tr": "Turkish",
+        "languageName.hi": "Hindi",
+        "languageName.ms": "Malay",
+        "languageName.nl": "Dutch",
+        "languageName.sv": "Swedish",
+        "languageName.da": "Danish",
+        "languageName.fi": "Finnish",
+        "languageName.pl": "Polish",
+        "languageName.cs": "Czech",
+        "languageName.fil": "Filipino",
+        "languageName.fa": "Persian",
+        "languageName.el": "Greek",
+        "languageName.hu": "Hungarian",
+        "languageName.mk": "Macedonian",
+        "languageName.ro": "Romanian"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64",
+        "ios-arm64",
+        "android-arm64"
+      ],
+      "languages": [
+        "zh", "en", "yue", "ar", "de", "fr", "es", "pt", "id", "it",
+        "ko", "ru", "th", "vi", "ja", "tr", "hi", "ms", "nl", "sv",
+        "da", "fi", "pl", "cs", "fil", "fa", "el", "hu", "mk", "ro"
+      ],
+      "files": [
+        {
+          "path": "sherpa-onnx-qwen3-asr-0.6B-int8-2026-03-25.tar.bz2",
+          "sizeBytes": 878702423,
+          "sha256": "393f8a14e2f5fb96746aaab342997a40641001fbd5bf9592a080a8329178ee96",
+          "downloadUrls": [
+            "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-qwen3-asr-0.6B-int8-2026-03-25.tar.bz2"
+          ],
+          "unpack": "tar.bz2"
+        }
+      ]
+    },
+    {
+      "id": "qwen3-asr-1.7b-q8-0",
+      "name": "Qwen3-ASR 1.7B",
+      "kind": "asr",
+      "engine": "llama-cpp",
+      "group": null,
+      "providedBySystem": false,
+      "runsInCloud": false,
+      "namedPaths": {
+        "model": "Qwen3-ASR-1.7B-Q8_0.gguf",
+        "mmproj": "mmproj-Qwen3-ASR-1.7B-Q8_0.gguf"
+      },
+      "engineSettings": {
+        "sampleRateHz": 16000,
+        "maxAudioSecs": 30,
+        "languageMixing": "mixed",
+        "audioTokensPerSec": 13,
+        "promptTokens": 32,
+        "contextLength": 4096,
+        "batchSize": 2048,
+        "maxNewTokens": 512,
+        "temperature": 0.000001,
+        "seed": 42,
+        "gpuLayers": 999,
+        "supportsHotwords": "false",
+        "languageName.zh": "Chinese",
+        "languageName.en": "English",
+        "languageName.yue": "Cantonese",
+        "languageName.ar": "Arabic",
+        "languageName.de": "German",
+        "languageName.fr": "French",
+        "languageName.es": "Spanish",
+        "languageName.pt": "Portuguese",
+        "languageName.id": "Indonesian",
+        "languageName.it": "Italian",
+        "languageName.ko": "Korean",
+        "languageName.ru": "Russian",
+        "languageName.th": "Thai",
+        "languageName.vi": "Vietnamese",
+        "languageName.ja": "Japanese",
+        "languageName.tr": "Turkish",
+        "languageName.hi": "Hindi",
+        "languageName.ms": "Malay",
+        "languageName.nl": "Dutch",
+        "languageName.sv": "Swedish",
+        "languageName.da": "Danish",
+        "languageName.fi": "Finnish",
+        "languageName.pl": "Polish",
+        "languageName.cs": "Czech",
+        "languageName.fil": "Filipino",
+        "languageName.fa": "Persian",
+        "languageName.el": "Greek",
+        "languageName.hu": "Hungarian",
+        "languageName.mk": "Macedonian",
+        "languageName.ro": "Romanian"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64"
+      ],
+      "languages": [
+        "zh", "en", "yue", "ar", "de", "fr", "es", "pt", "id", "it",
+        "ko", "ru", "th", "vi", "ja", "tr", "hi", "ms", "nl", "sv",
+        "da", "fi", "pl", "cs", "fil", "fa", "el", "hu", "mk", "ro"
+      ],
+      "files": [
+        {
+          "path": "Qwen3-ASR-1.7B-Q8_0.gguf",
+          "sizeBytes": 2165034944,
+          "sha256": "58e22d0532d4eacaf034cfac17a6fed159f37c41390c710186783be439d1fc57",
+          "downloadUrls": [
+            "https://huggingface.co/ggml-org/Qwen3-ASR-1.7B-GGUF/resolve/36a678687ba7d07a74ca70ccb0e36902e005fb80/Qwen3-ASR-1.7B-Q8_0.gguf"
+          ],
+          "unpack": null
+        },
+        {
+          "path": "mmproj-Qwen3-ASR-1.7B-Q8_0.gguf",
+          "sizeBytes": 355709344,
+          "sha256": "46c1d533af3f354ceb37ce855dbceff7da7fa7cf1e6a523df3b13440bd164c0d",
+          "downloadUrls": [
+            "https://huggingface.co/ggml-org/Qwen3-ASR-1.7B-GGUF/resolve/36a678687ba7d07a74ca70ccb0e36902e005fb80/mmproj-Qwen3-ASR-1.7B-Q8_0.gguf"
+          ],
+          "unpack": null
+        }
+      ]
+    },
+    {
+      "id": "sense-voice-small-int8",
+      "name": "SenseVoice Small",
+      "kind": "asr",
+      "engine": "sherpa-onnx",
+      "group": null,
+      "providedBySystem": false,
+      "runsInCloud": false,
+      "namedPaths": {
+        "model": "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17/model.int8.onnx",
+        "tokens": "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17/tokens.txt"
+      },
+      "engineSettings": {
+        "family": "sense-voice",
+        "sampleRateHz": 16000,
+        "maxAudioSecs": 30,
+        "languageMixing": "auto-detect-one",
+        "useItn": "true",
+        "supportsHotwords": "false"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64",
+        "ios-arm64",
+        "android-arm64"
+      ],
+      "languages": [
+        "zh", "en", "ja", "ko", "yue"
+      ],
+      "files": [
+        {
+          "path": "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2",
+          "sizeBytes": 163002883,
+          "sha256": "7d1efa2138a65b0b488df37f8b89e3d91a60676e416f515b952358d83dfd347e",
+          "downloadUrls": [
+            "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2"
+          ],
+          "unpack": "tar.bz2"
+        }
+      ]
+    },
+    {
+      "id": "whisper-large-v3-turbo-int8",
+      "name": "Whisper Large v3 Turbo",
+      "kind": "asr",
+      "engine": "sherpa-onnx",
+      "group": null,
+      "providedBySystem": false,
+      "runsInCloud": false,
+      "namedPaths": {
+        "encoder": "sherpa-onnx-whisper-turbo/turbo-encoder.int8.onnx",
+        "decoder": "sherpa-onnx-whisper-turbo/turbo-decoder.int8.onnx",
+        "tokens": "sherpa-onnx-whisper-turbo/turbo-tokens.txt"
+      },
+      "engineSettings": {
+        "family": "whisper",
+        "sampleRateHz": 16000,
+        "maxAudioSecs": 30,
+        "languageMixing": "auto-detect-one",
+        "tailPaddings": 300,
+        "supportsHotwords": "false"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64",
+        "ios-arm64",
+        "android-arm64"
+      ],
+      "languages": [
+        "en", "zh", "de", "es", "ru", "ko", "fr", "ja", "pt", "tr",
+        "pl", "ca", "nl", "ar", "sv", "it", "id", "hi", "fi", "vi",
+        "he", "uk", "el", "ms", "cs", "ro", "da", "hu", "ta", "no",
+        "th", "ur", "hr", "bg", "lt", "la", "mi", "ml", "cy", "sk",
+        "te", "fa", "lv", "bn", "sr", "az", "sl", "kn", "et", "mk",
+        "br", "eu", "is", "hy", "ne", "mn", "bs", "kk", "sq", "sw",
+        "gl", "mr", "pa", "si", "km", "sn", "yo", "so", "af", "oc",
+        "ka", "be", "tg", "sd", "gu", "am", "yi", "lo", "uz", "fo",
+        "ht", "ps", "tk", "nn", "mt", "sa", "lb", "my", "bo", "fil",
+        "mg", "as", "tt", "haw", "ln", "ha", "ba", "jv", "su", "yue"
+      ],
+      "files": [
+        {
+          "path": "sherpa-onnx-whisper-turbo.tar.bz2",
+          "sizeBytes": 563790207,
+          "sha256": "b11acbbcd660b44a8e0df33724feb5aaa709cf65668f2823d59f656312544f22",
+          "downloadUrls": [
+            "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-turbo.tar.bz2"
+          ],
+          "unpack": "tar.bz2"
+        }
+      ]
+    },
+    {
+      "id": "whisper-small-int8",
+      "name": "Whisper Small",
+      "kind": "asr",
+      "engine": "sherpa-onnx",
+      "group": null,
+      "providedBySystem": false,
+      "runsInCloud": false,
+      "namedPaths": {
+        "encoder": "sherpa-onnx-whisper-small/small-encoder.int8.onnx",
+        "decoder": "sherpa-onnx-whisper-small/small-decoder.int8.onnx",
+        "tokens": "sherpa-onnx-whisper-small/small-tokens.txt"
+      },
+      "engineSettings": {
+        "family": "whisper",
+        "sampleRateHz": 16000,
+        "maxAudioSecs": 30,
+        "languageMixing": "auto-detect-one",
+        "tailPaddings": 300,
+        "supportsHotwords": "false"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64",
+        "ios-arm64",
+        "android-arm64"
+      ],
+      "languages": [
+        "en", "zh", "de", "es", "ru", "ko", "fr", "ja", "pt", "tr",
+        "pl", "ca", "nl", "ar", "sv", "it", "id", "hi", "fi", "vi",
+        "he", "uk", "el", "ms", "cs", "ro", "da", "hu", "ta", "no",
+        "th", "ur", "hr", "bg", "lt", "la", "mi", "ml", "cy", "sk",
+        "te", "fa", "lv", "bn", "sr", "az", "sl", "kn", "et", "mk",
+        "br", "eu", "is", "hy", "ne", "mn", "bs", "kk", "sq", "sw",
+        "gl", "mr", "pa", "si", "km", "sn", "yo", "so", "af", "oc",
+        "ka", "be", "tg", "sd", "gu", "am", "yi", "lo", "uz", "fo",
+        "ht", "ps", "tk", "nn", "mt", "sa", "lb", "my", "bo", "fil",
+        "mg", "as", "tt", "haw", "ln", "ha", "ba", "jv", "su"
+      ],
+      "files": [
+        {
+          "path": "sherpa-onnx-whisper-small.tar.bz2",
+          "sizeBytes": 639387718,
+          "sha256": "486a46afbb7ba798507190ffe02fea2dd726049af212e774537efac6afb210a6",
+          "downloadUrls": [
+            "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2"
+          ],
+          "unpack": "tar.bz2"
+        }
+      ]
+    },
+    {
+      "id": "parakeet-tdt-0.6b-v2-int8",
+      "name": "Parakeet TDT v2",
+      "kind": "asr",
+      "engine": "sherpa-onnx",
+      "group": null,
+      "providedBySystem": false,
+      "runsInCloud": false,
+      "namedPaths": {
+        "encoder": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/encoder.int8.onnx",
+        "decoder": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/decoder.int8.onnx",
+        "joiner": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/joiner.int8.onnx",
+        "tokens": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/tokens.txt"
+      },
+      "engineSettings": {
+        "family": "nemo-transducer",
+        "sampleRateHz": 16000,
+        "maxAudioSecs": 20,
+        "languageMixing": "one",
+        "decodingMethod": "greedy_search",
+        "supportsHotwords": "false"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64",
+        "ios-arm64",
+        "android-arm64"
+      ],
+      "languages": [
+        "en"
+      ],
+      "files": [
+        {
+          "path": "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2",
+          "sizeBytes": 482440461,
+          "sha256": "6fc4426b54aa549a0019b8a75b8dea59164e71790a37ac56a045ad57f915f714",
+          "downloadUrls": [
+            "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2"
+          ],
+          "unpack": "tar.bz2"
+        }
+      ]
+    },
+    {
+      "id": "system-speech",
+      "name": "System Speech Recognition",
+      "kind": "asr",
+      "engine": "system-speech",
+      "group": null,
+      "providedBySystem": true,
+      "runsInCloud": false,
+      "namedPaths": {},
+      "engineSettings": {
+        "sampleRateHz": 16000,
+        "languageMixing": "first-only",
+        "supportsHotwords": "false",
+        "supportsStreaming": "true",
+        "locale.de-AT": "de_AT",
+        "locale.de-CH": "de_CH",
+        "locale.de-DE": "de_DE",
+        "locale.en-AU": "en_AU",
+        "locale.en-CA": "en_CA",
+        "locale.en-GB": "en_GB",
+        "locale.en-IE": "en_IE",
+        "locale.en-IN": "en_IN",
+        "locale.en-NZ": "en_NZ",
+        "locale.en-SG": "en_SG",
+        "locale.en-US": "en_US",
+        "locale.en-ZA": "en_ZA",
+        "locale.es-CL": "es_CL",
+        "locale.es-ES": "es_ES",
+        "locale.es-MX": "es_MX",
+        "locale.es-US": "es_US",
+        "locale.fr-BE": "fr_BE",
+        "locale.fr-CA": "fr_CA",
+        "locale.fr-CH": "fr_CH",
+        "locale.fr-FR": "fr_FR",
+        "locale.it-CH": "it_CH",
+        "locale.it-IT": "it_IT",
+        "locale.ja-JP": "ja_JP",
+        "locale.ko-KR": "ko_KR",
+        "locale.pt-BR": "pt_BR",
+        "locale.pt-PT": "pt_PT",
+        "locale.yue-CN": "yue_CN",
+        "locale.zh-CN": "zh_CN",
+        "locale.zh-HK": "zh_HK",
+        "locale.zh-TW": "zh_TW",
+        "locale.yue-HK": "zh_HK",
+        "locale.yue-Hans": "yue_CN",
+        "locale.yue-Hant": "zh_HK",
+        "locale.yue-Hant-HK": "zh_HK",
+        "locale.zh-Hans": "zh_CN",
+        "locale.zh-Hant": "zh_TW",
+        "locale.zh-Hant-HK": "zh_HK",
+        "locale.zh-Hant-TW": "zh_TW",
+        "locale.de": "de_DE",
+        "locale.en": "en_US",
+        "locale.es": "es_ES",
+        "locale.fr": "fr_FR",
+        "locale.it": "it_IT",
+        "locale.ja": "ja_JP",
+        "locale.ko": "ko_KR",
+        "locale.pt": "pt_BR",
+        "locale.yue": "zh_HK",
+        "locale.zh": "zh_CN"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64"
+      ],
+      "languages": [
+        "de-AT", "de-CH", "de-DE",
+        "en-AU", "en-CA", "en-GB", "en-IE", "en-IN", "en-NZ", "en-SG", "en-US", "en-ZA",
+        "es-CL", "es-ES", "es-MX", "es-US",
+        "fr-BE", "fr-CA", "fr-CH", "fr-FR",
+        "it-CH", "it-IT",
+        "ja-JP",
+        "ko-KR",
+        "pt-BR", "pt-PT",
+        "yue-CN",
+        "zh-CN", "zh-HK", "zh-TW"
+      ],
+      "files": []
+    },
+    {
+      "id": "hy-mt2-1.8b-q4-k-m",
+      "name": "Hy-MT2 1.8B (Q4_K_M)",
+      "kind": "llm",
+      "engine": "llama-cpp",
+      "group": null,
+      "license": "Apache-2.0",
+      "capabilities": ["translate"],
+      "recommendedFor": ["translate"],
+      "providedBySystem": false,
+      "runsInCloud": false,
+      "namedPaths": {
+        "model": "Hy-MT2-1.8B-Q4_K_M.gguf"
+      },
+      "engineSettings": {
+        "family": "hy-mt2",
+        "contextLength": 2048,
+        "batchSize": 512,
+        "maxNewTokens": 512,
+        "gpuLayers": 999,
+        "temperature": 0.7,
+        "topP": 0.6,
+        "topK": 20,
+        "repetitionPenalty": 1.05,
+        "presencePenalty": 0.0,
+        "seed": 42,
+        "languageName.zh": "Chinese",
+        "languageName.en": "English",
+        "languageName.fr": "French",
+        "languageName.pt": "Portuguese",
+        "languageName.es": "Spanish",
+        "languageName.ja": "Japanese",
+        "languageName.tr": "Turkish",
+        "languageName.ru": "Russian",
+        "languageName.ar": "Arabic",
+        "languageName.ko": "Korean",
+        "languageName.th": "Thai",
+        "languageName.it": "Italian",
+        "languageName.de": "German",
+        "languageName.vi": "Vietnamese",
+        "languageName.ms": "Malay",
+        "languageName.id": "Indonesian",
+        "languageName.fil": "Filipino",
+        "languageName.hi": "Hindi",
+        "languageName.zh-Hant": "Traditional Chinese",
+        "languageName.pl": "Polish",
+        "languageName.cs": "Czech",
+        "languageName.nl": "Dutch",
+        "languageName.km": "Khmer",
+        "languageName.my": "Burmese",
+        "languageName.fa": "Persian",
+        "languageName.gu": "Gujarati",
+        "languageName.ur": "Urdu",
+        "languageName.te": "Telugu",
+        "languageName.mr": "Marathi",
+        "languageName.he": "Hebrew",
+        "languageName.bn": "Bengali",
+        "languageName.ta": "Tamil",
+        "languageName.uk": "Ukrainian",
+        "languageName.bo": "Tibetan",
+        "languageName.kk": "Kazakh",
+        "languageName.mn": "Mongolian",
+        "languageName.ug": "Uyghur",
+        "languageName.yue": "Cantonese"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64"
+      ],
+      "languages": [
+        "zh", "en", "fr", "pt", "es", "ja", "tr", "ru", "ar", "ko",
+        "th", "it", "de", "vi", "ms", "id", "fil", "hi", "zh-Hant", "pl",
+        "cs", "nl", "km", "my", "fa", "gu", "ur", "te", "mr", "he",
+        "bn", "ta", "uk", "bo", "kk", "mn", "ug", "yue"
+      ],
+      "files": [
+        {
+          "path": "Hy-MT2-1.8B-Q4_K_M.gguf",
+          "sizeBytes": 1133080448,
+          "sha256": "dc5f44fcf1fa496ee7ad725982c0c8c553a4de00259b53af84c4b89fb0c06699",
+          "downloadUrls": [
+            "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/a0c709d9fac510f2c807aa3af52872340dc37a4a/Hy-MT2-1.8B-Q4_K_M.gguf"
+          ],
+          "unpack": null
+        }
+      ]
+    },
+    {
+      "id": "hy-mt2-1.8b-q8-0",
+      "name": "Hy-MT2 1.8B (Q8_0)",
+      "kind": "llm",
+      "engine": "llama-cpp",
+      "group": null,
+      "license": "Apache-2.0",
+      "capabilities": ["translate"],
+      "recommendedFor": [],
+      "providedBySystem": false,
+      "runsInCloud": false,
+      "namedPaths": {
+        "model": "Hy-MT2-1.8B-Q8_0.gguf"
+      },
+      "engineSettings": {
+        "family": "hy-mt2",
+        "contextLength": 2048,
+        "batchSize": 512,
+        "maxNewTokens": 512,
+        "gpuLayers": 999,
+        "temperature": 0.7,
+        "topP": 0.6,
+        "topK": 20,
+        "repetitionPenalty": 1.05,
+        "presencePenalty": 0.0,
+        "seed": 42,
+        "languageName.zh": "Chinese",
+        "languageName.en": "English",
+        "languageName.fr": "French",
+        "languageName.pt": "Portuguese",
+        "languageName.es": "Spanish",
+        "languageName.ja": "Japanese",
+        "languageName.tr": "Turkish",
+        "languageName.ru": "Russian",
+        "languageName.ar": "Arabic",
+        "languageName.ko": "Korean",
+        "languageName.th": "Thai",
+        "languageName.it": "Italian",
+        "languageName.de": "German",
+        "languageName.vi": "Vietnamese",
+        "languageName.ms": "Malay",
+        "languageName.id": "Indonesian",
+        "languageName.fil": "Filipino",
+        "languageName.hi": "Hindi",
+        "languageName.zh-Hant": "Traditional Chinese",
+        "languageName.pl": "Polish",
+        "languageName.cs": "Czech",
+        "languageName.nl": "Dutch",
+        "languageName.km": "Khmer",
+        "languageName.my": "Burmese",
+        "languageName.fa": "Persian",
+        "languageName.gu": "Gujarati",
+        "languageName.ur": "Urdu",
+        "languageName.te": "Telugu",
+        "languageName.mr": "Marathi",
+        "languageName.he": "Hebrew",
+        "languageName.bn": "Bengali",
+        "languageName.ta": "Tamil",
+        "languageName.uk": "Ukrainian",
+        "languageName.bo": "Tibetan",
+        "languageName.kk": "Kazakh",
+        "languageName.mn": "Mongolian",
+        "languageName.ug": "Uyghur",
+        "languageName.yue": "Cantonese"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64"
+      ],
+      "languages": [
+        "zh", "en", "fr", "pt", "es", "ja", "tr", "ru", "ar", "ko",
+        "th", "it", "de", "vi", "ms", "id", "fil", "hi", "zh-Hant", "pl",
+        "cs", "nl", "km", "my", "fa", "gu", "ur", "te", "mr", "he",
+        "bn", "ta", "uk", "bo", "kk", "mn", "ug", "yue"
+      ],
+      "files": [
+        {
+          "path": "Hy-MT2-1.8B-Q8_0.gguf",
+          "sizeBytes": 1908528192,
+          "sha256": "5c3fe0b1408a5ceb0143184ef247b11b579c525f4b02b060e6c851bb76fef1a4",
+          "downloadUrls": [
+            "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/a0c709d9fac510f2c807aa3af52872340dc37a4a/Hy-MT2-1.8B-Q8_0.gguf"
+          ],
+          "unpack": null
+        }
+      ]
+    },
+    {
+      "id": "qwen3.5-2b-q4-k-m",
+      "name": "Qwen3.5 2B (Q4_K_M)",
+      "kind": "llm",
+      "engine": "llama-cpp",
+      "group": null,
+      "license": "Apache-2.0",
+      "capabilities": ["correct", "translate", "ask"],
+      "recommendedFor": [],
+      "providedBySystem": false,
+      "runsInCloud": false,
+      "namedPaths": {
+        "model": "Qwen3.5-2B-Q4_K_M.gguf"
+      },
+      "engineSettings": {
+        "family": "qwen3.5",
+        "disableThinking": true,
+        "contextLength": 2048,
+        "batchSize": 512,
+        "maxNewTokens": 512,
+        "gpuLayers": 999,
+        "temperature": 0.7,
+        "topP": 0.8,
+        "topK": 20,
+        "repetitionPenalty": 1.0,
+        "presencePenalty": 1.5,
+        "seed": 42
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64"
+      ],
+      "languages": [],
+      "files": [
+        {
+          "path": "Qwen3.5-2B-Q4_K_M.gguf",
+          "sizeBytes": 1280835840,
+          "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+          "downloadUrls": [
+            "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/f6d5376be1edb4d416d56da11e5397a961aca8ae/Qwen3.5-2B-Q4_K_M.gguf"
+          ],
+          "unpack": null
+        }
+      ]
+    },
+    {
+      "id": "qwen3.5-4b-q4-k-m",
+      "name": "Qwen3.5 4B (Q4_K_M)",
+      "kind": "llm",
+      "engine": "llama-cpp",
+      "group": null,
+      "license": "Apache-2.0",
+      "capabilities": ["correct", "translate", "ask"],
+      "recommendedFor": ["correct"],
+      "providedBySystem": false,
+      "runsInCloud": false,
+      "namedPaths": {
+        "model": "Qwen3.5-4B-Q4_K_M.gguf"
+      },
+      "engineSettings": {
+        "family": "qwen3.5",
+        "disableThinking": true,
+        "contextLength": 2048,
+        "batchSize": 512,
+        "maxNewTokens": 512,
+        "gpuLayers": 999,
+        "temperature": 0.7,
+        "topP": 0.8,
+        "topK": 20,
+        "repetitionPenalty": 1.0,
+        "presencePenalty": 1.5,
+        "seed": 42
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64"
+      ],
+      "languages": [],
+      "files": [
+        {
+          "path": "Qwen3.5-4B-Q4_K_M.gguf",
+          "sizeBytes": 3032091584,
+          "sha256": "217002fa8008ef4fc6d548353a3aebef055a96e6ff8e0e2c0953ef8254a89c14",
+          "downloadUrls": [
+            "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/Qwen3.5-4B-Q4_K_M.gguf"
+          ],
+          "unpack": null
+        }
+      ]
+    },
+    {
+      "id": "system-llm",
+      "name": "System Language Model",
+      "kind": "llm",
+      "engine": "system-llm",
+      "group": null,
+      "capabilities": ["correct", "translate", "ask"],
+      "providedBySystem": true,
+      "runsInCloud": false,
+      "namedPaths": {},
+      "engineSettings": {},
+      "platforms": [
+        "macos-arm64",
+        "macos-x64"
+      ],
+      "languages": [],
+      "files": []
+    },
+    {
+      "id": "system-translate",
+      "name": "System Translation",
+      "kind": "llm",
+      "engine": "system-translate",
+      "group": null,
+      "capabilities": ["translate"],
+      "providedBySystem": true,
+      "runsInCloud": false,
+      "namedPaths": {},
+      "engineSettings": {},
+      "platforms": [
+        "macos-arm64",
+        "macos-x64"
+      ],
+      "languages": [],
+      "files": []
+    }
+  ],
+  "cloudAsrProviders": [
+    {
+      "id": "soniox",
+      "name": "Soniox",
+      "protocol": "token-stream-ws",
+      "secretKey": "cloud_asr.soniox.api_key",
+      "legacySecretKeys": [
+        "soniox.api_key"
+      ],
+      "legacyModels": [
+        {
+          "id": "soniox-stt-rt-v6",
+          "remoteModel": "stt-rt-v6",
+          "legacySecretKey": "soniox.api_key"
+        }
+      ],
+      "endpoint": "wss://stt-rt.soniox.com/transcribe-websocket",
+      "regions": [],
+      "presetModels": [
+        "stt-rt-v6"
+      ],
+      "engineSettings": {
+        "audioFormat": "pcm_s16le",
+        "sampleRateHz": 16000,
+        "maxAudioSecs": 18000,
+        "languageMixing": "mixed",
+        "supportsHotwords": "true",
+        "supportsPerSegmentLanguage": "true",
+        "maxContextChars": 8000,
+        "languageCode.fil": "tl"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64"
+      ],
+      "languages": [
+        "af", "sq", "ar", "az", "eu", "be", "bn", "bs", "bg", "ca",
+        "zh", "hr", "cs", "da", "nl", "en", "et", "fi", "fr", "gl",
+        "de", "el", "gu", "he", "hi", "hu", "id", "it", "ja", "kn",
+        "kk", "ko", "lv", "lt", "mk", "ms", "ml", "mr", "no", "fa",
+        "pl", "pt", "pa", "ro", "ru", "sr", "sk", "sl", "es", "sw",
+        "sv", "fil", "ta", "te", "th", "tr", "uk", "ur", "vi", "cy"
+      ]
+    },
+    {
+      "id": "deepgram",
+      "name": "Deepgram",
+      "protocol": "query-stream-ws",
+      "secretKey": "cloud_asr.deepgram.api_key",
+      "legacySecretKeys": [
+        "deepgram.api_key"
+      ],
+      "legacyModels": [
+        {
+          "id": "deepgram-nova-3",
+          "remoteModel": "nova-3",
+          "legacySecretKey": "deepgram.api_key"
+        }
+      ],
+      "endpoint": "wss://api.deepgram.com/v1/listen",
+      "regions": [],
+      "presetModels": [
+        "nova-3"
+      ],
+      "engineSettings": {
+        "audioFormat": "pcm_s16le",
+        "sampleRateHz": 16000,
+        "languageMixing": "mixed",
+        "supportsHotwords": "true",
+        "supportsPerSegmentLanguage": "true",
+        "smartFormat": "true",
+        "maxContextTerms": 100,
+        "maxContextChars": 400,
+        "languageCode.fil": "tl"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64"
+      ],
+      "languages": [
+        "en", "es", "fr", "de", "hi", "ru", "pt", "ja", "it", "nl",
+        "ko", "zh", "yue", "ar", "sv", "da", "no", "fi", "pl", "tr",
+        "uk", "id", "ms", "th", "vi", "cs", "el", "hu", "ro", "bg",
+        "ca", "et", "he", "hr", "lt", "lv", "sk", "sl", "fil"
+      ]
+    },
+    {
+      "id": "dashscope",
+      "name": "Alibaba DashScope",
+      "protocol": "task-duplex-ws",
+      "secretKey": "cloud_asr.dashscope.api_key",
+      "legacySecretKeys": [
+        "dashscope.api_key",
+        "dashscope.ap_southeast_1.api_key"
+      ],
+      "legacyModels": [
+        {
+          "id": "dashscope-qwen-audio-3.1-asr-flash-streaming",
+          "remoteModel": "qwen-audio-3.1-asr-flash-streaming",
+          "region": "cn-beijing",
+          "legacySecretKey": "dashscope.api_key"
+        },
+        {
+          "id": "dashscope-qwen-audio-3.1-asr-flash-streaming-ap-southeast-1",
+          "remoteModel": "qwen-audio-3.1-asr-flash-streaming",
+          "region": "ap-southeast-1",
+          "legacySecretKey": "dashscope.ap_southeast_1.api_key"
+        }
+      ],
+      "endpoint": null,
+      "regions": [
+        {
+          "id": "cn-beijing",
+          "name": "China (Beijing)",
+          "localizedNames": {
+            "en": "China (Beijing)",
+            "zh-CN": "中国（北京）",
+            "zh-TW": "中國（北京）"
+          },
+          "endpoint": "wss://dashscope.aliyuncs.com/api-ws/v1/inference",
+          "secretKey": "cloud_asr.dashscope.cn-beijing.api_key"
+        },
+        {
+          "id": "ap-southeast-1",
+          "name": "International (Singapore)",
+          "localizedNames": {
+            "en": "International (Singapore)",
+            "zh-CN": "国际（新加坡）",
+            "zh-TW": "國際（新加坡）"
+          },
+          "endpoint": "wss://dashscope-intl.aliyuncs.com/api-ws/v1/inference",
+          "secretKey": "cloud_asr.dashscope.ap-southeast-1.api_key"
+        }
+      ],
+      "presetModels": [
+        "qwen-audio-3.1-asr-flash-streaming"
+      ],
+      "engineSettings": {
+        "audioFormat": "pcm_s16le",
+        "sampleRateHz": 16000,
+        "languageMixing": "mixed",
+        "maxMixedLanguages": 4,
+        "supportsHotwords": "true",
+        "languageCode.fil": "tl"
+      },
+      "platforms": [
+        "macos-arm64",
+        "macos-x64",
+        "windows-x64",
+        "windows-arm64",
+        "linux-x64",
+        "linux-arm64"
+      ],
+      "languages": [
+        "zh", "en", "yue", "ja", "ko", "de", "fr", "es", "pt", "ru",
+        "ar", "it", "nl", "sv", "da", "fi", "pl", "cs", "tr", "hi",
+        "id", "ms", "th", "vi", "fil", "el", "hu", "ro", "fa", "mk"
+      ]
+    }
+  ]
+}

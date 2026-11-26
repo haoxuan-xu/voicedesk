@@ -1,0 +1,22 @@
+{
+  "correction": {
+    "timeoutMs": 15000,
+    "maxChangeRatio": 0.4,
+    "skipUnderChars": 4,
+    "maxChunkChars": 220
+  },
+  "mode": {
+    "timeoutMs": 15000,
+    "streamIdleTimeoutMs": 30000,
+    "streamMaxDurationMs": 120000,
+    "maxChunkChars": 220
+  },
+  "partial": {
+    "minIntervalMs": 100,
+    "pollIntervalMs": 50,
+    "aheadIntervalMs": 750
+  },
+  "continuation": {
+    "spaceWindowMs": 30000
+  }
+}

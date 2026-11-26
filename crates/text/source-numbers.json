@@ -1,0 +1,7 @@
+{
+  "dataFiles": [
+    "src/mark_data.rs",
+    "src/punctuation_data.rs",
+    "src/script_data.rs"
+  ]
+}

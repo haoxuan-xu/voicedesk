@@ -1,0 +1,261 @@
+{
+  "taskStarted": {
+    "header": {
+      "task_id": "3756efcf-8388-41c8-832a-9a70bf046f55",
+      "task_uuid": "69dc7ec7af9a40118edc548ac3f3d2b4",
+      "event": "task-started",
+      "attributes": {}
+    },
+    "payload": {}
+  },
+  "sentenceBegin": {
+    "header": {
+      "task_id": "3756efcf-8388-41c8-832a-9a70bf046f55",
+      "event": "result-generated",
+      "attributes": {}
+    },
+    "payload": {
+      "output": {
+        "sentence": {
+          "sentence_id": 1,
+          "begin_time": 0,
+          "end_time": null,
+          "text": "",
+          "channel_id": 0,
+          "sentence_end": false,
+          "sentence_begin": true,
+          "words": []
+        },
+        "text": "",
+        "request_id": "3756efcf-8388-41c8-832a-9a70bf046f55",
+        "output": {
+          "sentence": {
+            "sentence_id": 1,
+            "begin_time": 0,
+            "end_time": null,
+            "text": "",
+            "channel_id": 0,
+            "sentence_end": false,
+            "sentence_begin": true,
+            "words": []
+          },
+          "text": "",
+          "request_id": "3756efcf-8388-41c8-832a-9a70bf046f55"
+        }
+      }
+    }
+  },
+  "heartbeat": {
+    "header": {
+      "task_id": "eac269a3-a31d-417a-979d-51066926d8a6",
+      "event": "result-generated",
+      "attributes": {}
+    },
+    "payload": {
+      "output": {
+        "sentence": {
+          "sentence_id": 0,
+          "begin_time": 0,
+          "end_time": null,
+          "text": "",
+          "channel_id": 0,
+          "speaker_id": null,
+          "sentence_end": false,
+          "heartbeat": true,
+          "words": []
+        },
+        "text": "",
+        "request_id": "eac269a3-a31d-417a-979d-51066926d8a6",
+        "output": {
+          "sentence": {
+            "sentence_id": 0,
+            "begin_time": 0,
+            "end_time": null,
+            "text": "",
+            "channel_id": 0,
+            "speaker_id": null,
+            "sentence_end": false,
+            "heartbeat": true,
+            "words": []
+          },
+          "text": "",
+          "request_id": "eac269a3-a31d-417a-979d-51066926d8a6"
+        }
+      },
+      "usage": {
+        "duration": 2
+      }
+    }
+  },
+  "interimSentence": {
+    "header": {
+      "task_id": "3756efcf-8388-41c8-832a-9a70bf046f55",
+      "event": "result-generated",
+      "attributes": {}
+    },
+    "payload": {
+      "output": {
+        "sentence": {
+          "sentence_id": 1,
+          "begin_time": 0,
+          "end_time": null,
+          "text": "情感",
+          "channel_id": 0,
+          "sentence_end": false,
+          "words": [
+            {
+              "begin_time": 0,
+              "end_time": 320,
+              "text": "情感",
+              "punctuation": "",
+              "fixed": false,
+              "speaker_id": null
+            }
+          ]
+        },
+        "text": "情感",
+        "request_id": "3756efcf-8388-41c8-832a-9a70bf046f55",
+        "output": {
+          "sentence": {
+            "sentence_id": 1,
+            "begin_time": 0,
+            "end_time": null,
+            "text": "情感",
+            "channel_id": 0,
+            "sentence_end": false,
+            "words": [
+              {
+                "begin_time": 0,
+                "end_time": 320,
+                "text": "情感",
+                "punctuation": "",
+                "fixed": false,
+                "speaker_id": null
+              }
+            ]
+          },
+          "text": "情感",
+          "request_id": "3756efcf-8388-41c8-832a-9a70bf046f55"
+        }
+      }
+    }
+  },
+  "finalSentence": {
+    "header": {
+      "task_id": "3756efcf-8388-41c8-832a-9a70bf046f55",
+      "event": "result-generated",
+      "attributes": {}
+    },
+    "payload": {
+      "output": {
+        "sentence": {
+          "sentence_id": 1,
+          "begin_time": 160,
+          "end_time": 6360,
+          "text": "请把漆原项目的报告发给罗科，下周我们要上线悬枢系统。",
+          "channel_id": 0,
+          "sentence_end": true,
+          "words": [
+            { "begin_time": 160, "end_time": 600, "text": "请把", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 600, "end_time": 840, "text": "漆", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 840, "end_time": 1160, "text": "原", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 1160, "end_time": 1680, "text": "项目的", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 1680, "end_time": 2160, "text": "报告", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 2160, "end_time": 2600, "text": "发给", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 2600, "end_time": 2840, "text": "罗", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 2840, "end_time": 3480, "text": "科", "punctuation": "，", "fixed": true, "speaker_id": null },
+            { "begin_time": 3480, "end_time": 4000, "text": "下周", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 4000, "end_time": 4520, "text": "我们要", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 4520, "end_time": 5160, "text": "上线", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 5160, "end_time": 5440, "text": "悬", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 5440, "end_time": 5680, "text": "枢", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 5680, "end_time": 5900, "text": "系", "punctuation": "", "fixed": true, "speaker_id": null },
+            { "begin_time": 5900, "end_time": 6360, "text": "统", "punctuation": "。", "fixed": true, "speaker_id": null }
+          ],
+          "stash": {
+            "sentence_id": 2,
+            "text": "",
+            "begin_time": 6360,
+            "current_time": 6360,
+            "words": []
+          }
+        },
+        "text": "请把漆原项目的报告发给罗科，下周我们要上线悬枢系统。",
+        "request_id": "3756efcf-8388-41c8-832a-9a70bf046f55",
+        "output": {
+          "sentence": {
+            "sentence_id": 1,
+            "begin_time": 160,
+            "end_time": 6360,
+            "text": "请把漆原项目的报告发给罗科，下周我们要上线悬枢系统。",
+            "channel_id": 0,
+            "sentence_end": true,
+            "words": [
+              { "begin_time": 160, "end_time": 600, "text": "请把", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 600, "end_time": 840, "text": "漆", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 840, "end_time": 1160, "text": "原", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 1160, "end_time": 1680, "text": "项目的", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 1680, "end_time": 2160, "text": "报告", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 2160, "end_time": 2600, "text": "发给", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 2600, "end_time": 2840, "text": "罗", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 2840, "end_time": 3480, "text": "科", "punctuation": "，", "fixed": true, "speaker_id": null },
+              { "begin_time": 3480, "end_time": 4000, "text": "下周", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 4000, "end_time": 4520, "text": "我们要", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 4520, "end_time": 5160, "text": "上线", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 5160, "end_time": 5440, "text": "悬", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 5440, "end_time": 5680, "text": "枢", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 5680, "end_time": 5900, "text": "系", "punctuation": "", "fixed": true, "speaker_id": null },
+              { "begin_time": 5900, "end_time": 6360, "text": "统", "punctuation": "。", "fixed": true, "speaker_id": null }
+            ],
+            "stash": {
+              "sentence_id": 2,
+              "text": "",
+              "begin_time": 6360,
+              "current_time": 6360,
+              "words": []
+            }
+          },
+          "text": "请把漆原项目的报告发给罗科，下周我们要上线悬枢系统。",
+          "request_id": "3756efcf-8388-41c8-832a-9a70bf046f55"
+        },
+        "usage": {
+          "duration": 6,
+          "input_tokens": 80,
+          "output_tokens": 16,
+          "total_tokens": 96
+        }
+      },
+      "usage": {
+        "duration": 6,
+        "input_tokens": 80,
+        "output_tokens": 16,
+        "total_tokens": 96
+      }
+    }
+  },
+  "taskFinished": {
+    "header": {
+      "task_id": "3756efcf-8388-41c8-832a-9a70bf046f55",
+      "event": "task-finished",
+      "attributes": {}
+    },
+    "payload": {
+      "output": {},
+      "usage": {
+        "duration": 6,
+        "input_tokens": 80,
+        "output_tokens": 16,
+        "total_tokens": 96
+      }
+    }
+  },
+  "taskFailed": {
+    "header": {
+      "task_id": "9272a5a2-8df4-4f2d-af0e-e544c17f3e42",
+      "event": "task-failed",
+      "error_code": "UNSUPPORTED_FORMAT",
+      "error_message": "UNSUPPORTED_FORMAT"
+    },
+    "payload": {}
+  }
+}

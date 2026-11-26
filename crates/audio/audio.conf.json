@@ -1,0 +1,37 @@
+{
+  "voiceDetection": {
+    "speechThreshold": 0.5,
+    "silenceThreshold": 0.35,
+    "minLoudness": 0.0002,
+    "minSpeechMs": 60,
+    "minSilenceMs": 300,
+    "padMs": 450
+  },
+  "capture": {
+    "streamTimeoutMs": 2000,
+    "noSignalTimeoutMs": 3000,
+    "deviceSwitchPollMs": 10,
+    "reopenIntervalMs": 50,
+    "levelWindowMs": 50,
+    "maxRecordingMs": 600000
+  },
+  "resampling": {
+    "blockFrames": 1024,
+    "minSampleRateHz": 8000,
+    "maxSampleRateHz": 384000
+  },
+  "segmentation": {
+    "gapMs": 0,
+    "minPartFractionOfTarget": 0.5,
+    "quietWindowMs": 10,
+    "targetFractionOfMax": 0.5
+  },
+  "cues": {
+    "streamTimeoutMs": 1500,
+    "drainPadMs": 35,
+    "postStartGuardMs": 40
+  },
+  "encoding": {
+    "mp3BitrateKbps": 64
+  }
+}

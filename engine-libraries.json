@@ -1,0 +1,35 @@
+{
+  "sherpa-onnx": {
+    "lockedPackage": "sherpa-onnx-sys",
+    "version": "2.0.1",
+    "downloadBase": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.1",
+    "downloadTries": 5,
+    "retryPauseMs": 3000,
+    "archives": {
+      "aarch64-apple-darwin": {
+        "file": "sherpa-onnx-v2.0.1-osx-arm64-shared-lib.tar.bz2",
+        "sha256": "e2d57ad9c83803d6c48f259caa66e44879bd4c4724c61f0d51a277b411bffb1d"
+      },
+      "x86_64-apple-darwin": {
+        "file": "sherpa-onnx-v2.0.1-osx-x64-shared-lib.tar.bz2",
+        "sha256": "be9042971c5d1b14da76a960534d2a8cdb6f0e5e02f5e1dc8bddff8576359bdd"
+      },
+      "x86_64-pc-windows-msvc": {
+        "file": "sherpa-onnx-v2.0.1-win-x64-static-MT-Release-lib.tar.bz2",
+        "sha256": "23e7b986b197eda0bbc47ff3d7d5c87afd6ef2b9077214ba26b0f1ec52ef0e66"
+      },
+      "aarch64-pc-windows-msvc": {
+        "file": "sherpa-onnx-v2.0.1-win-arm64-static-MT-Release-lib.tar.bz2",
+        "sha256": "ef118817dcf0a585974159855ff8b2a0f4c8069a158766dfd92a5f702b0173be"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "file": "sherpa-onnx-v2.0.1-linux-x64-static-lib.tar.bz2",
+        "sha256": "55cfadf65ba50d0afc1a802b7a337942819e51c94a5b5a384def1978f7c70871"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "file": "sherpa-onnx-v2.0.1-linux-aarch64-static-lib.tar.bz2",
+        "sha256": "b6c6090e40fd18d6812f04fe21260602cd1223d7b5e83ad39dab87ad7c1c031d"
+      }
+    }
+  }
+}

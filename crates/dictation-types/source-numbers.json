@@ -1,0 +1,55 @@
+{
+  "dataFiles": ["src/language_data.rs"],
+  "facts": [
+    {
+      "file": "src/audio.rs",
+      "number": "1000",
+      "why": "milliseconds in a second"
+    },
+    {
+      "file": "src/audio.rs",
+      "number": "100",
+      "why": "maximum percentage on a 0 to 100 scale"
+    },
+    {
+      "file": "src/model.rs",
+      "number": "64",
+      "why": "length of a SHA-256 digest in hexadecimal"
+    },
+    {
+      "file": "src/mode.rs",
+      "number": "7",
+      "why": "number of prompt variables in the list next to it"
+    },
+    {
+      "file": "src/language.rs",
+      "number": "8",
+      "why": "longest subtag of a language tag in the standard"
+    },
+    {
+      "file": "src/language.rs",
+      "number": "4",
+      "why": "length of a script subtag in the standard"
+    },
+    {
+      "file": "src/language.rs",
+      "number": "3",
+      "why": "length of an extended language or numeric region subtag in the standard"
+    },
+    {
+      "file": "src/hotkey.rs",
+      "number": "24",
+      "why": "highest function key keyboards define"
+    },
+    {
+      "file": "src/cloud_asr.rs",
+      "number": "0xcbf29ce484222325",
+      "why": "FNV-1a 64-bit offset basis defined by the algorithm specification"
+    },
+    {
+      "file": "src/cloud_asr.rs",
+      "number": "0x100000001b3",
+      "why": "FNV-1a 64-bit prime defined by the algorithm specification"
+    }
+  ]
+}

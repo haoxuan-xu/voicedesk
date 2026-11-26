@@ -1,0 +1,17 @@
+{
+  "testFiles": [
+    "src/chunk_llm_tests.rs"
+  ],
+  "facts": [
+    {
+      "file": "src/dictation.rs",
+      "number": "1000",
+      "why": "milliseconds in a second"
+    },
+    {
+      "file": "src/recorder.rs",
+      "number": "1000",
+      "why": "milliseconds in a second"
+    }
+  ]
+}

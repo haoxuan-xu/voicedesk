@@ -1,0 +1,19 @@
+{
+  "facts": [
+    {
+      "file": "src/pcm.rs",
+      "number": "1000",
+      "why": "milliseconds in a second"
+    },
+    {
+      "file": "src/task_duplex_wire.rs",
+      "number": "16",
+      "why": "length of a 128-bit task identifier in bytes"
+    },
+    {
+      "file": "src/task_duplex_wire.rs",
+      "number": "5",
+      "why": "maximum regular hotword weight defined by the duplex task API"
+    }
+  ]
+}

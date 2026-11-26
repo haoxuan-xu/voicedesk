@@ -1,0 +1,2 @@
+"NSMicrophoneUsageDescription" = "So VoiceDeck can hear you. Speech becomes text on this computer and is never uploaded";
+"NSAudioCaptureUsageDescription" = "So VoiceDeck can hear audio playing on this computer. Speech becomes text on this computer and is never uploaded";

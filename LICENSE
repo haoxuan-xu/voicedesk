@@ -1,0 +1,69 @@
+# PORTFOLIO PROPRIETARY LICENSE
+
+## Version 1.0
+
+Copyright (c) 2026 Haoxuan Xu
+ALL RIGHTS RESERVED.
+
+This repository contains a sanitized portfolio snapshot of proprietary software,
+published solely for source-code inspection, technical architecture review, and
+recruitment or hiring assessment.
+
+### 1. Ownership
+
+All copyrights, intellectual property rights, source code, documentation,
+architecture, designs, and other original materials in this repository remain the
+exclusive property of Haoxuan Xu, except for third-party components explicitly
+identified under their own licenses.
+
+No ownership rights are transferred by making this repository publicly accessible.
+
+### 2. Limited Viewing Permission
+
+Visitors are permitted to access and view the source code in this repository
+solely for:
+
+- Personal technical review.
+- Portfolio evaluation.
+- Recruitment and hiring assessment.
+
+This is a limited, non-exclusive, non-transferable, revocable viewing permission,
+subject to applicable law and the terms governing the hosting platform.
+
+### 3. Restrictions
+
+Except for rights expressly granted by applicable law or the hosting platform's
+terms, you may NOT, without prior written permission from the copyright holder:
+
+- Copy, reproduce, or redistribute any portion of the source code.
+- Modify, adapt, or create derivative works.
+- Incorporate any portion of this repository into another project or product.
+- Publish, sublicense, sell, or otherwise distribute the source code.
+- Use the software or any portion of it for commercial, production, or business
+  purposes.
+
+### 4. No General Software License & No Contributions
+
+This repository is NOT an open-source project. Viewing or accessing this
+repository does not grant any general license to use, copy, modify, deploy, or
+commercially exploit the software.
+
+This repository is a read-only portfolio snapshot: issues, pull requests, and
+external contributions are not accepted, and no ongoing maintenance or support is
+promised.
+
+### 5. Third-Party Components
+
+Third-party libraries, dependencies, models, and other materials remain subject
+to their respective owners' licenses and copyright terms. Nothing in this license
+overrides applicable third-party licenses.
+
+### 6. No Warranty
+
+The materials in this repository are provided "AS IS" for inspection purposes
+only, without warranties or conditions of any kind, to the maximum extent
+permitted by applicable law.
+
+### 7. Reservation of Rights
+
+All rights not expressly granted herein are reserved by the copyright holder.

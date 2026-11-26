@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- One per app language: the system shows its own menu items and panels in one of these. -->
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>zh-Hans</string>
+		<string>zh-Hant</string>
+	</array>
+	<key>CFBundleAllowMixedLocalizations</key>
+	<true/>
+	<!-- Without it, the system ends the app as it asks for the microphone. The key has to be here
+	     for the system to ask at all; each language's words are in its InfoPlist.strings. -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>So VoiceDeck can hear you. Speech becomes text on this computer and is never uploaded</string>
+	<!-- Required on macOS 14.2+ to capture system audio; shown when the system asks for access. -->
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>So VoiceDeck can hear audio playing on this computer. Speech becomes text on this computer and is never uploaded</string>
+</dict>
+</plist>

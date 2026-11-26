@@ -1,0 +1,25 @@
+{
+  "dataFiles": ["src/keys_data.rs"],
+  "facts": [
+    {
+      "file": "src/insertion.rs",
+      "number": "20",
+      "why": "most UTF-16 code units macOS takes in one typed keyboard event"
+    },
+    {
+      "file": "src/keyboard.rs",
+      "number": "0x53415953",
+      "why": "a mark for the package's own keyboard events; any number no other program uses works"
+    },
+    {
+      "file": "src/keychain.rs",
+      "number": "25299",
+      "why": "macOS keychain status code errSecDuplicateItem"
+    },
+    {
+      "file": "src/keychain.rs",
+      "number": "25300",
+      "why": "macOS keychain status code errSecItemNotFound"
+    }
+  ]
+}

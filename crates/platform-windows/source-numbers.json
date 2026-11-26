@@ -1,0 +1,60 @@
+{
+  "dataFiles": ["src/clipboard_formats_data.rs", "src/keys_data.rs"],
+  "facts": [
+    {
+      "file": "src/hook_system.rs",
+      "number": "0x53415953",
+      "why": "a mark for the package's own menu-mask and injected keyboard events; any number no other program uses works"
+    },
+    {
+      "file": "src/hook_system.rs",
+      "number": "0x53415954",
+      "why": "a mark for the package's own hook liveness probe events; any number no other program uses works"
+    },
+    {
+      "file": "src/hook.rs",
+      "number": "16",
+      "why": "bit width of the low word in Windows MSLLHOOKSTRUCT.mouseData"
+    },
+    {
+      "file": "src/clipboard_win32.rs",
+      "number": "256",
+      "why": "maximum UTF-16 length of a Windows atom or registered clipboard format name including NUL"
+    },
+    {
+      "file": "src/permissions.rs",
+      "number": "3",
+      "why": "WinRT AppCapabilityAccessStatus::UserPromptRequired enumerator value"
+    },
+    {
+      "file": "src/permissions.rs",
+      "number": "4",
+      "why": "WinRT AppCapabilityAccessStatus::Allowed enumerator value"
+    },
+    {
+      "file": "src/permissions.rs",
+      "number": "32",
+      "why": "maximum error code returned by Win32 ShellExecuteW before values indicate success"
+    },
+    {
+      "file": "src/permissions_win32.rs",
+      "number": "0x7c353e2a46ee44e5af3d6ad3fc49bd22",
+      "why": "WinRT interface identifier IID_IAppCapabilityStatics"
+    },
+    {
+      "file": "src/credentials.rs",
+      "number": "2560",
+      "why": "Win32 CRED_MAX_CREDENTIAL_BLOB_SIZE maximum generic credential blob length in bytes"
+    },
+    {
+      "file": "src/credentials.rs",
+      "number": "32767",
+      "why": "Win32 CRED_MAX_GENERIC_TARGET_NAME_LENGTH maximum generic target name length in UTF-16 code units"
+    },
+    {
+      "file": "src/credentials.rs",
+      "number": "1168",
+      "why": "Win32 ERROR_NOT_FOUND status code when a credential does not exist"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "testFiles": [
+    "src/pool_tests.rs",
+    "src/bin/llama_cpp_llm/prefix_cache_tests.rs"
+  ]
+}

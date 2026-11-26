@@ -1,0 +1,39 @@
+[package]
+name = "runtime"
+version = "0.1.0"
+edition.workspace = true
+license-file.workspace = true
+publish.workspace = true
+
+[dependencies]
+asr-cloud.workspace = true
+asr-local.workspace = true
+audio.workspace = true
+configuration.workspace = true
+dictation-api.workspace = true
+dictation-types.workspace = true
+engine-worker.workspace = true
+llm-cloud.workspace = true
+llm-local.workspace = true
+log.workspace = true
+model-store.workspace = true
+pipeline.workspace = true
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+text.workspace = true
+
+[dev-dependencies]
+storage.workspace = true
+
+# The integration tests launch themselves as fake helper subprocesses.
+[[test]]
+name = "llm_subprocess"
+harness = false
+
+[[test]]
+name = "system_translate"
+harness = false
+
+[[test]]
+name = "dictation_logging"
+harness = false

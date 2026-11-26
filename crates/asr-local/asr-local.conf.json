@@ -1,0 +1,40 @@
+{
+  "threadShare": 0.5,
+  "executionProviders": {
+    "macos": {
+      "sherpa-onnx": "cpu",
+      "llama-cpp": "gpu",
+      "system-speech": "system"
+    },
+    "windows": {
+      "sherpa-onnx": "cpu",
+      "llama-cpp": "cpu"
+    },
+    "linux": {
+      "sherpa-onnx": "cpu",
+      "llama-cpp": "cpu"
+    }
+  },
+  "loadTimeoutMs": 120000,
+  "recognitionTimeout": {
+    "baseMs": 15000,
+    "audioMultiplier": 3.0,
+    "maxMs": 300000,
+    "cancelGraceMs": 1500
+  },
+  "workerParentCheckMs": 1000,
+  "partialMinIntervalMs": 100,
+  "systemSpeechAssets": {
+    "queryTimeoutMs": 30000,
+    "releaseTimeoutMs": 30000,
+    "installTimeoutMs": 1800000,
+    "cancelGraceMs": 1500,
+    "progressPollMs": 250,
+    "zeroProgressIndeterminateMs": 2000
+  },
+  "diarization": {
+    "clusterThreshold": 0.5,
+    "minDurationOnSecs": 0.3,
+    "minDurationOffSecs": 0.5
+  }
+}

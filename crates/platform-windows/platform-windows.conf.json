@@ -1,0 +1,19 @@
+{
+  "hotkeys": {
+    "hookHealthCheckIntervalMs": 2000,
+    "hookSilentBeforeProbeMs": 5000,
+    "hookProbeTimeoutMs": 1000,
+    "hookMissedProbesBeforeStopped": 2
+  },
+  "insertion": {
+    "restoreQuietAfterReadMs": 200,
+    "restoreUnreadTimeoutMs": 8000,
+    "restoreAfterFailedPasteMs": 500,
+    "replaceKeyIntervalMs": 2,
+    "clipboardOpenAttempts": 10,
+    "clipboardOpenRetryIntervalMs": 10,
+    "clipboardReadTimeoutMs": 1500,
+    "clipboardTimeoutCopyWaitMs": 1000,
+    "typingChunkCodeUnits": 64
+  }
+}

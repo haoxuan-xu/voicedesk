@@ -1,0 +1,101 @@
+[package]
+name = "voicedeck"
+edition.workspace = true
+license-file.workspace = true
+publish.workspace = true
+
+[lib]
+name = "voicedeck_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+asr-cloud.workspace = true
+asr-local.workspace = true
+audio.workspace = true
+configuration.workspace = true
+dictation-api.workspace = true
+dictation-types.workspace = true
+engine-worker.workspace = true
+llm-cloud.workspace = true
+llm-local.workspace = true
+log.workspace = true
+model-store.workspace = true
+pipeline.workspace = true
+runtime.workspace = true
+storage.workspace = true
+text.workspace = true
+tauri = { workspace = true, features = ["macos-private-api"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri-plugin-dialog = "2"
+tauri-plugin-log = "2.10.2"
+tauri-plugin-notification = "2"
+tauri-plugin-store = "2"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+
+
+[target.'cfg(any(target_os = "macos", windows, target_os = "linux"))'.dependencies]
+tauri = { workspace = true, features = ["tray-icon"] }
+tauri-plugin-autostart = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-single-instance = "2"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+platform-macos.workspace = true
+block2 = "0.6"
+objc2 = "0.6"
+objc2-app-kit = { version = "0.3", default-features = false, features = [
+  "std",
+  "block2",
+  "NSApplication",
+  "NSColor",
+  "NSEvent",
+  "NSResponder",
+  "NSMenu",
+  "NSMenuItem",
+  "NSImage",
+  "NSPanel",
+  "NSSavePanel",
+  "NSScreen",
+  "NSView",
+  "NSWindow",
+  "NSGraphics",
+] }
+objc2-foundation = { version = "0.3", default-features = false, features = [
+  "std",
+  "NSGeometry",
+  "NSString",
+  "NSURL",
+  "NSUserDefaults",
+  "NSArray",
+  "NSDictionary",
+  "NSObject",
+  "NSDateFormatter",
+  "NSLocale",
+  "NSFormatter",
+] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+platform-windows.workspace = true
+
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri-plugin-window-state = "2"
+
+[target.'cfg(not(target_os = "macos"))'.dependencies]
+sys-locale = "0.3.2"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61.2", features = [
+  "Win32_Globalization",
+  "Win32_UI_WindowsAndMessaging",
+] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+platform-linux.workspace = true
+zbus = { version = "5", default-features = false, features = ["async-io", "blocking-api"] }
+
+[dev-dependencies]
+tauri = { workspace = true, features = ["test"] }

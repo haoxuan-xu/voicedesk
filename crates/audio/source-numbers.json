@@ -1,0 +1,145 @@
+{
+  "testFiles": [
+    "src/mute_linux_tests.rs",
+    "src/mute_tests.rs",
+    "src/sound_cues_tests.rs",
+    "src/staging_tests.rs"
+  ],
+  "facts": [
+    {
+      "file": "src/speech_scorer.rs",
+      "number": "16000",
+      "why": "sample rate the voice activity model was trained on"
+    },
+    {
+      "file": "src/speech_scorer.rs",
+      "number": "256",
+      "why": "frame length the voice activity model was trained on"
+    },
+    {
+      "file": "src/measure.rs",
+      "number": "1000",
+      "why": "milliseconds in a second"
+    },
+    {
+      "file": "src/config.rs",
+      "number": "1000",
+      "why": "milliseconds in a second"
+    },
+    {
+      "file": "src/encode.rs",
+      "number": "44",
+      "why": "byte length of a canonical PCM WAVE header"
+    },
+    {
+      "file": "src/encode.rs",
+      "number": "36",
+      "why": "byte length of a canonical PCM WAVE header after the RIFF size field"
+    },
+    {
+      "file": "src/encode.rs",
+      "number": "16",
+      "why": "byte length of the PCM fmt chunk and bit depth of 16-bit PCM"
+    },
+    {
+      "file": "src/wav.rs",
+      "number": "4",
+      "why": "byte length of a RIFF chunk identifier and 32-bit size field"
+    },
+    {
+      "file": "src/wav.rs",
+      "number": "8",
+      "why": "byte length of a RIFF chunk header and offset of the WAVE tag"
+    },
+    {
+      "file": "src/wav.rs",
+      "number": "12",
+      "why": "byte length of the RIFF/WAVE file header"
+    },
+    {
+      "file": "src/wav.rs",
+      "number": "14",
+      "why": "byte offset of bits-per-sample inside a PCM WAVE fmt chunk"
+    },
+    {
+      "file": "src/wav.rs",
+      "number": "16",
+      "why": "minimum byte length of a PCM WAVE fmt chunk and 16-bit PCM depth"
+    },
+    {
+      "file": "src/wav.rs",
+      "number": "32768.0",
+      "why": "magnitude of the minimum signed 16-bit PCM sample used for normalization"
+    },
+    {
+      "file": "src/tuning.rs",
+      "number": "8",
+      "why": "minimum valid bitrate in kbps defined by MPEG-2/2.5 Audio Layer III"
+    },
+    {
+      "file": "src/tuning.rs",
+      "number": "320",
+      "why": "maximum valid bitrate in kbps defined by MPEG-1 Audio Layer III"
+    },
+    {
+      "file": "src/decode.rs",
+      "number": "4",
+      "why": "byte length of the RIFF tag"
+    },
+    {
+      "file": "src/decode.rs",
+      "number": "8",
+      "why": "byte offset of the WAVE tag in a RIFF header"
+    },
+    {
+      "file": "src/staging.rs",
+      "number": "4",
+      "why": "byte length of RIFF, fmt, and data chunk identifiers"
+    },
+    {
+      "file": "src/staging.rs",
+      "number": "8",
+      "why": "byte offset of the WAVE tag in a canonical PCM WAVE header"
+    },
+    {
+      "file": "src/staging.rs",
+      "number": "12",
+      "why": "byte offset of the fmt chunk identifier in a canonical PCM WAVE header"
+    },
+    {
+      "file": "src/staging.rs",
+      "number": "16",
+      "why": "byte length of the PCM fmt chunk in a canonical WAVE header"
+    },
+    {
+      "file": "src/staging.rs",
+      "number": "20",
+      "why": "byte offset of audioFormat inside a canonical PCM WAVE header"
+    },
+    {
+      "file": "src/staging.rs",
+      "number": "22",
+      "why": "byte offset of numChannels inside a canonical PCM WAVE header"
+    },
+    {
+      "file": "src/staging.rs",
+      "number": "24",
+      "why": "byte offset of sampleRate inside a canonical PCM WAVE header"
+    },
+    {
+      "file": "src/staging.rs",
+      "number": "34",
+      "why": "byte offset of bitsPerSample inside a canonical PCM WAVE header"
+    },
+    {
+      "file": "src/staging.rs",
+      "number": "36",
+      "why": "byte offset of the data chunk identifier and header bytes after RIFF size"
+    },
+    {
+      "file": "src/staging.rs",
+      "number": "44",
+      "why": "byte length of a canonical PCM WAVE header"
+    }
+  ]
+}

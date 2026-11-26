@@ -1,0 +1,8 @@
+{
+  "connectTimeoutMs": 10000,
+  "readTimeoutMs": 15000,
+  "maxRetries": 2,
+  "retryBaseDelayMs": 250,
+  "retryMaxDelayMs": 2000,
+  "probeTimeoutMs": 10000
+}

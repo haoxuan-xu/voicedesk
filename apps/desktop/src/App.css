@@ -1,0 +1,892 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/figtree";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* --shell must stay a six-digit hex: it is read for the native window background. */
+  --shell: #ecebef;
+  --background: #f5f4f7;
+  --raised: #fdfdfe;
+  --card: #fdfdfe;
+  --card-foreground: #1f1e24;
+  --foreground: #1f1e24;
+  --popover: #fdfdfe;
+  --popover-foreground: #1f1e24;
+  --primary: oklch(0.65 0.18 30);
+  --primary-foreground: #ffffff;
+  --secondary: #efeef2;
+  --secondary-foreground: #2e2d34;
+  --muted: #efeef2;
+  --muted-foreground: #706e79;
+  --accent: #ebeaee;
+  --accent-foreground: #1f1e24;
+  --destructive: oklch(0.56 0.21 12);
+  --border: #e4e3e8;
+  --input: #dcdbe1;
+  --ring: #8d8a98;
+  --radius: 0.875rem;
+  /* Drawn on a tile that is dark in both themes. */
+  --spark: #ffa48b;
+  --tone-orange: oklch(0.66 0.17 42);
+  --tone-blue: oklch(0.62 0.14 252);
+  --tone-violet: oklch(0.6 0.15 295);
+  --tone-green: oklch(0.62 0.12 160);
+  --tone-amber: oklch(0.72 0.13 78);
+  --tone-pink: oklch(0.64 0.16 355);
+  --tone-cyan: oklch(0.64 0.1 215);
+  --chart-2: #e2e1e7;
+}
+
+/* Chinese fonts by language, as the same character is drawn differently in each. */
+:root,
+:lang(zh-CN) {
+  --font-cjk: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC";
+}
+:lang(zh-TW) {
+  --font-cjk: "PingFang TC", "Microsoft JhengHei UI", "Microsoft JhengHei", "Noto Sans CJK TC";
+}
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  /* Chinese text falls to the system font of the page language. */
+  --font-sans: "Figtree Variable", var(--font-cjk), system-ui, sans-serif;
+  --ease-pop: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --color-shell: var(--shell);
+  --color-chart-2: var(--chart-2);
+  --color-tone-blue: var(--tone-blue);
+  --color-tone-violet: var(--tone-violet);
+  --color-tone-green: var(--tone-green);
+  --color-tone-pink: var(--tone-pink);
+  --color-tone-cyan: var(--tone-cyan);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  /* The largest step is the corner of a control, which makes every button, field and tab a pill. */
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.667);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.333);
+  --radius-2xl: calc(var(--radius) * 1.667);
+  --radius-3xl: calc(var(--radius) * 2.167);
+  --radius-4xl: calc(var(--radius) * 3);
+}
+
+.dark {
+  --shell: #121115;
+  --background: #19181d;
+  --raised: #222127;
+  --card: #222127;
+  --card-foreground: #ecebef;
+  --foreground: #ecebef;
+  --popover: #27262c;
+  --popover-foreground: #ecebef;
+  --primary: oklch(0.7 0.17 32);
+  --primary-foreground: #ffffff;
+  --secondary: #27262c;
+  --secondary-foreground: #ecebef;
+  --muted: #27262c;
+  --muted-foreground: #a4a2ad;
+  --accent: #2b2a30;
+  --accent-foreground: #ecebef;
+  --destructive: oklch(0.72 0.17 10);
+  --border: oklch(1 0 0 / 8%);
+  --input: oklch(1 0 0 / 13%);
+  --ring: #8f8c99;
+  --chart-2: #34333a;
+  --tone-orange: oklch(0.74 0.13 50);
+  --tone-blue: oklch(0.74 0.1 250);
+  --tone-violet: oklch(0.74 0.12 295);
+  --tone-green: oklch(0.76 0.1 158);
+  --tone-amber: oklch(0.8 0.11 80);
+  --tone-pink: oklch(0.75 0.13 355);
+  --tone-cyan: oklch(0.76 0.09 215);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html,
+  body {
+    @apply h-full overflow-clip overscroll-none;
+  }
+  html {
+    @apply font-sans;
+    color-scheme: light;
+    scrollbar-color: var(--input) transparent;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    @apply min-h-screen bg-shell text-foreground;
+    /* An app, not a document: text is not selectable unless a place opts in with select-text. */
+    @apply cursor-default select-none;
+    caret-color: var(--primary);
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--primary) 22%, transparent);
+  }
+  /* What a component does not ring for itself is still shown where the keyboard is. */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  /* The web view refuses input in a field that forbids selection. */
+  input,
+  textarea {
+    @apply cursor-text select-text;
+  }
+  /* Re-reads --font-cjk for the element's own language. */
+  [lang] {
+    @apply font-sans;
+  }
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: var(--theme-fade);
+  animation-timing-function: linear;
+}
+
+@utility popup {
+  @apply fixed top-1/2 left-1/2 flex -translate-x-1/2 -translate-y-1/2 flex-col rounded-[28px] bg-background text-sm text-foreground shadow-2xl shadow-black/20 ring-1 ring-foreground/10 outline-none;
+  @apply transition-[opacity,scale] duration-300 ease-pop;
+
+  &[data-starting-style] {
+    @apply scale-90 opacity-0;
+  }
+  &[data-ending-style] {
+    @apply scale-95 opacity-0 duration-150 ease-in;
+  }
+}
+
+.app-shell {
+  background: var(--shell);
+}
+
+.app-canvas {
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--foreground) 6%, transparent),
+    0 10px 30px -22px rgb(24 22 32 / 0.2);
+}
+
+.dark .app-canvas {
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.05),
+    0 10px 30px -20px rgb(0 0 0 / 0.6);
+}
+
+.brand-mark {
+  background: linear-gradient(140deg, #ff8a5c, #f2577c);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.25);
+}
+
+.nav-item {
+  transition:
+    color 150ms ease,
+    background-color 150ms ease;
+}
+
+.nav-item-active {
+  background: color-mix(in oklab, var(--foreground) 7%, transparent) !important;
+  box-shadow: none;
+}
+
+.dark .nav-item-active {
+  background: rgb(255 255 255 / 0.07) !important;
+}
+
+/* Content passing under the header fades out with no hard edge: a blur masked away downward,
+   and a wash of the page colour over it. */
+.scroll-edge::before,
+.scroll-edge::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  z-index: 10;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+
+.scroll-edge::before {
+  height: 0.875rem;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  mask-image: linear-gradient(to bottom, black 0%, transparent 100%);
+}
+
+.scroll-edge::after {
+  height: 0.625rem;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in oklab, var(--background) 85%, transparent) 0%,
+    transparent 100%
+  );
+}
+
+.scroll-edge[data-overflow-y-start]::before,
+.scroll-edge[data-overflow-y-start]::after {
+  opacity: 1;
+}
+
+.page-filters {
+  max-width: 24rem;
+  opacity: 1;
+  transform: translateX(0);
+  transition:
+    max-width 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 140ms ease,
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Hidden filters are taken out of reach too, so the keyboard does not stop on them. */
+.page-header:has(.search-field-open) .page-filters {
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateX(8px);
+  pointer-events: none;
+  visibility: hidden;
+  transition:
+    max-width 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 140ms ease,
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s 220ms;
+}
+
+.search-field-open {
+  animation: search-field-in 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes search-field-in {
+  from {
+    width: 2.25rem;
+    opacity: 0.72;
+  }
+}
+
+/* Outside any layer, so these override the generated card component's own styles. */
+[data-slot="card"] {
+  border-radius: 22px;
+  background: var(--raised);
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--foreground) 6%, transparent),
+    0 1px 2px rgb(24 22 32 / 0.04);
+  transition: background-color 150ms ease;
+}
+
+.dark [data-slot="card"] {
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.05);
+}
+
+.list-card [data-slot="item"] {
+  transition: background-color 150ms ease;
+}
+
+.list-card [data-slot="item"]:hover {
+  background: color-mix(in oklab, var(--foreground) 3%, var(--raised));
+}
+
+.tone-chip-blue {
+  background: color-mix(in oklab, var(--tone-blue) 12%, var(--raised));
+}
+.tone-chip-violet {
+  background: color-mix(in oklab, var(--tone-violet) 12%, var(--raised));
+}
+.tone-chip-green {
+  background: color-mix(in oklab, var(--tone-green) 12%, var(--raised));
+}
+.tone-chip-pink {
+  background: color-mix(in oklab, var(--tone-pink) 12%, var(--raised));
+}
+.tone-chip-cyan {
+  background: color-mix(in oklab, var(--tone-cyan) 12%, var(--raised));
+}
+
+.mode-hero {
+  background: linear-gradient(135deg, #ff875f, #f2597c);
+  box-shadow: 0 8px 20px -14px rgb(232 84 100 / 0.6);
+}
+
+.dark .mode-hero {
+  background: linear-gradient(135deg, #e9714d, #d84a6c);
+  box-shadow: none;
+}
+
+.hero-keys [data-slot="kbd"] {
+  border-color: rgb(255 255 255 / 0.3) !important;
+  background: rgb(255 255 255 / 0.16) !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+
+.waveform span {
+  width: 3px;
+  border-radius: 99px;
+  background: rgb(255 255 255 / 0.8);
+  transform-origin: bottom;
+  animation: wave 1.1s ease-in-out infinite alternate;
+}
+
+@keyframes wave {
+  from {
+    transform: scaleY(0.35);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.mode-mini {
+  --mode: var(--tone-blue);
+  background: var(--raised);
+  border-color: color-mix(in oklab, var(--foreground) 7%, transparent);
+  box-shadow: 0 1px 2px rgb(24 22 32 / 0.04);
+  transition: background-color 150ms ease;
+}
+
+.mode-mini [data-slot="kbd-group"] {
+  flex-wrap: wrap;
+}
+
+.mode-mini:hover {
+  background: color-mix(in oklab, var(--mode) 4%, var(--raised));
+}
+
+.dark .mode-mini {
+  border-color: rgb(255 255 255 / 0.06);
+  box-shadow: none;
+}
+
+.mode-translate {
+  --mode: var(--tone-cyan);
+}
+.mode-ask {
+  --mode: var(--tone-violet);
+}
+
+.stat-ink {
+  background: #24232a;
+  box-shadow: 0 8px 20px -14px rgb(24 22 32 / 0.45);
+}
+
+.dark .stat-ink {
+  background: #2c2b32;
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.06);
+}
+
+.ring-track {
+  fill: color-mix(in oklab, var(--tone-amber) 16%, transparent);
+}
+.ring-value {
+  fill: var(--tone-amber);
+}
+
+.trend-pill[data-direction="up"] {
+  background: color-mix(in oklab, var(--tone-green) 12%, transparent);
+  color: color-mix(in oklab, var(--tone-green) 80%, var(--foreground));
+}
+
+.settings-window {
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--foreground) 7%, transparent),
+    0 24px 60px -24px rgb(24 22 32 / 0.32);
+}
+
+.dark .settings-window {
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 0.07),
+    0 24px 60px -20px rgb(0 0 0 / 0.7);
+}
+
+.settings-titlebar {
+  background: var(--background);
+}
+
+.settings-sidebar {
+  background: var(--shell);
+}
+
+.settings-content {
+  background: var(--background);
+}
+
+.settings-group > div:first-child {
+  padding-inline: 0.25rem;
+}
+
+.settings-group [data-slot="item"] {
+  min-height: 3.75rem;
+}
+
+.compatibility-notice,
+.correction-notice,
+.inserting-notice,
+.model-unavailable-notice,
+.output-notice,
+.translation-notice {
+  background: color-mix(in oklab, var(--tone-amber) 12%, var(--raised));
+  color: color-mix(in oklab, var(--tone-amber) 72%, var(--foreground));
+}
+
+.hotkey-recorder {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px transparent;
+}
+
+.hotkey-recorder:hover {
+  background: color-mix(in oklab, var(--foreground) 4%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--foreground) 10%, transparent);
+}
+
+.hotkey-recorder[data-recording="true"] {
+  background: color-mix(in oklab, var(--primary) 10%, var(--raised));
+  box-shadow: inset 0 0 0 1.5px var(--primary);
+}
+
+.hotkey-capture-well {
+  background: color-mix(in oklab, var(--primary) 8%, var(--raised));
+  box-shadow: inset 0 0 0 1.5px color-mix(in oklab, var(--primary) 45%, transparent);
+}
+
+.model-state-badge {
+  --state-tone: var(--muted-foreground);
+  background: color-mix(in oklab, var(--state-tone) 13%, transparent);
+  color: color-mix(in oklab, var(--state-tone) 82%, var(--foreground));
+}
+
+.model-state-available {
+  --state-tone: var(--tone-green);
+}
+
+.model-state-needs-secret,
+.model-state-unavailable {
+  --state-tone: var(--tone-amber);
+}
+
+.model-state-downloading {
+  --state-tone: var(--tone-blue);
+}
+
+.system-assets-panel {
+  background: color-mix(in oklab, var(--foreground) 3%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--foreground) 6%, transparent);
+}
+
+.model-catalog-box {
+  background: color-mix(in oklab, var(--foreground) 2.5%, var(--background));
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--foreground) 7%, transparent);
+}
+
+.dark .model-catalog-box {
+  background: color-mix(in oklab, var(--background) 65%, var(--raised));
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.07);
+}
+
+.model-catalog-search {
+  background: color-mix(in oklab, var(--raised) 55%, transparent);
+}
+
+.model-catalog-row {
+  transition: background-color 140ms ease;
+}
+
+.settings-list-scroll [data-slot="scroll-area-viewport"] {
+  max-height: 15rem;
+}
+
+.settings-list-scroll-tall [data-slot="scroll-area-viewport"] {
+  max-height: 18rem;
+}
+
+.model-catalog-row-interactive:hover {
+  background: color-mix(in oklab, var(--foreground) 4%, transparent);
+}
+
+.dark .model-catalog-row-interactive:hover {
+  background: rgb(255 255 255 / 0.045);
+}
+
+.list-card [data-slot="item"]:has(.model-catalog-box):hover {
+  background: transparent;
+}
+
+.llm-test-success {
+  background: color-mix(in oklab, var(--tone-green) 12%, var(--raised));
+  color: color-mix(in oklab, var(--tone-green) 76%, var(--foreground));
+}
+
+.llm-test-error {
+  background: color-mix(in oklab, var(--destructive) 12%, var(--raised));
+  color: color-mix(in oklab, var(--destructive) 82%, var(--foreground));
+}
+
+.llm-test-pending {
+  background: color-mix(in oklab, var(--foreground) 5%, var(--raised));
+  color: var(--muted-foreground);
+}
+
+/* Dropdown menus opened from inside z-80 dialogs must stack above the dialog popup. */
+.isolate:has(> [data-slot="dropdown-menu-content"]) {
+  z-index: 90;
+}
+
+.isolate:has(> [data-slot="tooltip-content"]) {
+  z-index: 95;
+}
+
+.system-asset-progress-bar {
+  position: relative;
+  background: color-mix(in oklab, var(--tone-blue) 18%, transparent);
+}
+
+.system-asset-progress-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  border-radius: 999px;
+  background: var(--tone-blue);
+  animation: system-asset-indeterminate 1.2s ease-in-out infinite;
+}
+
+@keyframes system-asset-indeterminate {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(240%);
+  }
+}
+
+.history-meta-action {
+  height: 1.5rem;
+  padding-inline: 0.5rem;
+  border-radius: 999px;
+  color: var(--muted-foreground);
+}
+
+.history-original {
+  border-color: color-mix(in oklab, var(--tone-cyan) 42%, transparent);
+}
+
+.history-mode-badge {
+  --mode-tone: var(--muted-foreground);
+  background: color-mix(in oklab, var(--mode-tone) 13%, transparent);
+  color: color-mix(in oklab, var(--mode-tone) 82%, var(--foreground));
+}
+
+.history-mode-translate {
+  --mode-tone: var(--tone-cyan);
+}
+
+.answer-action {
+  background: color-mix(in oklab, var(--tone-violet) 10%, var(--raised));
+  color: color-mix(in oklab, var(--tone-violet) 76%, var(--foreground));
+}
+
+.answer-action:hover {
+  background: color-mix(in oklab, var(--tone-violet) 16%, var(--raised));
+}
+
+.expand-action {
+  background: color-mix(in oklab, var(--foreground) 4%, transparent);
+}
+
+.expand-action:hover,
+.expand-action[aria-expanded="true"] {
+  background: color-mix(in oklab, var(--foreground) 8%, transparent);
+  color: var(--foreground);
+}
+
+.audio-player {
+  background: color-mix(in oklab, var(--foreground) 4%, var(--raised));
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--foreground) 5%, transparent);
+  transition: background-color 150ms ease;
+}
+
+.audio-player.is-playing {
+  background: color-mix(in oklab, var(--primary) 7%, var(--raised));
+}
+
+/* The slider is invisible over the waveform: only its thumb shows, while seeking. */
+.audio-slider [data-slot="slider-track"] {
+  height: 1.5rem !important;
+  background: transparent;
+  cursor: pointer;
+}
+
+.audio-slider [data-slot="slider-range"] {
+  background: transparent;
+}
+
+.audio-slider [data-slot="slider-thumb"] {
+  width: 3px;
+  height: 1.25rem;
+  border: 0;
+  border-radius: 99px;
+  background: var(--primary);
+  box-shadow: none;
+  opacity: 0;
+  transition: opacity 150ms ease;
+}
+
+.audio-player:hover [data-slot="slider-thumb"],
+.audio-player.is-playing [data-slot="slider-thumb"],
+.audio-slider [data-slot="slider-thumb"]:focus-visible {
+  opacity: 1;
+}
+
+.audio-wave .recharts-bar-rectangle path {
+  fill: color-mix(in oklab, var(--foreground) 21%, transparent);
+  transition: fill 120ms linear;
+}
+
+.audio-wave .recharts-bar-rectangle path.is-played {
+  fill: var(--primary);
+}
+
+.audio-player:hover .audio-wave .recharts-bar-rectangle path:not(.is-played) {
+  fill: color-mix(in oklab, var(--foreground) 30%, transparent);
+}
+
+.entry-actions {
+  background: var(--raised);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--foreground) 7%, transparent);
+}
+
+.dark .entry-actions {
+  background: color-mix(in oklab, var(--raised) 85%, white 4%);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.07);
+}
+
+.entry-actions [data-slot="button"] {
+  border-radius: 999px;
+}
+
+.source-badge {
+  --source: var(--muted-foreground);
+  background: color-mix(in oklab, var(--source) 11%, transparent);
+  color: color-mix(in oklab, var(--source) 85%, var(--foreground));
+}
+
+.source-manual {
+  --source: var(--tone-blue);
+}
+
+.source-learned {
+  --source: var(--tone-violet);
+}
+
+.learning-pending-badge {
+  background: color-mix(in oklab, var(--tone-violet) 12%, transparent);
+  color: color-mix(in oklab, var(--tone-violet) 85%, var(--foreground));
+}
+
+.dictionary-language-badge {
+  background: color-mix(in oklab, var(--foreground) 6%, transparent);
+}
+
+.import-stat,
+.import-first-entry {
+  background: color-mix(in oklab, var(--foreground) 4%, var(--raised));
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--foreground) 6%, transparent);
+}
+
+.import-stat-new {
+  background: color-mix(in oklab, var(--tone-green) 11%, var(--raised));
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--tone-green) 20%, transparent);
+}
+
+.import-stat-duplicate {
+  background: color-mix(in oklab, var(--tone-amber) 11%, var(--raised));
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--tone-amber) 20%, transparent);
+}
+
+.import-stat-error {
+  background: color-mix(in oklab, var(--destructive) 10%, var(--raised));
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--destructive) 22%, transparent);
+}
+
+.import-error-list {
+  background: color-mix(in oklab, var(--destructive) 7%, var(--raised));
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--destructive) 16%, transparent);
+}
+
+.history-entry-focused {
+  background: color-mix(in oklab, var(--primary) 10%, transparent);
+}
+
+@media (max-width: 900px) {
+  .app-sidebar {
+    width: 11.5rem;
+  }
+}
+
+/* Set while the theme changes, so nothing animates except the cross-fade. */
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: none !important;
+}
+
+/* Buttons are labelled at the weight of the text around them; the components draw them heavier. */
+[data-slot="button"] {
+  font-weight: var(--font-weight-normal);
+}
+
+[data-slot="scroll-area-scrollbar"] {
+  opacity: 0;
+  transition: opacity 150ms ease-out;
+}
+[data-slot="scroll-area-scrollbar"][data-scrolling] {
+  opacity: 1;
+}
+
+.dark [data-slot="tabs-trigger"][data-active] {
+  border-color: transparent;
+  background: oklch(1 0 0 / 14%);
+}
+
+.dark [data-slot="switch-thumb"] {
+  background-color: #ffffff;
+}
+
+[data-slot="dropdown-menu-content"],
+[data-slot="combobox-content"] {
+  box-shadow:
+    0 8px 24px -6px rgb(0 0 0 / 0.14),
+    0 2px 6px -2px rgb(0 0 0 / 0.08);
+}
+
+/* Every field shows where typing goes by its caret and a darker edge, not by a thick ring. */
+[data-slot="input-group"]:has([data-slot="input-group-control"]:focus-visible),
+[data-slot="input"]:focus-visible,
+[data-slot="textarea"]:focus-visible {
+  box-shadow: none;
+}
+
+/* Shortcut rows keep the label column fixed so key caps line up across all three actions,
+   while long custom chords wrap inside the key cell instead of overflowing narrow windows. */
+.shortcut-header {
+  gap: 0.625rem;
+  background: color-mix(in oklab, var(--foreground) 2.5%, transparent);
+}
+
+.shortcut-col-action,
+.shortcut-row [data-slot="item-title"] {
+  width: 5.5rem;
+  flex-shrink: 0;
+}
+
+.shortcut-row {
+  gap: 0.625rem;
+}
+
+@media (min-width: 1000px) {
+  .shortcut-col-action,
+  .shortcut-row [data-slot="item-title"] {
+    width: 6rem;
+  }
+}
+
+.shortcut-row [data-slot="kbd-group"] {
+  flex-wrap: wrap;
+}
+
+.settings-origin-tag {
+  background: color-mix(in oklab, var(--foreground) 7%, transparent);
+  color: var(--muted-foreground);
+}
+
+.dark .settings-origin-tag {
+  background: rgb(255 255 255 / 0.08);
+}
+
+.settings-volume-slider,
+.settings-volume-slider > div {
+  width: 100%;
+  min-height: 1.25rem;
+}
+
+.settings-volume-slider [data-slot="slider-track"] {
+  width: 100%;
+  height: 0.375rem !important;
+  background: color-mix(in oklab, var(--foreground) 14%, transparent);
+}
+
+.settings-volume-slider [data-slot="slider-range"] {
+  height: 100%;
+}
+
+.dark .settings-volume-slider [data-slot="slider-track"] {
+  background: rgb(255 255 255 / 0.16);
+}
+
+.settings-volume-slider [data-slot="slider-thumb"] {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+.hotkey-chip {
+  border-radius: 10px !important;
+  background: color-mix(in oklab, var(--primary) 10%, var(--raised));
+  color: color-mix(in oklab, var(--primary) 86%, var(--foreground));
+  border: 0;
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--primary) 16%, transparent);
+}
+
+.hotkey-chip-lg {
+  border-radius: 14px !important;
+}
+
+.dark .hotkey-chip {
+  background: color-mix(in oklab, var(--primary) 18%, var(--raised));
+  color: color-mix(in oklab, var(--primary) 85%, white);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--primary) 28%, transparent);
+}
+
+.hotkey-dialog-well {
+  background: var(--raised);
+  box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--foreground) 9%, transparent);
+}
+
+.dark .hotkey-dialog-well {
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.09);
+}
+
+/* The tooltip arrow is the last element inside the content. */
+[data-slot="tooltip-content"] > div:last-child {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

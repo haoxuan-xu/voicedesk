@@ -1,0 +1,13 @@
+# Engines take their prebuilt library from this folder and never download it themselves;
+# `node scripts/engine-library/fetch.mjs` fills it.
+[env]
+SHERPA_ONNX_ARCHIVE_DIR = { value = "target/engine-libraries", relative = true }
+
+# Programs find the engine's shared libraries beside themselves (a test one folder up) while
+# developing. The bundled Frameworks rpath is added per-target by the recognition worker build
+# script and the desktop bundler build script so the main app does not receive duplicate rpaths.
+[target.'cfg(target_os = "macos")']
+rustflags = [
+  "-C", "link-arg=-Wl,-rpath,@executable_path",
+  "-C", "link-arg=-Wl,-rpath,@executable_path/..",
+]

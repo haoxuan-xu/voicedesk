@@ -1,0 +1,1571 @@
+{
+  "nav": {
+    "home": "Home",
+    "history": "History",
+    "dictionary": "Dictionary",
+    "settings": "Settings",
+    "account": "Account",
+    "tagline": "Voice workspace",
+    "pages": "Pages"
+  },
+  "home": {
+    "shortcuts": {
+      "title": "Shortcuts",
+      "notSet": "Not set"
+    },
+    "overview": {
+      "title": "Overview",
+      "period": "Last 30 days"
+    },
+    "stats": {
+      "words": {
+        "label": "Words dictated",
+        "note": "words"
+      },
+      "time": {
+        "label": "Speaking time",
+        "note": "Sessions: {{n}}"
+      },
+      "pace": {
+        "label": "Average pace",
+        "note": "words/min"
+      },
+      "learned": {
+        "label": "Words learned",
+        "note": "in the dictionary"
+      },
+      "saved": {
+        "label": "Time saved",
+        "note": "against typing at 40 words a minute"
+      }
+    },
+    "chart": {
+      "title": "Words per day",
+      "period": "Last 7 days",
+      "trend": "on the 7 days before"
+    },
+    "modes": {
+      "dictate": {
+        "name": "Dictate",
+        "description": "Hold and speak; the text is typed where your cursor is"
+      },
+      "translate": {
+        "name": "Translate",
+        "description": "Speak in one language, type in another"
+      },
+      "ask": {
+        "name": "Ask anything",
+        "description": "Ask a question by voice; the answer appears in a floating card"
+      }
+    }
+  },
+  "history": {
+    "search": "Search",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "noMatch": "No matches",
+    "copy": "Copy",
+    "copyOriginal": "Copy original",
+    "original": "Original text",
+    "exportOriginal": "Original: {{text}}",
+    "empty": {
+      "title": "No history yet",
+      "description": "What you dictate is kept here, on this computer"
+    },
+    "unavailable": {
+      "title": "History could not be opened",
+      "description": "Dictation still works, but past entries cannot be shown and new ones will not be saved. {{reason}}"
+    },
+    "filter": "Kind of entry",
+    "filters": {
+      "all": "All",
+      "dictation": "Dictation",
+      "translate": "Translation",
+      "ask": "Ask anything"
+    },
+    "closeSearch": "Close search",
+    "cloudSync": "Cloud sync is off",
+    "more": "More",
+    "edit": "Edit",
+    "select": "Select",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "export": "Export",
+    "retranscribe": "Re-transcribe",
+    "retranscribing": "Re-transcribing…",
+    "retranscribed": "Recording re-transcribed",
+    "transcriptionFailed": "Transcription failed — open the menu to re-transcribe",
+    "transcriptionFailedNoAudio": "Transcription failed (recording unavailable)",
+    "interrupted": "Recording interrupted — open the menu to re-transcribe",
+    "interruptedNoAudio": "Recording interrupted (recording unavailable)",
+    "exportRecording": "Export recording",
+    "exportedRecording": "Recording exported",
+    "exportedArchive": "History exported",
+    "exportDialog": {
+      "recordingTitle": "Export recording",
+      "recordingFilter": "Audio file",
+      "recordingFilterWav": "WAV audio",
+      "recordingFilterMp3": "MP3 audio",
+      "archiveTitle": "Export history",
+      "archiveFilter": "ZIP archive"
+    },
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "selected_one": "{{count}} selected",
+    "selected_other": "{{count}} selected",
+    "deleteAll": {
+      "action": "Delete all…",
+      "title": "Delete all history?",
+      "description": "Every entry and its recording is removed from this computer. This cannot be undone.",
+      "confirm": "Delete all"
+    },
+    "answer": {
+      "show": "Answer",
+      "close": "Done"
+    },
+    "copied": "Copied",
+    "selectAll": "Select all",
+    "deselectAll": "Deselect all",
+    "stopSelecting": "Done selecting",
+    "player": {
+      "play": "Play recording",
+      "pause": "Pause",
+      "position": "Playback position",
+      "loadFailed": "Recording could not be played"
+    },
+    "deleteSelected": {
+      "title_one": "Delete {{count}} entry?",
+      "title_other": "Delete {{count}} entries?",
+      "description": "They and their recordings are removed from this computer. This cannot be undone."
+    },
+    "noneOfKind": "Nothing of this kind yet",
+    "notInserted": "Not inserted",
+    "entryNotFound": "That history entry is no longer available",
+    "editing": {
+      "title": "Edit transcript",
+      "description": "Correct any misheard words. When vocabulary learning is on, VoiceDeck uses your correction locally to suggest dictionary terms.",
+      "field": "Dictated text",
+      "save": "Save"
+    }
+  },
+  "dictionary": {
+    "add": "Add word",
+    "filter": "Kind of word",
+    "filters": {
+      "all": "All",
+      "manual": "Manual",
+      "learned": "Learned",
+      "learnedWithPending": "Learned ({{count}})"
+    },
+    "sources": {
+      "manual": "Manual",
+      "learned": "Learned"
+    },
+    "search": "Search",
+    "noMatch": "No matches",
+    "edit": "Edit {{word}}",
+    "remove": "Remove {{word}}",
+    "empty": {
+      "all": {
+        "title": "No words yet",
+        "description": "Add names and terms that should be spelled your way"
+      },
+      "manual": {
+        "title": "Nothing added by you yet",
+        "description": "Add names and terms that should be spelled your way"
+      },
+      "learned": {
+        "title": "Nothing learned yet",
+        "description": "Words VoiceDeck picks up from your corrections appear here"
+      }
+    },
+    "adding": {
+      "title": "Add a word",
+      "description": "VoiceDeck will spell it exactly as you write it here.",
+      "field": "Word or name",
+      "known": "Already in the dictionary",
+      "cancel": "Cancel"
+    },
+    "editing": {
+      "title": "Edit word",
+      "description": "Update how VoiceDeck spells this word and any misheard spellings for it.",
+      "save": "Save"
+    },
+    "aliases": {
+      "label": "Also replace (optional)",
+      "description": "Misheard spellings that VoiceDeck should replace with this word.",
+      "placeholder": "Add a misheard spelling",
+      "add": "Add",
+      "remove": "Remove alias {{alias}}"
+    },
+    "closeSearch": "Close search",
+    "more": "More",
+    "select": "Select",
+    "stopSelecting": "Done selecting",
+    "selectAll": "Select all",
+    "deselectAll": "Deselect all",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "selected_one": "{{count}} selected",
+    "selected_other": "{{count}} selected",
+    "deleteAll": {
+      "action": "Delete all…",
+      "title": "Delete every word?",
+      "description": "Words you added and words VoiceDeck learned are all removed. This cannot be undone.",
+      "confirm": "Delete all"
+    },
+    "deleteSelected": {
+      "title_one": "Delete {{count}} word?",
+      "title_other": "Delete {{count}} words?",
+      "description": "This cannot be undone."
+    },
+    "pending": {
+      "title": "Pending review ({{count}})",
+      "description": "Accept a suggestion to add it to your dictionary, or reject it so VoiceDeck stops suggesting it.",
+      "seenCount_one": "Seen {{count}} time",
+      "seenCount_other": "Seen {{count}} times",
+      "sources": {
+        "llm-correction": "From correction",
+        "history-edit": "From history edit"
+      },
+      "sourceHistory": "View source",
+      "accept": "Accept",
+      "reject": "Reject",
+      "aliasConflict": "Cannot accept: this misheard spelling is already a word in your dictionary"
+    },
+    "learnedWords": {
+      "title": "Learned words ({{count}})"
+    },
+    "unavailable": {
+      "title": "Dictionary could not be opened",
+      "description": "Dictation still works, but custom words cannot be shown or edited right now. {{reason}}"
+    },
+    "learningUnavailable": {
+      "title": "Learning data could not be opened",
+      "description": "Pending vocabulary suggestions cannot be loaded right now. {{reason}}"
+    },
+    "clearLearning": {
+      "action": "Clear all learning data…",
+      "button": "Clear all learning data",
+      "title": "Clear all learning data?",
+      "description": "Every learned word, pending suggestion, observation, and rejected pair is removed. Words you added manually stay untouched. This cannot be undone.",
+      "confirm": "Clear learning data"
+    },
+    "import": {
+      "action": "Import…",
+      "dialogTitle": "Import dictionary",
+      "filterName": "Dictionary files (TXT, CSV)",
+      "preview": {
+        "title": "Import dictionary",
+        "file": "{{name}} ({{format}})",
+        "new": "New",
+        "duplicate": "Duplicates",
+        "errors": "Format errors",
+        "duplicateMergeNote": "Existing words will not be overwritten. New aliases and missing language tags will be merged into {{merged}} existing word(s).",
+        "duplicateSkipNote": "Duplicate entries already match your dictionary and will be skipped without overwriting.",
+        "firstEntryTitle": "First entry to import",
+        "formatHint": "CSV columns: canonical, aliases (separated by |), language (optional). Only the header canonical,aliases,language,source is skipped automatically.",
+        "errorListTitle": "Rows with format errors",
+        "errorLine": "Line {{line}}",
+        "moreErrors": "…and {{count}} more errors",
+        "nothingToImport": "No new words or updates to import.",
+        "confirm": "Import",
+        "importing": "Importing…"
+      },
+      "succeeded": {
+        "added_one": "Imported {{count}} word",
+        "added_other": "Imported {{count}} words",
+        "merged_one": "Updated {{count}} existing word",
+        "merged_other": "Updated {{count}} existing words",
+        "addedAndMerged": "Imported {{added}} new and updated {{merged}} existing"
+      },
+      "errors": {
+        "invalidEncoding": "This file is not UTF-8 encoded. Convert it to UTF-8 and try again.",
+        "fileTooLarge": "This file is too large to import.",
+        "unsupportedFormat": "Only TXT and CSV files are supported.",
+        "malformedCsv": "Malformed CSV quoting",
+        "tooManyColumns": "Too many columns (expected up to 4)",
+        "emptyCanonical": "Word spelling is empty",
+        "invalidLanguage": "Invalid language tag",
+        "invalidSource": "Invalid source (expected manual or learned)"
+      }
+    },
+    "export": {
+      "csv": "Export as CSV…",
+      "txt": "Export as TXT…",
+      "csvTitle": "Export dictionary as CSV",
+      "csvFilter": "CSV file",
+      "txtTitle": "Export dictionary as TXT",
+      "txtFilter": "Text file",
+      "exported": "Dictionary exported"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "close": "Close",
+    "sections": {
+      "general": "General",
+      "dictation": "Dictation",
+      "speech": "Speech",
+      "llm": "Smart processing",
+      "advanced": "Advanced",
+      "about": "About"
+    },
+    "groups": {
+      "language": "Language",
+      "recording": "Recording",
+      "theme": "Theme",
+      "application": "Application",
+      "updates": "Updates",
+      "reset": "Reset",
+      "speechModels": "Speech models",
+      "languageModels": "Language models",
+      "shortcuts": "Shortcuts",
+      "dictation": "Dictation",
+      "textCleanup": "Text cleanup",
+      "translation": "Voice translation",
+      "ask": "Ask anything",
+      "correction": "Post-recognition correction",
+      "history": "Recordings & history",
+      "learning": "Vocabulary learning",
+      "inserting": "Inserting text",
+      "pasteRestore": "Clipboard restore",
+      "primaryRecognition": "Speech recognition",
+      "fallbackRecognition": "Fallback on failure",
+      "shortcutBehavior": "Conflict notice",
+      "appearanceAndDisplay": "Appearance & display",
+      "sound": "Sound",
+      "output": "Output"
+    },
+    "interfaceLanguage": {
+      "title": "Interface language",
+      "description": "The language of VoiceDeck's interface",
+      "system": "System",
+      "noMatch": "No language found.",
+      "names": {
+        "en": "English",
+        "zh-CN": "Simplified Chinese",
+        "zh-TW": "Traditional Chinese"
+      }
+    },
+    "reset": {
+      "title": "Reset application preferences",
+      "description": "Language, theme, updates, and the window's size and position",
+      "action": "Restore…",
+      "confirmTitle": "Restore default settings?",
+      "confirmDescription": "The language, theme and update settings go back to their defaults, and the window to its original size and position.",
+      "confirm": "Restore",
+      "cancel": "Cancel"
+    },
+    "theme": {
+      "title": "Color scheme",
+      "description": "Light, dark, or match the system",
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "version": {
+      "title": "Version"
+    },
+    "updates": {
+      "automatic": {
+        "title": "Automatic updates",
+        "description": "Check for new versions in the background"
+      },
+      "manual": {
+        "title": "Check now"
+      },
+      "check": "Check for Updates…"
+    },
+    "models": {
+      "groups": {
+        "local": {
+          "title": "On-device models",
+          "description": "Downloaded to this computer for offline speech recognition"
+        },
+        "system": {
+          "title": "System models",
+          "description": "Managed by the system — language speech packs can be downloaded below"
+        },
+        "cloud": {
+          "title": "Cloud models",
+          "description": "Run online with your own API key — no download needed"
+        }
+      },
+      "none": {
+        "title": "No models to download yet",
+        "description": "Models you can download for offline dictation will be listed here"
+      },
+      "cancel": "Cancel",
+      "download": "Download",
+      "import": {
+        "action": "Import…",
+        "importing": "Importing…",
+        "dialogTitle": "Choose folder for {{name}}",
+        "succeeded": "{{name}} imported",
+        "errors": {
+          "missingFiles": "Required model files were not found in the selected folder ({{files}})",
+          "notFound": "The selected model files could not be found",
+          "checksumMismatch": "The selected model files do not match the expected checksum or size",
+          "alreadyExists": "This model is currently in use or being downloaded",
+          "modelStore": "The model could not be imported. Make sure its files are intact and try again",
+          "storage": "The model files could not be read or copied. Check permissions and free disk space",
+          "unsupported": "This model cannot be imported from local files"
+        }
+      },
+      "installed": "{{name}} is ready",
+      "inUse": "In use",
+      "use": "Use",
+      "delete": "Delete",
+      "providedBySystem": "Provided by system",
+      "cloud": "Cloud",
+      "systemNames": {
+        "system-speech": "System Speech Recognition",
+        "system-llm": "System Language Model",
+        "system-translate": "System Translation"
+      },
+      "detailsWithStatus": "{{details}} · {{status}}",
+      "details_one": "{{size}} MB · {{count}} language",
+      "details_other": "{{size}} MB · {{count}} languages",
+      "systemDetails_one": "Provided by system · {{count}} language",
+      "systemDetails_other": "Provided by system · {{count}} languages",
+      "cloudDetails_one": "Cloud · {{count}} language",
+      "cloudDetails_other": "Cloud · {{count}} languages",
+      "status": {
+        "available": "Available",
+        "needsSecret": "Needs API key",
+        "keySaved": "Key saved"
+      },
+      "kind": {
+        "local": "On-device",
+        "system": "System",
+        "cloud": "Cloud"
+      },
+      "secret": {
+        "add": "Set key…",
+        "replace": "Replace key…",
+        "remove": "Remove API key",
+        "addTitle": "Set API key for {{name}}",
+        "replaceTitle": "Replace API key for {{name}}",
+        "addDescription": "Saved in your system keychain. It will not be shown again after saving.",
+        "replaceDescription": "An API key is already saved. Enter a new key to replace it.",
+        "field": "API key",
+        "placeholder": "Enter API key",
+        "replacePlaceholder": "Enter new API key",
+        "save": "Save key",
+        "cancel": "Cancel",
+        "saved": "API key saved for {{name}}",
+        "removed": "API key removed for {{name}}",
+        "removeConfirm": {
+          "title": "Remove API key for {{name}}?",
+          "description": "This cloud model cannot be used until an API key is added again.",
+          "confirm": "Remove key",
+          "cancel": "Cancel"
+        }
+      },
+      "compatibility": {
+        "unsupportedLanguages": "{{model}} does not support {{languages}}. Remove unsupported languages or switch to another model.",
+        "tooManyLanguages": "{{model}} supports up to {{max}} languages at a time. Remove extra languages or switch to another model.",
+        "unsupportedCombination": "{{model}} does not support this combination of languages. Change your dictation languages or switch to another model."
+      },
+      "systemAssets": {
+        "title": "Language speech packs",
+        "checking": "Checking system speech packs…",
+        "unavailable": "System Speech Recognition requires macOS {{version}} or later.",
+        "noLanguages": "Choose recognition languages in Dictation settings to check their speech packs.",
+        "downloadingLabel": "Downloading…",
+        "installed": "System speech pack for {{language}} is ready",
+        "status": {
+          "installed": "Installed",
+          "downloadable": "Downloadable",
+          "downloading": "Downloading",
+          "unsupported": "Unsupported",
+          "downloaded": "Ready"
+        },
+        "slots": {
+          "summary": "Reserved {{used}} / {{max}}",
+          "manage": "Manage slots…",
+          "manageTitle": "Reserved speech packs",
+          "manageDescription": "The system allows up to {{max}} reserved languages at once (currently {{used}} / {{max}}). Releasing a language lets the system reclaim its storage if needed.",
+          "fullTitle": "Speech pack slots are full",
+          "fullDescription": "The system allows up to {{max}} reserved languages at once (currently {{used}} / {{max}}). Release a language below before downloading {{language}}.",
+          "readyToDownload": "A slot is now free ({{used}} / {{max}}). You can download {{language}} now.",
+          "empty": "No languages are currently reserved.",
+          "release": "Release",
+          "released": "Released reserved slot for {{language}}",
+          "continueDownload": "Download {{language}}",
+          "close": "Close"
+        },
+        "managedNote": "System speech packs are managed by the operating system and are only downloaded when you click Download.",
+        "managedNoteWithSlots": "Speech packs are managed by the OS and downloaded only when you click Download. This app can reserve up to {{max}} packs ({{used}} / {{max}} used); released packs stay ready until the OS reclaims them.",
+        "firstLanguageOnly": "Recognizes only the first language in your language list."
+      },
+      "deleteConfirm": {
+        "title": "Delete {{name}}?",
+        "description": "It has to be downloaded again to be used.",
+        "confirm": "Delete",
+        "cancel": "Cancel"
+      },
+      "keep": {
+        "title": "Keep the model in memory",
+        "description": "In memory it starts recognising at once; taking it out frees memory and keeps the model",
+        "always": "Always",
+        "minutes": "Take out after {{count}} min unused",
+        "idleMinutes": "Unload after {{count}} min idle",
+        "immediate": "Immediately"
+      },
+      "location": "Stored in",
+      "searchPlaceholder": "Search models",
+      "searchClear": "Clear search",
+      "noSearchResults": "No matching models",
+      "systemProvidedShort": "System",
+      "languagesCount_one": "{{count}} language",
+      "languagesCount_other": "{{count}} languages",
+      "progress": {
+        "downloadingWithTotal": "Downloading {{percent}}% / {{total}}",
+        "downloading": "Downloading {{percent}}%",
+        "verifying": "Verifying…",
+        "unpacking": "Unpacking…"
+      },
+      "inlineDelete": {
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "deleted": "Deleted {{name}}"
+      },
+      "emptyEngine": {
+        "local": "No on-device models available",
+        "cloud": "No cloud services available",
+        "llm": "No language models available"
+      },
+      "engine": {
+        "title": "Speech recognition provider",
+        "placeholder": "Choose provider",
+        "options": {
+          "system": "System speech",
+          "local": "Local models",
+          "cloud": "Cloud providers"
+        },
+        "unavailable": {
+          "unsupportedPlatform": "Not supported on this system",
+          "osVersionTooOld": "Requires macOS {{version}} or later",
+          "noModels": "No models available",
+          "notDownloaded": "No on-device model downloaded",
+          "localModelNotSelected": "No on-device model selected",
+          "cloudNotConfigured": "No cloud provider configured",
+          "cloudModelNotSelected": "No cloud model selected",
+          "needsSecret": "API key not set",
+          "sameAsPrimary": "Already used as primary",
+          "alreadyInFallback": "Already in fallback list",
+          "noReadyModel": "No ready model"
+        },
+        "description": "Choose where speech recognition runs",
+        "optionDescriptions": {
+          "system": "Built into the operating system, no model download needed",
+          "local": "Runs privately offline on this computer",
+          "cloud": "Connect to an online speech service with your API key"
+        }
+      },
+      "cloudProvider": {
+        "configure": "Configure",
+        "modelUnset": "Model not set",
+        "searchPlaceholder": "Search providers",
+        "noSearchResults": "No matching providers",
+        "dialogTitle": "Configure {{name}}",
+        "dialogDescription_one": "Supports {{count}} language. Set the API key, model, and endpoint for this provider.",
+        "dialogDescription_other": "Supports {{count}} languages. Set the API key, model, and endpoint for this provider.",
+        "apiKeyLabel": "API key",
+        "apiKeyPlaceholder": "Enter API key",
+        "apiKeySavedPlaceholder": "API key saved — leave blank to keep",
+        "apiKeyClearedPlaceholder": "Saved API key will be removed",
+        "apiKeyHint": "Saved in your system keychain and never shown again.",
+        "apiKeyClearHint": "Saving removes this provider's API key from your system keychain.",
+        "clearApiKey": "Remove key",
+        "keepApiKey": "Keep key",
+        "modelLabel": "Model",
+        "presetModelsLabel": "Presets:",
+        "modelPlaceholder": "Enter model name or pick a preset below",
+        "regionLabel": "Region",
+        "regionPlaceholder": "Choose region",
+        "customRegionOption": "Custom endpoint",
+        "endpointLabel": "Endpoint URL",
+        "endpointPlaceholder": "Enter ws:// or wss:// URL",
+        "endpointInvalid": "Enter a valid ws:// or wss:// URL without embedded credentials.",
+        "restoreDefaultEndpoint": "Reset default",
+        "save": "Save",
+        "cancel": "Cancel",
+        "saved": "Saved {{name}} settings"
+      },
+      "fallback": {
+        "toggle": "Use fallback on failure",
+        "listLabel": "Fallback order",
+        "moveUp": "Move {{name}} up",
+        "moveDown": "Move {{name}} down",
+        "remove": "Remove {{name}}",
+        "removedOnPrimaryChange": "Switched primary provider and removed it from fallbacks",
+        "description": "Automatically try the next option in order when the primary provider fails",
+        "addCandidate": "Add fallback",
+        "chooseEngine": "Choose engine",
+        "chooseLocalModel": "Choose local model",
+        "chooseCloudModel": "Choose cloud service",
+        "notDownloaded": "Not downloaded"
+      },
+      "llm": {
+        "sectionTitle": "Language models (translation, correction, ask)",
+        "usedBy": "Used by {{roles}}",
+        "localSize": "{{size}} MB",
+        "capabilities": {
+          "correct": "Correction",
+          "translate": "Translation",
+          "ask": "Ask"
+        },
+        "shortUsage": {
+          "correct": "Correction only",
+          "translate": "Translation only",
+          "ask": "Ask only"
+        },
+        "usage": {
+          "correct": "Correction only",
+          "translate": "Translation only",
+          "ask": "Asking only",
+          "both": "Correction & translation",
+          "correctAsk": "Correction & asking",
+          "translateAsk": "Translation & asking",
+          "all": "Correction, translation & asking"
+        },
+        "recommended": {
+          "correct": "Recommended for correction",
+          "translate": "Recommended for translation",
+          "ask": "Recommended for asking",
+          "both": "Recommended for correction & translation",
+          "correctAsk": "Recommended for correction & asking",
+          "translateAsk": "Recommended for translation & asking",
+          "all": "Recommended for correction, translation & asking"
+        },
+        "custom": {
+          "rowTitle": "Custom language model",
+          "rowDescription": "Connect a cloud API or local model server with a chat completions endpoint",
+          "addButton": "Add model",
+          "addTitle": "Add language model",
+          "addDialogDescription": "Choose a preset or enter a chat completions endpoint. You can change the model name at any time.",
+          "editTitle": "Edit language model",
+          "editDescription": "Update the endpoint, model name, API key, or tasks for this language model.",
+          "edit": "Edit",
+          "localServiceTag": "Local service",
+          "cloudApiTag": "Cloud API",
+          "noKey": "No key",
+          "presetLabel": "Preset",
+          "presetCustom": "Custom",
+          "presetCustomDescription": "Enter any chat completions endpoint",
+          "nameLabel": "Display name (optional)",
+          "namePlaceholder": "Leave blank to show the model name",
+          "endpointLabel": "Endpoint URL",
+          "endpointPlaceholder": "https://api.example.com/v1 or http://localhost:11434/v1",
+          "endpointPreview": "Request URL: {{url}}",
+          "endpointInvalid": "Enter a valid http:// or https:// URL without embedded credentials.",
+          "modelLabel": "Model name",
+          "modelPlaceholder": "Enter the model identifier expected by the server",
+          "apiKeyLabel": "API key (optional)",
+          "apiKeyPlaceholder": "Optional; leave blank for local model servers",
+          "apiKeySavedPlaceholder": "Key saved — leave blank to keep, or enter a new key to replace",
+          "apiKeyClearedPlaceholder": "Saved key will be removed when you save",
+          "apiKeyHint": "Stored in your system keychain and never written to the settings file.",
+          "apiKeyClearHint": "The stored key will be removed from your system keychain when saved.",
+          "clearApiKey": "Remove key",
+          "keepApiKey": "Keep saved key",
+          "capabilitiesLabel": "Use for",
+          "capabilitiesRequired": "Choose at least one task.",
+          "testConnection": "Test connection",
+          "cancelTest": "Cancel test",
+          "testing": "Testing connection…",
+          "testSucceeded": "Connection succeeded",
+          "testSucceededWithLatency": "Connection succeeded ({{ms}} ms)",
+          "testErrors": {
+            "invalidEndpoint": "Endpoint URL is invalid. Check that it starts with http:// or https://.",
+            "unreachable": "Could not reach this endpoint. Check the URL, your network, or whether the local model server is running.",
+            "timeout": "Connection timed out before the server responded. Check the URL and network.",
+            "authenticationFailed": "API key was rejected or lacks permission. Check that your key is correct.",
+            "modelNotFound": "Model name was not found or is not loaded on this server. Check the model name.",
+            "rateLimited": "Too many requests or quota exceeded. Try again later.",
+            "serviceError": "The server returned an unexpected error. Check the endpoint URL, model name, and API compatibility.",
+            "serviceErrorWithDetail": "The server returned an error: {{detail}}",
+            "cancelled": "Connection test cancelled."
+          },
+          "cancel": "Cancel",
+          "save": "Save",
+          "added": "Added {{name}}",
+          "updated": "Updated {{name}}",
+          "deleted": "Deleted {{name}}",
+          "deleteConfirm": {
+            "title": "Delete {{name}}?",
+            "description": "This removes the model configuration and any API key saved for it in your keychain.",
+            "confirm": "Delete",
+            "cancel": "Cancel"
+          }
+        },
+        "picker": {
+          "placeholder": "Choose a model",
+          "selectedUnavailableNotice": "The selected language model is unavailable right now. Choose another or set one up in Models.",
+          "none": "No language models are available on this computer yet.",
+          "noAvailable": "No language model is available right now. Set one up in Models first.",
+          "openModels": "Set up language models"
+        },
+        "switchInModels": "Change in Language models",
+        "summaryUnset": "Not selected yet",
+        "summaryUnavailable": "{{name}} (unavailable)",
+        "assignments": {
+          "title": "Smart models",
+          "noneAvailable": "Not ready",
+          "roles": {
+            "correct": {
+              "title": "Post-recognition correction",
+              "description": "Fix recognition mistakes and punctuation after dictating"
+            },
+            "translate": {
+              "title": "Translation",
+              "description": "Translate dictated speech into the target language"
+            },
+            "ask": {
+              "title": "Ask anything",
+              "description": "Answer spoken questions in the floating card"
+            }
+          },
+          "defaultModel": {
+            "title": "Default language model",
+            "description": "Used for correction, translation, and Ask anything"
+          },
+          "perFeature": {
+            "title": "Assign per feature",
+            "description": "Choose different models for correction, translation, and Ask anything"
+          }
+        },
+        "library": {
+          "title": "Model library",
+          "sourceLabel": "Model source",
+          "sourceDescription": "Download local models, connect cloud or local APIs, or view system models",
+          "configureAction": "Set up model",
+          "configured": "Configured",
+          "presets": "Popular services"
+        },
+        "sources": {
+          "local": "On-device",
+          "system": "System",
+          "remote": "Cloud & local API"
+        },
+        "sourceDescriptions": {
+          "local": "Run offline on this computer after downloading",
+          "remote": "Connect cloud APIs or local model servers",
+          "system": "Built into the operating system when supported by this device"
+        },
+        "emptyBySource": {
+          "local": "No downloadable language models yet",
+          "system": "No system language models on this platform",
+          "remote": "No cloud or local API models added yet"
+        }
+      },
+      "tabs": {
+        "label": "Model category",
+        "speech": "Speech recognition",
+        "language": "Language models"
+      },
+      "localSections": {
+        "onThisComputer": "On this computer",
+        "matchingLanguages": "Matches your languages",
+        "available": "Available to download",
+        "partialLanguages": "Supports part of your languages",
+        "paused": "Paused {{percent}}%",
+        "pausedWithBytes": "Paused {{percent}}% · {{downloaded}} / {{total}}",
+        "pausedBytesOnly": "Paused · {{downloaded}}",
+        "pause": "Pause",
+        "resume": "Resume",
+        "discard": "Discard"
+      }
+    },
+    "dictation": {
+      "languages": {
+        "title": "Recognition languages",
+        "noMatch": "No language found",
+        "search": "Search languages",
+        "separator": ", ",
+        "remove": "Remove",
+        "edit": "Edit…",
+        "cancel": "Cancel",
+        "done": "Done",
+        "none": "None chosen yet",
+        "summary": "{{names}} and {{count}} in all",
+        "add": "Add languages",
+        "addAction": "Add",
+        "dialog": "One language recognizes best; with more, VoiceDeck tells which one you speak",
+        "addHint": "You can choose more than one"
+      },
+      "microphone": {
+        "title": "Microphone",
+        "description": "Where your voice is recorded from",
+        "system": "System default",
+        "disconnected": "Disconnected microphone"
+      },
+      "shortcut": {
+        "modes": {
+          "hold-to-talk": "Hold to talk",
+          "toggle-on-press": "Press to start and stop",
+          "double-tap-toggle": "Double-tap to start and stop"
+        },
+        "emoji": "While Fn dictates, press Fn + E for emoji and symbols",
+        "portalLimitations": "This desktop session requires a main key in every shortcut. Modifier-only shortcuts, double-tap, and pressing Esc to cancel while recording are unavailable.",
+        "recorder": {
+          "changeLabel": "Change shortcut",
+          "recordingLabel": "Recording shortcut",
+          "notSet": "Not set",
+          "errors": {
+            "modifierOnlyUnsupported": "This desktop session requires a main key in every shortcut",
+            "needsModifier": "Combine this key with a modifier key",
+            "needsNonShiftModifier": "Use Ctrl, Alt, or Win/Super/⌘ with typing or editing keys",
+            "capsLockOnlyAlone": "Caps Lock can only be used on its own",
+            "shiftAloneUnsupported": "Shift on its own cannot be used as a shortcut",
+            "fnUnsupported": "The Fn key cannot be used as a shortcut on this system",
+            "fnReplacedKey": "Fn cannot be combined with Backspace, arrow keys, or Return on macOS",
+            "keyUnsupportedOnPlatform": "This key is not supported as a shortcut on this platform",
+            "duplicateModifierSide": "This desktop session cannot combine left and right sides of the same modifier",
+            "mouseSideUnsupported": "Mouse side buttons are unavailable in this desktop session",
+            "bareEscapeUnsupported": "Esc on its own is reserved for cancelling",
+            "duplicateShortcut": "This shortcut is already used by another action"
+          }
+        },
+        "keyRow": {
+          "title": "Dictation shortcut",
+          "description": "Press this shortcut in any app to start or stop dictating"
+        },
+        "behaviorRow": {
+          "title": "Shortcut behavior",
+          "description": "Choose whether pressing toggles, holds, or double-taps recording"
+        }
+      },
+      "sharedNotice": {
+        "title": "Shortcut conflict alerts",
+        "description": "Tell me in the capsule when another app also uses this shortcut"
+      },
+      "fillers": {
+        "title": "Remove filler words",
+        "description": "Take out sounds like “uh” and “hmm”"
+      },
+      "audioRetention": {
+        "title": "Keep recordings",
+        "description": "Save dictation audio on this computer so you can replay or export it from History",
+        "off": "Don't save",
+        "days_one": "{{count}} day",
+        "days_other": "{{count}} days",
+        "forever": "Forever",
+        "disableConfirm": {
+          "title": "Stop saving recordings?",
+          "description": "Existing recordings will be deleted from this computer. Your dictated text stays in History. This cannot be undone.",
+          "confirm": "Delete recordings & turn off",
+          "cancel": "Cancel"
+        }
+      },
+      "keys": {
+        "fn": "Fn",
+        "caps-lock": "Caps Lock",
+        "left-shift": "Left ⇧",
+        "right-shift": "Right ⇧",
+        "left-control": "Left ⌃",
+        "right-control": "Right ⌃",
+        "left-alt": "Left ⌥",
+        "right-alt": "Right ⌥",
+        "left-meta": "Left ⌘",
+        "right-meta": "Right ⌘",
+        "mouse-side-forward": "Mouse forward",
+        "mouse-side-back": "Mouse back"
+      },
+      "output": {
+        "title": "When text appears",
+        "description": "Live at the cursor, as you speak, or all at once when you stop",
+        "options": {
+          "live": "Live at cursor",
+          "while-speaking": "While speaking",
+          "at-the-end": "When you stop"
+        },
+        "optionDescriptions": {
+          "live": "Text appears as you speak and may be rewritten as recognition updates. May be unstable in some apps.",
+          "while-speaking": "Inserts each finished phrase as you pause.",
+          "at-the-end": "Inserts all text once you stop."
+        },
+        "liveNotice": "Text appears at the cursor as you speak and tentative words may be rewritten. This may be unstable in some apps."
+      },
+      "chineseScript": {
+        "title": "Chinese script",
+        "description": "Write recognized Chinese in simplified or traditional characters",
+        "options": {
+          "as-transcribed": "As recognized",
+          "simplified": "Simplified",
+          "traditional-taiwan": "Traditional (Taiwan)",
+          "traditional-hong-kong": "Traditional (Hong Kong)"
+        }
+      },
+      "keysByName": {
+        "fn": "Fn",
+        "caps-lock": "Caps Lock",
+        "left-shift": "Left Shift",
+        "right-shift": "Right Shift",
+        "left-control": "Left Ctrl",
+        "right-control": "Right Ctrl",
+        "left-alt": "Left Alt",
+        "right-alt": "Right Alt",
+        "left-meta": "Left Win",
+        "right-meta": "Right Win",
+        "mouse-side-forward": "Mouse Forward",
+        "mouse-side-back": "Mouse Back"
+      },
+      "keysOnLinux": {
+        "left-meta": "Left Super",
+        "right-meta": "Right Super"
+      },
+      "keysUnsided": {
+        "control": "Ctrl",
+        "alt": "Alt",
+        "shift": "Shift",
+        "meta": "Super"
+      },
+      "namedKeys": {
+        "space": "Space",
+        "return": "Return",
+        "tab": "Tab",
+        "escape": "Esc",
+        "backspace": "Backspace",
+        "delete": "Delete",
+        "insert": "Insert",
+        "home": "Home",
+        "end": "End",
+        "pageup": "Page Up",
+        "pagedown": "Page Down",
+        "arrowleft": "←",
+        "arrowright": "→",
+        "arrowup": "↑",
+        "arrowdown": "↓",
+        "printscreen": "Print Screen",
+        "scrolllock": "Scroll Lock",
+        "pause": "Pause",
+        "contextmenu": "Menu",
+        "help": "Help"
+      },
+      "audioExportFormat": {
+        "title": "Recording format",
+        "description": "Audio format for newly saved recordings; exports keep each file's original format without re-encoding",
+        "options": {
+          "wav": "WAV (.wav)",
+          "mp3": "MP3 (.mp3)"
+        },
+        "optionDescriptions": {
+          "wav": "Uncompressed lossless audio",
+          "mp3": "Smaller compressed file"
+        }
+      }
+    },
+    "inserting": {
+      "method": {
+        "title": "How text is inserted",
+        "description": "How dictated text reaches the app you are typing in",
+        "options": {
+          "paste-with-clipboard-restore": "Paste, then restore the clipboard",
+          "paste-keeping-text": "Paste and keep it on the clipboard",
+          "simulated-typing": "Type it out",
+          "copy-only": "Copy only"
+        },
+        "copyUnavailable": "Unavailable in this desktop session (no background clipboard access)",
+        "backgroundClipboardNotice": "This desktop session does not allow background clipboard access. Paste options automatically type text out instead, and Copy only is unavailable."
+      },
+      "pasteShortcut": {
+        "title": "Paste shortcut",
+        "description": "Key combination sent when inserting text by pasting",
+        "options": {
+          "standard": "Standard paste",
+          "ctrl-shift-v": "Ctrl+Shift+V",
+          "shift-insert": "Shift+Insert"
+        },
+        "optionDescriptions": {
+          "standard": "The system's standard paste shortcut",
+          "ctrl-shift-v": "For terminal emulators that paste with Ctrl+Shift+V",
+          "shift-insert": "For terminals and editors that paste with Shift+Insert"
+        }
+      },
+      "waits": {
+        "default": "Default",
+        "quietAfterReadMs": {
+          "title": "Restore after the paste is read",
+          "description": "Milliseconds to wait once the app has read the text"
+        },
+        "unreadTimeoutMs": {
+          "title": "Restore when nothing reads it",
+          "description": "Milliseconds to wait for an app to take the text"
+        },
+        "afterFailedPasteMs": {
+          "title": "Keep after a failed paste",
+          "description": "Milliseconds the text stays on the clipboard"
+        },
+        "unitMs": "ms"
+      },
+      "outputMode": {
+        "title": "Output method",
+        "description": "How dictated text is delivered to the active application",
+        "options": {
+          "paste": "Paste via clipboard",
+          "typing": "Simulated typing",
+          "copy": "Copy only"
+        },
+        "optionDescriptions": {
+          "paste": "Fastest and works with all characters",
+          "typing": "Types text directly without touching the clipboard",
+          "copy": "Copies recognized text to the clipboard for manual pasting"
+        }
+      },
+      "keepInClipboard": {
+        "title": "Keep in clipboard after pasting",
+        "description": "Leave the dictated text on the clipboard instead of restoring what was copied before"
+      }
+    },
+    "fillers": {
+      "custom": {
+        "title": "Your filler words",
+        "description": "One per line, taken out in any language",
+        "placeholder": "Enter one filler word per line"
+      }
+    },
+    "correction": {
+      "enabled": {
+        "title": "Correct recognized text",
+        "description": "Use a language model to fix recognition mistakes and punctuation after dictating"
+      },
+      "inactive": {
+        "noModelSelected": "Correction is on, but it will not run until you choose an available language model.",
+        "emptyPrompt": "Correction is on, but it will not run while the prompt is empty."
+      },
+      "model": {
+        "title": "Correction model",
+        "description": "The language model used to correct recognized text",
+        "loading": "Checking available language models…",
+        "none": "No language models are available on this computer.",
+        "local": "Runs on this computer",
+        "unavailable": "Unavailable"
+      },
+      "prompt": {
+        "title": "Correction prompt",
+        "description": "Instructions telling the language model how to correct recognized text",
+        "reset": "Restore initial"
+      }
+    },
+    "learning": {
+      "enabled": {
+        "title": "Vocabulary learning",
+        "description": "Locally learn terms from corrections and History edits without uploading any text. Suggestions go to Pending review until you accept them."
+      }
+    },
+    "shortcuts": {
+      "actions": {
+        "dictate": "Dictation",
+        "translate": "Translation",
+        "ask": "Ask anything"
+      },
+      "triggerModeLabel": "{{action}} trigger mode",
+      "recorder": {
+        "title": "{{action}} shortcut",
+        "pressNew": "Press a new shortcut…",
+        "quickPick": "Or choose directly:",
+        "cancel": "Cancel",
+        "edit": "Edit",
+        "description": "Press keys on your keyboard to set the shortcut, or press ⌫ to clear.",
+        "reset": "Reset",
+        "save": "Save"
+      },
+      "columns": {
+        "action": "Feature",
+        "key": "Shortcut",
+        "trigger": "Trigger"
+      },
+      "modeLabels": {
+        "hold-to-talk": "Hold",
+        "toggle-on-press": "Toggle",
+        "double-tap-toggle": "Double-tap"
+      }
+    },
+    "translation": {
+      "shortcut": {
+        "title": "Translation shortcut",
+        "description": "Press to speak and output translated text directly"
+      },
+      "targetLanguage": {
+        "title": "Target language",
+        "none": "None chosen yet",
+        "choose": "Choose…",
+        "change": "Change…",
+        "clear": "Clear",
+        "dialog": "Dictated speech is translated into this language before being inserted"
+      },
+      "model": {
+        "title": "Translation model",
+        "description": "The model used to translate dictated text"
+      },
+      "systemNotice": {
+        "notInstalled": "Offline translation language packs are not installed for {{languages}}. Download them in System Settings → General → Language & Region → Translation Languages…",
+        "unsupported": "System Translation does not support translating between {{languages}} and the target language.",
+        "notInstalledAndUnsupported": "Offline translation packs are not installed for {{missing}} (download in System Settings → General → Language & Region → Translation Languages…), and System Translation does not support {{unsupported}}."
+      }
+    },
+    "ask": {
+      "shortcut": {
+        "title": "Ask shortcut",
+        "description": "Press to ask a question by voice in the floating card"
+      },
+      "model": {
+        "title": "Ask model",
+        "description": "Language model used to answer your questions"
+      }
+    },
+    "sound": {
+      "muteWhileRecording": {
+        "title": "Mute while recording",
+        "description": "Mute other system audio while dictating"
+      },
+      "cue": {
+        "title": "Sound cues",
+        "description": "Play subtle cues when recording starts and stops"
+      },
+      "outputDevice": {
+        "title": "Output device",
+        "description": "Speakers or headphones used for sound cues and playback",
+        "system": "System default",
+        "disconnected": "Disconnected output device"
+      },
+      "volume": {
+        "title": "Volume",
+        "description": "Loudness of recording sound cues"
+      }
+    },
+    "history": {
+      "enabled": {
+        "title": "Save history",
+        "description": "Keep dictation records locally for review and search"
+      },
+      "recordingsFolder": {
+        "title": "Recordings folder",
+        "defaultDescription": "Local folder where saved recordings are stored",
+        "reveal": {
+          "macos": "Open recordings in Finder",
+          "windows": "Open recordings in Explorer",
+          "other": "Open recordings folder"
+        }
+      },
+      "clear": {
+        "title": "Clear history",
+        "description": "Delete all saved history entries and recordings on this computer",
+        "action": "Clear…",
+        "confirmTitle": "Clear all history?",
+        "confirmDescription": "All dictation history and saved recordings on this computer will be removed and cannot be recovered.",
+        "confirm": "Clear",
+        "cancel": "Cancel",
+        "cleared": "History cleared"
+      },
+      "retention": {
+        "title": "History retention",
+        "description": "Automatically remove older history records after this period",
+        "days_one": "Keep for {{count}} day",
+        "days_other": "Keep for {{count}} days",
+        "oneYear": "Keep for 1 year",
+        "forever": "Keep forever"
+      }
+    },
+    "advanced": {
+      "app": {
+        "startHidden": {
+          "title": "Start hidden",
+          "description": "Launch in the background without opening the main window"
+        },
+        "launchAtLogin": {
+          "title": "Launch at login",
+          "description": "Automatically open VoiceDeck when you sign in"
+        },
+        "showTrayIcon": {
+          "title": "Show tray icon",
+          "description": "Keep a quick-access icon in the menu bar or system tray"
+        },
+        "overlay": {
+          "title": "Floating overlay",
+          "description": "Show the floating capsule while listening or processing"
+        },
+        "overlayPosition": {
+          "title": "Overlay position",
+          "description": "Where the floating capsule appears on screen",
+          "options": {
+            "bottom": "Bottom of screen",
+            "top": "Top of screen"
+          }
+        },
+        "unloadModel": {
+          "title": "Unload model",
+          "description": "Free memory after the local model stays idle"
+        }
+      }
+    }
+  },
+  "updates": {
+    "notes": "What's new",
+    "checking": {
+      "title": "Checking for updates…"
+    },
+    "unavailable": {
+      "title": "Updates unavailable",
+      "description": "This build does not check for updates."
+    },
+    "latest": {
+      "title": "You're up to date",
+      "description": "VoiceDeck {{version}} is the latest version."
+    },
+    "available": {
+      "title": "VoiceDeck {{version}} is available",
+      "description": "A new version is ready to download."
+    },
+    "downloading": {
+      "title": "Downloading VoiceDeck {{version}}…"
+    },
+    "ready": {
+      "title": "VoiceDeck {{version}} is ready to install",
+      "description": "Restart VoiceDeck to finish updating."
+    },
+    "failed": {
+      "title": "Update failed",
+      "description": "Check your connection and try again."
+    },
+    "actions": {
+      "ok": "OK",
+      "download": "Download",
+      "later": "Later",
+      "skip": "Skip This Version",
+      "restart": "Restart",
+      "cancel": "Cancel"
+    }
+  },
+  "native": {
+    "menu": {
+      "about": "About {{name}}",
+      "checkForUpdates": "Check for Updates…",
+      "settings": "Settings…",
+      "services": "Services",
+      "hide": "Hide {{name}}",
+      "hideOthers": "Hide Others",
+      "showAll": "Show All",
+      "quit": "Quit {{name}}",
+      "file": "File",
+      "closeWindow": "Close Window",
+      "edit": "Edit",
+      "undo": "Undo",
+      "redo": "Redo",
+      "cut": "Cut",
+      "copy": "Copy",
+      "paste": "Paste",
+      "selectAll": "Select All",
+      "view": "View",
+      "home": "Home",
+      "history": "History",
+      "dictionary": "Dictionary",
+      "fullscreen": "Toggle Full Screen",
+      "window": "Window",
+      "minimize": "Minimize",
+      "zoom": "Zoom",
+      "bringAllToFront": "Bring All to Front",
+      "help": "Help",
+      "feedback": "Send Feedback…",
+      "openLogsFolder": "Open Logs Folder"
+    },
+    "tray": {
+      "startDictation": "Start Dictation",
+      "startDictationWithShortcut": "Start Dictation ({{shortcut}})",
+      "stopDictation": "Stop Dictation",
+      "stopDictationWithShortcut": "Stop Dictation ({{shortcut}})",
+      "processing": "Processing…",
+      "translate": "Translate",
+      "translateWithShortcut": "Translate ({{shortcut}})",
+      "ask": "Ask Anything",
+      "askWithShortcut": "Ask Anything ({{shortcut}})",
+      "pauseShortcuts": "Pause Shortcuts",
+      "resumeShortcuts": "Resume Shortcuts",
+      "show": "Open Main Window",
+      "settings": "Settings…",
+      "history": "History",
+      "checkForUpdates": "Check for Updates…",
+      "openLogsFolder": "Open Logs Folder",
+      "about": "About {{name}}",
+      "quit": "Quit {{name}}",
+      "tooltipListening": "{{name}} — Listening",
+      "tooltipProcessing": "{{name}} — Processing",
+      "tooltipPaused": "{{name}} — Shortcuts Paused"
+    },
+    "shortcuts": {
+      "dictate": "Dictation shortcut",
+      "translate": "Translation shortcut",
+      "ask": "Ask shortcut",
+      "other": "Dictation shortcut ({{id}})"
+    }
+  },
+  "dictation": {
+    "failed": "The text could not be inserted",
+    "savedToHistory": "{{reason}} — saved to History",
+    "failedWithOriginal": "Processing failed — original text was not inserted",
+    "copyOriginal": "Copy original",
+    "originalCopied": "Original text copied",
+    "modelMissing": "Download a speech model to start dictating",
+    "modeNotReady": {
+      "targetLanguageMissing": "Choose a target language in Settings before translating",
+      "llmModelMissing": "Choose a language model in Settings before translating",
+      "llmModelUnavailable": "The selected translation language model is unavailable right now",
+      "llmModelLoading": "The language model is still loading. Try again in a moment",
+      "ask": {
+        "llmModelMissing": "Choose a language model for Ask anything in Settings first",
+        "llmModelUnavailable": "The selected language model for Ask anything is unavailable. Choose another one in Settings"
+      }
+    },
+    "error": "Dictation ran into a problem",
+    "permissions": {
+      "title": "Dictation needs permission",
+      "description": "Allow these to dictate with the shortcut",
+      "later": "Later",
+      "readyTitle": "All permissions allowed",
+      "readyDescription": "You can dictate with the shortcut now",
+      "done": "Done"
+    },
+    "shortcutsStopped": "The dictation shortcut stopped working",
+    "openSettings": "Open Settings",
+    "retry": "Try again",
+    "capsule": {
+      "listening": "Listening",
+      "transcribing": "Transcribing",
+      "polishing": "Refining",
+      "translating": "Translating",
+      "copied": "Copied",
+      "copiedCommandV": "Copied · ⌘V to paste",
+      "copiedCtrlV": "Copied · Ctrl+V to paste",
+      "copiedCtrlShiftV": "Copied · Ctrl+Shift+V to paste",
+      "copiedShiftInsert": "Copied · Shift+Insert to paste",
+      "noModel": "No speech model yet",
+      "modeNotReady": "Set up translation",
+      "modeNotReadyAsk": "Set up Ask anything first",
+      "llmModelLoading": "Language model is loading",
+      "microphoneNoSignal": "No sound from microphone",
+      "shared": "Shortcut in use elsewhere",
+      "errors": {
+        "validation": "Check settings",
+        "notFound": "Required item missing",
+        "alreadyExists": "Already exists",
+        "permissionDenied": "System permission needed",
+        "audioDevice": "Microphone unavailable",
+        "asrEngine": "Speech recognition failed",
+        "llmEngine": "Text processing failed",
+        "textInjection": "Couldn't insert text",
+        "hotkey": "Shortcut unavailable",
+        "storage": "Local storage failed",
+        "secretStore": "Keychain access failed",
+        "secretMissing": "API key missing",
+        "authenticationFailed": "Invalid API key",
+        "modelStore": "Model error, try again",
+        "systemSpeechAssetMissing": "System speech pack missing",
+        "systemSpeechQuotaFull": "Speech asset slots full",
+        "systemSpeechUnsupportedOsVersion": "System speech needs macOS {{version}}+",
+        "systemTranslationUnsupportedOsVersion": "Translation needs macOS {{version}}+",
+        "systemTranslationLanguagePackMissing": "Translation pack missing",
+        "systemTranslationUnsupportedLanguage": "Translation language unsupported",
+        "checksumMismatch": "Model file mismatch; update app",
+        "network": "Network interrupted, retry",
+        "rateLimited": "Too many requests",
+        "timeout": "Request timed out",
+        "cancelled": "Cancelled",
+        "unsupported": "Not supported here",
+        "unsupportedLanguage": "Language not supported",
+        "unsupportedLanguageCombination": "Languages not supported together",
+        "unsupportedLanguageVariants": "Use one variant per language",
+        "internal": "Internal app error",
+        "other": "Something went wrong",
+        "permissions": {
+          "microphone": "Microphone permission needed",
+          "accessibility": "Accessibility permission needed",
+          "inputMonitoring": "Input monitoring needed",
+          "systemAudio": "System audio permission needed",
+          "portalGlobalShortcuts": "Shortcut access declined",
+          "portalRemoteInput": "Remote input declined"
+        }
+      }
+    },
+    "unavailable": "Dictation could not start"
+  },
+  "askCard": {
+    "thinking": "Thinking…",
+    "copyAnswer": "Copy answer",
+    "copyQuestion": "Copy question",
+    "copied": "Copied",
+    "close": "Close",
+    "truncated": "The answer reached the length limit and was shortened.",
+    "failed": "Could not get an answer",
+    "openSettings": "Open settings"
+  },
+  "onboarding": {
+    "back": "Back",
+    "continue": "Continue",
+    "finish": "Start using VoiceDeck",
+    "language": {
+      "title": "Speak instead of typing, in any app",
+      "description": "First, pick the languages you dictate in",
+      "missing": "Pick at least one language to continue"
+    },
+    "permissions": {
+      "title_one": "Allow one permission, then you're set",
+      "title_other": "Allow access, then you're set",
+      "description_one": "Your computer asks before an app can use this permission",
+      "description_other": "Your computer asks before any app can listen or type for you",
+      "group_one": "Permission",
+      "group_other": "Permissions",
+      "allowed": "Allowed",
+      "allow": "Allow",
+      "turnOn": "Turn on VoiceDeck in your system settings, then come back here",
+      "missing_one": "Allow this permission to continue",
+      "missing_other": "Allow all to continue",
+      "microphone": {
+        "title": "Microphone",
+        "description": "So VoiceDeck can hear you. Speech becomes text on this computer and is never uploaded"
+      },
+      "accessibility": {
+        "title": "Accessibility",
+        "description": "So your shortcut works in every app and the text lands where your cursor is"
+      },
+      "inputMonitoring": {
+        "title": "Input Monitoring",
+        "description": "So your shortcut works in every app"
+      },
+      "systemAudio": {
+        "title": "System audio",
+        "description": "So VoiceDeck can hear audio playing on this computer. Speech becomes text on this computer and is never uploaded"
+      },
+      "portalGlobalShortcuts": {
+        "title": "Global shortcuts",
+        "description": "Lets your shortcut work in every app via the desktop portal. Manage it in your desktop's system settings"
+      },
+      "portalRemoteInput": {
+        "title": "Remote input",
+        "description": "Lets VoiceDeck send keyboard input via the desktop portal. Manage or revoke it in your desktop's system settings"
+      }
+    },
+    "shortcut": {
+      "title": "Talk in any app, with one shortcut",
+      "description": "Pick the way that feels right; you can change it in Settings",
+      "group": "Starting and ending",
+      "missing": "Pick a way to start to continue",
+      "portalHint": "This desktop session requires a key combination; double-tap and Esc to cancel are unavailable.",
+      "steps": {
+        "click": "Click where you'd type",
+        "start": {
+          "toggle-on-press": "Press <keys/> and talk",
+          "hold-to-talk": "Hold <keys/> and talk",
+          "double-tap-toggle": "Press <keys/> twice, talk"
+        },
+        "end": {
+          "toggle-on-press": "Press again for the text",
+          "hold-to-talk": "Let go for the text",
+          "double-tap-toggle": "Twice again for the text"
+        }
+      }
+    },
+    "model": {
+      "title": "Choose a speech model",
+      "description": "The speech model turns your speech into text, right on this computer",
+      "missing": "Download a model to continue",
+      "missingChoose": "Choose a model to continue",
+      "downloading": "You can keep going while it downloads"
+    },
+    "try": {
+      "title": "Give it a try",
+      "description": "Click into the box below and say a sentence",
+      "placeholder": "Your words appear here",
+      "start": {
+        "toggle-on-press": "Press <keys/> and talk",
+        "hold-to-talk": "Hold <keys/> and talk",
+        "double-tap-toggle": "Press <keys/> twice and talk"
+      },
+      "speaking": {
+        "toggle-on-press": "Press <keys/> again when you're done",
+        "hold-to-talk": "Let go of <keys/> when you're done",
+        "double-tap-toggle": "Press <keys/> twice again when you're done"
+      },
+      "working": "Recognizing…",
+      "done": "You got it! Your words are in",
+      "notTyped": "Nothing landed. Click into the box first, then try again",
+      "failed": "That didn't work: {{message}}",
+      "noModel": "The model is still downloading; try once it's done",
+      "progress": "Downloading the model, {{percent}}%",
+      "silent": "I didn't hear anything. Try again and say a whole sentence"
+    },
+    "done": {
+      "title": "You're all set",
+      "description": "Use <keys/> in any app to talk",
+      "languages": "Dictation languages",
+      "model": "Speech model",
+      "shortcut": "How to start",
+      "hint": "You can change these in Settings at any time"
+    }
+  },
+  "errors": {
+    "validation": "A setting is not valid. Check it and try again",
+    "notFound": "Something needed could not be found",
+    "alreadyExists": "That already exists",
+    "permissionDenied": "A system permission is missing",
+    "audioDevice": "The microphone cannot be used. Check the microphone",
+    "asrEngine": "Speech recognition failed. Try again",
+    "llmEngine": "Text processing failed. Try again",
+    "textInjection": "The text could not be typed into the app",
+    "hotkey": "That shortcut cannot be set. Try another",
+    "storage": "Files on this computer could not be read or written",
+    "secretStore": "The keychain could not be read or written",
+    "secretMissing": "An API key is required for this service. Add it in Settings",
+    "authenticationFailed": "The API key was rejected. Check it in Settings and try again",
+    "modelStore": "The model download or local file has a problem. Try again later",
+    "systemSpeechAssetMissing": "The system speech pack for this language is not installed. Download it in Settings → Models",
+    "systemSpeechQuotaFull": "System speech asset slots are full. Release a reserved language in Settings → Models first",
+    "systemSpeechUnsupportedOsVersion": "System Speech Recognition requires macOS {{version}} or later",
+    "systemTranslationUnsupportedOsVersion": "System Translation requires macOS {{version}} or later",
+    "systemTranslationLanguagePackMissing": "The system translation language pack for this language pair is not installed. Download it in System Settings → General → Language & Region → Translation Languages…",
+    "systemTranslationUnsupportedLanguage": "System Translation does not support this source or target language",
+    "checksumMismatch": "The model file does not match what this version expects. Try again, or update the app if this keeps happening",
+    "network": "Network connection failed or was interrupted. Check your network and try again",
+    "rateLimited": "Too many requests. Try again later",
+    "timeout": "No answer in time. Try again",
+    "cancelled": "Cancelled",
+    "unsupported": "This computer does not support this",
+    "unsupportedLanguage": "The selected speech model does not support one of your dictation languages",
+    "unsupportedLanguageCombination": "The selected speech model does not support this combination of languages",
+    "unsupportedLanguageVariants": "System speech can only use one writing system or region of a language at a time. Keep one variant or switch to another model",
+    "internal": "Something went wrong in the app. Try again",
+    "other": "Something went wrong. Try again",
+    "unknown": "Something went wrong. Try again",
+    "permissions": {
+      "microphone": "Microphone permission is needed",
+      "accessibility": "Accessibility permission is needed",
+      "inputMonitoring": "Input Monitoring permission is needed",
+      "systemAudio": "System audio recording permission is needed",
+      "portalGlobalShortcuts": "Global shortcuts authorization was declined. Allow it when prompted or in your desktop's system settings",
+      "portalRemoteInput": "Remote input authorization was declined. Allow keyboard input when prompted or in your desktop's system settings"
+    },
+    "llmUnavailable": {
+      "helperMissing": "Not available in this build",
+      "unsupportedOsVersion": "Requires a newer system version",
+      "systemTranslationUnsupportedOsVersion": "System Translation requires macOS {{version}} or later",
+      "featureDisabled": "Turned off in System Settings",
+      "unsupportedHardware": "This computer's hardware does not support this model",
+      "modelNotReady": "The system model is still getting ready",
+      "secretMissing": "Needs an API key",
+      "other": "Unavailable right now"
+    },
+    "systemAudioUnavailable": {
+      "unsupportedOsVersion": "Requires a newer system version",
+      "unsupportedPlatform": "Not available on this platform",
+      "other": "Unavailable right now"
+    }
+  },
+  "prompts": {
+    "correction": "Fix speech recognition mistakes (misheard words, homophones, typos, and punctuation) and remove spoken hesitation sounds and meaningless filler words unless they carry real meaning. Keep the original language, meaning, and tone. Do not add information, omit meaningful content, summarize, or answer anything. Output only the corrected text.",
+    "translation": "Translate the following dictated text into the language identified by BCP 47 tag {target_language}. Keep the original meaning, formatting, and tone. Do not add explanations, notes, or quotation marks. Output only the translated text.",
+    "ask": "Answer the user's spoken question clearly and concisely in the same language as the question. Return plain text without unnecessary preamble."
+  }
+}

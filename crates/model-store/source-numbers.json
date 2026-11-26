@@ -1,0 +1,19 @@
+{
+  "facts": [
+    {
+      "file": "src/catalog.rs",
+      "number": "4",
+      "why": "length of the device names Windows keeps, such as COM1"
+    },
+    {
+      "file": "src/layout.rs",
+      "number": "4",
+      "why": "number of parts in a trash folder name, which the same file writes"
+    },
+    {
+      "file": "src/layout.rs",
+      "number": "3",
+      "why": "position of the model id among those parts"
+    }
+  ]
+}

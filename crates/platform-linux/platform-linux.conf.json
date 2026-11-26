@@ -1,0 +1,30 @@
+{
+  "x11": {
+    "startTimeoutMs": 5000,
+    "grabSyncTimeoutMs": 2000,
+    "syntheticKeySuppressionMs": 100
+  },
+  "wayland": {
+    "portalConnectTimeoutMs": 3000,
+    "portalAuthorizationTimeoutMs": 120000,
+    "pasteModifierDelayMs": 10
+  },
+  "insertion": {
+    "restoreQuietAfterReadMs": 200,
+    "restoreUnreadTimeoutMs": 8000,
+    "restoreAfterFailedPasteMs": 500,
+    "replaceKeyIntervalMs": 2,
+    "typingKeyIntervalMs": 2,
+    "clipboardStartTimeoutMs": 5000,
+    "clipboardRequestTimeoutMs": 1500,
+    "clipboardIncrChunkTimeoutMs": 1500,
+    "maxRestoreTargetBytes": 8388608,
+    "maxRestoreTotalBytes": 16777216,
+    "keymapSyncDelayMs": 15,
+    "keymapRestoreDelayMs": 30
+  },
+  "secrets": {
+    "dbusTimeoutMs": 5000,
+    "promptTimeoutMs": 120000
+  }
+}

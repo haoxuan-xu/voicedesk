@@ -1,0 +1,8 @@
+{
+  "connectTimeoutMs": 10000,
+  "trailingSilenceMs": 1200,
+  "finalizeTimeoutMs": 3000,
+  "audioChunkMs": 100,
+  "keepaliveIntervalMs": 4000,
+  "defaultHotwordWeight": 4
+}

@@ -1,0 +1,2 @@
+"NSMicrophoneUsageDescription" = "讓 VoiceDeck 聽到你的聲音，聲音只在這台電腦上轉成文字，不會上傳";
+"NSAudioCaptureUsageDescription" = "讓 VoiceDeck 聽到這台電腦播放的聲音，聲音只在這台電腦上轉成文字，不會上傳";

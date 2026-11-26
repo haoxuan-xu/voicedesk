@@ -1,0 +1,160 @@
+{
+  "dataFiles": ["src/keysym.rs", "src/x11/keys_data.rs"],
+  "facts": [
+    {
+      "file": "src/x11/keys.rs",
+      "number": "3",
+      "why": "number of main pointer buttons: left, middle and right"
+    },
+    {
+      "file": "src/x11/grabs.rs",
+      "number": "8",
+      "why": "number of modifier rows in the X11 core modifier map"
+    },
+    {
+      "file": "src/x11/connection.rs",
+      "number": "32",
+      "why": "bit width of 32-bit items in an X11 ClientMessage event"
+    },
+    {
+      "file": "src/x11/connection.rs",
+      "number": "5",
+      "why": "number of 32-bit data words in an X11 ClientMessage event"
+    },
+    {
+      "file": "src/x11/key_state.rs",
+      "number": "8",
+      "why": "bits per byte in X11 keymap and pointer button bitmasks"
+    },
+    {
+      "file": "src/x11/key_state.rs",
+      "number": "4",
+      "why": "bytes per 32-bit word in the XInput2 button bitmask"
+    },
+    {
+      "file": "src/x11/key_state.rs",
+      "number": "3",
+      "why": "X11 pointer button number for the right mouse button"
+    },
+    {
+      "file": "src/clipboard_contents.rs",
+      "number": "8",
+      "why": "bit width of 8-bit items in X11 selection properties"
+    },
+    {
+      "file": "src/clipboard_contents.rs",
+      "number": "16",
+      "why": "bit width of 16-bit items in X11 selection properties"
+    },
+    {
+      "file": "src/clipboard_contents.rs",
+      "number": "32",
+      "why": "bit width of 32-bit items in X11 selection properties"
+    },
+    {
+      "file": "src/x11/keymap.rs",
+      "number": "8",
+      "why": "number of modifier rows and bits per byte in X11 core keyboard maps"
+    },
+    {
+      "file": "src/x11/keymap.rs",
+      "number": "3",
+      "why": "row index where Mod1 begins after Shift, Lock and Control in the X11 modifier map"
+    },
+    {
+      "file": "src/x11/keymap.rs",
+      "number": "13",
+      "why": "bit offset of the XKB active group field in X11 core state masks"
+    },
+    {
+      "file": "src/x11/keymap.rs",
+      "number": "0x3",
+      "why": "two-bit mask extracting XKB active group index 0 through 3"
+    },
+    {
+      "file": "src/x11/clipboard_read.rs",
+      "number": "4",
+      "why": "bytes per 32-bit word in X11 properties and TARGETS atom lists"
+    },
+    {
+      "file": "src/x11/clipboard_read.rs",
+      "number": "3",
+      "why": "rounding offset for 4-byte aligned X11 property word lengths"
+    },
+    {
+      "file": "src/x11/clipboard_incr.rs",
+      "number": "4",
+      "why": "bytes per 32-bit word in X11 properties and request length alignment"
+    },
+    {
+      "file": "src/x11/clipboard_incr.rs",
+      "number": "3",
+      "why": "bit mask aligning X11 request chunk sizes to 4-byte words"
+    },
+    {
+      "file": "src/x11/clipboard_serve.rs",
+      "number": "4",
+      "why": "bytes per 32-bit X11 Atom in TARGETS and MULTIPLE replies"
+    },
+    {
+      "file": "src/x11/keyboard.rs",
+      "number": "32",
+      "why": "byte length of the X11 core QueryKeymap reply bitmask"
+    },
+    {
+      "file": "src/x11/modifier_guard.rs",
+      "number": "32",
+      "why": "byte length of X11 QueryKeymap and XInput QueryDeviceState key bitmasks"
+    },
+    {
+      "file": "src/x11/foreground.rs",
+      "number": "32",
+      "why": "bit width of 32-bit items in X11 _NET_ACTIVE_WINDOW and _NET_WM_PID window properties"
+    },
+    {
+      "file": "src/wayland/trigger.rs",
+      "number": "24",
+      "why": "highest XKB function key number supported in shortcuts (F1 through F24)"
+    },
+    {
+      "file": "src/wayland/token_store.rs",
+      "number": "0o600",
+      "why": "POSIX owner-only read and write permission mode for saved restore token files"
+    },
+    {
+      "file": "src/wayland/wire.rs",
+      "number": "0xFF000000",
+      "why": "minimum server-allocated object ID in the Wayland wire protocol"
+    },
+    {
+      "file": "src/wayland/wire.rs",
+      "number": "8",
+      "why": "byte length of a Wayland wire message header (two 32-bit words)"
+    },
+    {
+      "file": "src/wayland/wire.rs",
+      "number": "4",
+      "why": "byte width and alignment of 32-bit words in the Wayland wire protocol"
+    },
+    {
+      "file": "src/wayland/wire.rs",
+      "number": "3",
+      "why": "bit mask rounding Wayland string lengths up to 4-byte word alignment"
+    },
+    {
+      "file": "src/wayland/wire.rs",
+      "number": "16",
+      "why": "bit offset of message length inside the second Wayland wire header word"
+    },
+    {
+      "file": "src/wayland/wire.rs",
+      "number": "0xFFFF",
+      "why": "bit mask extracting the 16-bit opcode from the second Wayland wire header word"
+    },
+    {
+      "file": "src/wayland/data_control_state.rs",
+      "number": "3",
+      "why": "opcode of the primary_selection event in ext_data_control_device_v1 and zwlr_data_control_device_v1"
+    }
+  ]
+}

@@ -1,0 +1,1576 @@
+{
+  "nav": {
+    "home": "首頁",
+    "history": "歷史",
+    "dictionary": "詞典",
+    "settings": "設定",
+    "account": "帳號",
+    "tagline": "語音工作台",
+    "pages": "頁面"
+  },
+  "home": {
+    "shortcuts": {
+      "title": "快速鍵",
+      "notSet": "未設定"
+    },
+    "overview": {
+      "title": "概覽",
+      "period": "近 30 天"
+    },
+    "stats": {
+      "words": {
+        "label": "口述字數",
+        "note": "字"
+      },
+      "time": {
+        "label": "口述時長",
+        "note": "共 {{n}} 次"
+      },
+      "pace": {
+        "label": "平均語速",
+        "note": "字/分鐘"
+      },
+      "learned": {
+        "label": "已學詞條",
+        "note": "個"
+      },
+      "saved": {
+        "label": "節省時間",
+        "note": "以打字每分鐘 40 字估算"
+      }
+    },
+    "chart": {
+      "title": "每日字數",
+      "period": "最近 7 天",
+      "trend": "較前 7 天"
+    },
+    "modes": {
+      "dictate": {
+        "name": "聽寫",
+        "description": "按住說話，文字落在游標處"
+      },
+      "translate": {
+        "name": "翻譯",
+        "description": "說一種語言，輸出另一種"
+      },
+      "ask": {
+        "name": "隨便問",
+        "description": "語音提問，回答顯示在懸浮框裡"
+      }
+    }
+  },
+  "history": {
+    "search": "搜尋",
+    "today": "今天",
+    "yesterday": "昨天",
+    "noMatch": "沒有符合的記錄",
+    "copy": "複製",
+    "copyOriginal": "複製原文",
+    "original": "原文",
+    "exportOriginal": "原文：{{text}}",
+    "empty": {
+      "title": "還沒有歷史記錄",
+      "description": "口述過的內容會保存在這裡，只在這台電腦上"
+    },
+    "unavailable": {
+      "title": "無法開啟歷史記錄",
+      "description": "聽寫仍可正常使用，但無法檢視以往記錄，也不會儲存新的聽寫。{{reason}}"
+    },
+    "filter": "記錄類別",
+    "filters": {
+      "all": "全部",
+      "dictation": "聽寫",
+      "translate": "翻譯",
+      "ask": "隨便問"
+    },
+    "closeSearch": "關閉搜尋",
+    "cloudSync": "雲端同步未開啟",
+    "more": "更多",
+    "edit": "編輯",
+    "select": "選取",
+    "delete": "刪除",
+    "cancel": "取消",
+    "export": "匯出",
+    "retranscribe": "重新轉錄",
+    "retranscribing": "正在重新轉錄…",
+    "retranscribed": "已重新轉錄",
+    "transcriptionFailed": "轉錄失敗，可在右側選單重新轉錄",
+    "transcriptionFailedNoAudio": "轉錄失敗（錄音已過期或無法使用）",
+    "interrupted": "錄音意外中斷，可在右側選單重新轉錄",
+    "interruptedNoAudio": "錄音意外中斷（錄音已過期或無法使用）",
+    "exportRecording": "匯出錄音",
+    "exportedRecording": "錄音已匯出",
+    "exportedArchive": "歷史記錄已匯出",
+    "exportDialog": {
+      "recordingTitle": "匯出錄音",
+      "recordingFilter": "音訊檔案",
+      "recordingFilterWav": "WAV 音訊",
+      "recordingFilterMp3": "MP3 音訊",
+      "archiveTitle": "匯出歷史記錄",
+      "archiveFilter": "ZIP 壓縮檔"
+    },
+    "showMore": "展開",
+    "showLess": "收合",
+    "selected_one": "已選 {{count}} 筆",
+    "selected_other": "已選 {{count}} 筆",
+    "deleteAll": {
+      "action": "全部刪除…",
+      "title": "要刪除全部歷史記錄嗎？",
+      "description": "所有記錄和它們的錄音都會從這台電腦上移除，無法復原。",
+      "confirm": "全部刪除"
+    },
+    "answer": {
+      "show": "查看回答",
+      "close": "完成"
+    },
+    "copied": "已複製",
+    "selectAll": "全選",
+    "deselectAll": "取消全選",
+    "stopSelecting": "結束選取",
+    "player": {
+      "play": "播放錄音",
+      "pause": "暫停",
+      "position": "播放進度",
+      "loadFailed": "無法播放這段錄音"
+    },
+    "deleteSelected": {
+      "title_one": "要刪除選取的 {{count}} 筆記錄嗎？",
+      "title_other": "要刪除選取的 {{count}} 筆記錄嗎？",
+      "description": "這些記錄和它們的錄音都會從這台電腦上移除，無法復原。"
+    },
+    "noneOfKind": "還沒有這一類的記錄",
+    "notInserted": "未插入",
+    "entryNotFound": "對應的歷史記錄已被移除",
+    "editing": {
+      "title": "編輯記錄",
+      "description": "修改聽寫出的文字。開啟詞彙學習後，VoiceDeck 會在本機依據你的修改提議詞典詞條。",
+      "field": "聽寫內容",
+      "save": "儲存"
+    }
+  },
+  "dictionary": {
+    "add": "加入詞條",
+    "filter": "詞條類別",
+    "filters": {
+      "all": "全部",
+      "manual": "手動",
+      "learned": "學習",
+      "learnedWithPending": "學習 ({{count}})"
+    },
+    "sources": {
+      "manual": "手動",
+      "learned": "學習"
+    },
+    "search": "搜尋",
+    "noMatch": "沒有符合的詞條",
+    "edit": "編輯 {{word}}",
+    "remove": "移除 {{word}}",
+    "empty": {
+      "all": {
+        "title": "還沒有詞條",
+        "description": "加入人名和術語，讓它們照你的寫法出現"
+      },
+      "manual": {
+        "title": "還沒有手動加入的詞條",
+        "description": "加入人名和術語，讓它們照你的寫法出現"
+      },
+      "learned": {
+        "title": "還沒有學習的詞條",
+        "description": "VoiceDeck 從你的修正裡學到的詞會出現在這裡"
+      }
+    },
+    "adding": {
+      "title": "加入詞條",
+      "description": "VoiceDeck 會完全照你在這裡寫的樣子輸出它。",
+      "field": "詞語或人名",
+      "known": "詞典裡已經有這個詞了",
+      "cancel": "取消"
+    },
+    "editing": {
+      "title": "編輯詞條",
+      "description": "修改詞條寫法，或設定會自動替換的常見誤辨識。",
+      "save": "儲存"
+    },
+    "aliases": {
+      "label": "常見誤辨識（選填）",
+      "description": "辨識到這些寫法時，會自動替換為上方的標準寫法。",
+      "placeholder": "輸入常見誤辨識後按 Enter",
+      "add": "加入",
+      "remove": "移除別名 {{alias}}"
+    },
+    "closeSearch": "關閉搜尋",
+    "more": "更多",
+    "select": "選取",
+    "stopSelecting": "結束選取",
+    "selectAll": "全選",
+    "deselectAll": "取消全選",
+    "delete": "刪除",
+    "cancel": "取消",
+    "selected_one": "已選 {{count}} 個",
+    "selected_other": "已選 {{count}} 個",
+    "deleteAll": {
+      "action": "全部刪除…",
+      "title": "要刪除全部詞條嗎？",
+      "description": "手動加入和學習的詞條都會被移除，無法復原。",
+      "confirm": "全部刪除"
+    },
+    "deleteSelected": {
+      "title_one": "要刪除選取的 {{count}} 個詞條嗎？",
+      "title_other": "要刪除選取的 {{count}} 個詞條嗎？",
+      "description": "刪除後無法復原。"
+    },
+    "pending": {
+      "title": "待確認 ({{count}})",
+      "description": "採納後會加入詞典，拒絕後以後不再提議。",
+      "seenCount_one": "出現 {{count}} 次",
+      "seenCount_other": "出現 {{count}} 次",
+      "sources": {
+        "llm-correction": "來自辨識修正",
+        "history-edit": "來自歷史修改"
+      },
+      "sourceHistory": "檢視來源歷史",
+      "accept": "採納",
+      "reject": "拒絕",
+      "aliasConflict": "無法採納：這個聽成的寫法已是詞典裡的詞條，合併會把它替換掉"
+    },
+    "learnedWords": {
+      "title": "已學詞條 ({{count}})"
+    },
+    "unavailable": {
+      "title": "無法開啟詞典",
+      "description": "聽寫仍可正常使用，但暫時無法檢視或編輯詞典。{{reason}}"
+    },
+    "learningUnavailable": {
+      "title": "無法開啟學習資料",
+      "description": "暫時無法載入待確認詞條。{{reason}}"
+    },
+    "clearLearning": {
+      "action": "清除全部學習資料…",
+      "button": "清除全部學習資料",
+      "title": "要清除全部學習資料嗎？",
+      "description": "所有學到的詞條、待確認建議、觀察記錄與已拒絕記錄都會被移除，手動加入的詞條不受影響。此操作無法復原。",
+      "confirm": "清除學習資料"
+    },
+    "import": {
+      "action": "批次匯入…",
+      "dialogTitle": "匯入詞典",
+      "filterName": "詞典檔案（TXT、CSV）",
+      "preview": {
+        "title": "匯入詞典",
+        "file": "{{name}}（{{format}}）",
+        "new": "新增",
+        "duplicate": "重複",
+        "errors": "格式錯誤",
+        "duplicateMergeNote": "不會覆蓋既有詞條，將為 {{merged}} 個既有詞條合併新別名或補齊語言標籤。",
+        "duplicateSkipNote": "重複詞條與現有詞典一致，匯入時將略過，不會覆蓋。",
+        "firstEntryTitle": "首筆將匯入的資料",
+        "formatHint": "CSV 欄順序：寫法、別名（多個以 | 分隔）、語言（可留空）。僅固定標題 canonical,aliases,language,source 會自動略過。",
+        "errorListTitle": "格式錯誤的行",
+        "errorLine": "第 {{line}} 行",
+        "moreErrors": "…另有 {{count}} 處錯誤未展開",
+        "nothingToImport": "沒有可新增或更新的詞條。",
+        "confirm": "確認匯入",
+        "importing": "正在匯入…"
+      },
+      "succeeded": {
+        "added_one": "已匯入 {{count}} 個詞條",
+        "added_other": "已匯入 {{count}} 個詞條",
+        "merged_one": "已更新 {{count}} 個既有詞條",
+        "merged_other": "已更新 {{count}} 個既有詞條",
+        "addedAndMerged": "已新增 {{added}} 個詞條，並合併更新 {{merged}} 個既有詞條"
+      },
+      "errors": {
+        "invalidEncoding": "檔案不是 UTF-8 編碼，請先轉換為 UTF-8 後再試。",
+        "fileTooLarge": "檔案過大，無法匯入。",
+        "unsupportedFormat": "僅支援匯入 TXT 與 CSV 檔案。",
+        "malformedCsv": "CSV 引號格式錯誤",
+        "tooManyColumns": "欄數過多（最多 4 欄）",
+        "emptyCanonical": "詞條寫法為空",
+        "invalidLanguage": "語言標籤格式無效",
+        "invalidSource": "來源值無效（僅支援 manual 或 learned）"
+      }
+    },
+    "export": {
+      "csv": "匯出為 CSV…",
+      "txt": "匯出為 TXT…",
+      "csvTitle": "匯出詞典為 CSV",
+      "csvFilter": "CSV 檔案",
+      "txtTitle": "匯出詞典為 TXT",
+      "txtFilter": "純文字檔案",
+      "exported": "詞典已匯出"
+    }
+  },
+  "settings": {
+    "title": "設定",
+    "close": "關閉",
+    "sections": {
+      "general": "一般",
+      "dictation": "聽寫",
+      "speech": "語音辨識",
+      "llm": "智慧處理",
+      "advanced": "進階",
+      "about": "關於"
+    },
+    "groups": {
+      "language": "語言",
+      "recording": "錄音",
+      "theme": "主題",
+      "application": "應用程式",
+      "updates": "更新",
+      "reset": "重置",
+      "speechModels": "語音辨識模型",
+      "languageModels": "語言模型",
+      "shortcuts": "快速鍵",
+      "dictation": "聽寫",
+      "textCleanup": "文字整理",
+      "translation": "語音翻譯",
+      "ask": "隨便問",
+      "correction": "辨識後修正",
+      "history": "錄音與歷史",
+      "learning": "詞彙學習",
+      "inserting": "插入文字",
+      "pasteRestore": "剪貼簿還原",
+      "primaryRecognition": "語音辨識",
+      "fallbackRecognition": "失敗時備選",
+      "shortcutBehavior": "衝突提醒",
+      "appearanceAndDisplay": "外觀與顯示",
+      "sound": "聲音",
+      "output": "輸出"
+    },
+    "interfaceLanguage": {
+      "title": "介面語言",
+      "description": "VoiceDeck 介面顯示的語言",
+      "system": "跟隨系統",
+      "noMatch": "沒有符合的語言。",
+      "names": {
+        "en": "英文",
+        "zh-CN": "簡體中文",
+        "zh-TW": "繁體中文"
+      }
+    },
+    "reset": {
+      "title": "還原初始設定",
+      "description": "語言、主題、更新，以及視窗的大小和位置",
+      "action": "還原預設…",
+      "confirmTitle": "要還原預設設定嗎？",
+      "confirmDescription": "語言、主題和更新設定會還原為預設值，視窗會回到原來的大小和位置。",
+      "confirm": "還原",
+      "cancel": "取消"
+    },
+    "theme": {
+      "title": "配色",
+      "description": "淺色、深色，或跟隨系統",
+      "system": "跟隨系統",
+      "light": "淺色",
+      "dark": "深色"
+    },
+    "version": {
+      "title": "版本"
+    },
+    "updates": {
+      "automatic": {
+        "title": "自動更新",
+        "description": "在背景檢查新版本"
+      },
+      "manual": {
+        "title": "手動檢查"
+      },
+      "check": "檢查更新…"
+    },
+    "models": {
+      "groups": {
+        "local": {
+          "title": "本機執行的模型",
+          "description": "下載到本機、離線執行，可隨時刪除"
+        },
+        "system": {
+          "title": "系統提供的模型",
+          "description": "由系統提供與管理，可在下方檢視並下載所需語言的語音資源"
+        },
+        "cloud": {
+          "title": "雲端執行的模型",
+          "description": "使用你的 API 金鑰線上執行，無需下載"
+        }
+      },
+      "none": {
+        "title": "還沒有可下載的模型",
+        "description": "可下載到本機、用於離線辨識的模型會列在這裡"
+      },
+      "cancel": "取消",
+      "download": "下載",
+      "import": {
+        "action": "匯入…",
+        "importing": "正在匯入…",
+        "dialogTitle": "選擇包含 {{name}} 的資料夾",
+        "succeeded": "已匯入 {{name}}",
+        "errors": {
+          "missingFiles": "所選資料夾中缺少必要的模型檔案（{{files}}）",
+          "notFound": "找不到所需的模型檔案",
+          "checksumMismatch": "所選模型檔案的雜湊值或大小不符",
+          "alreadyExists": "此模型目前正在使用或正在下載中",
+          "modelStore": "無法匯入此模型，請確認檔案完整無損後再試",
+          "storage": "無法讀取或複製模型檔案，請檢查權限與磁碟可用空間",
+          "unsupported": "此模型不支援從本機檔案匯入"
+        }
+      },
+      "installed": "{{name}} 已就緒",
+      "inUse": "使用中",
+      "use": "使用",
+      "delete": "刪除",
+      "providedBySystem": "由系統提供",
+      "cloud": "雲端執行",
+      "systemNames": {
+        "system-speech": "系統語音辨識",
+        "system-llm": "系統語言模型",
+        "system-translate": "系統翻譯"
+      },
+      "detailsWithStatus": "{{details}} · {{status}}",
+      "details_one": "{{size}} MB · {{count}} 種語言",
+      "details_other": "{{size}} MB · {{count}} 種語言",
+      "systemDetails_one": "由系統提供 · {{count}} 種語言",
+      "systemDetails_other": "由系統提供 · {{count}} 種語言",
+      "cloudDetails_one": "雲端執行 · {{count}} 種語言",
+      "cloudDetails_other": "雲端執行 · {{count}} 種語言",
+      "status": {
+        "available": "可用",
+        "needsSecret": "需要金鑰",
+        "keySaved": "金鑰已設定"
+      },
+      "kind": {
+        "local": "本機",
+        "system": "系統",
+        "cloud": "雲端"
+      },
+      "secret": {
+        "add": "填寫金鑰…",
+        "replace": "替換金鑰…",
+        "remove": "刪除金鑰",
+        "addTitle": "為 {{name}} 填寫金鑰",
+        "replaceTitle": "替換 {{name}} 的金鑰",
+        "addDescription": "金鑰會儲存在系統鑰匙圈中，儲存後不會再次顯示原文。",
+        "replaceDescription": "金鑰已設定。輸入新金鑰將替換原金鑰。",
+        "field": "API 金鑰",
+        "placeholder": "輸入 API 金鑰",
+        "replacePlaceholder": "輸入新的 API 金鑰",
+        "save": "儲存金鑰",
+        "cancel": "取消",
+        "saved": "已儲存 {{name}} 的金鑰",
+        "removed": "已刪除 {{name}} 的金鑰",
+        "removeConfirm": {
+          "title": "要刪除 {{name}} 的金鑰嗎？",
+          "description": "刪除後，需要重新填寫金鑰才能使用這個雲端模型。",
+          "confirm": "刪除金鑰",
+          "cancel": "取消"
+        }
+      },
+      "compatibility": {
+        "unsupportedLanguages": "{{model}} 不支援 {{languages}}。請移除不支援的語言，或改用其他模型。",
+        "tooManyLanguages": "{{model}} 一次最多支援 {{max}} 種語言。請減少聽寫語言，或改用其他模型。",
+        "unsupportedCombination": "{{model}} 不支援目前的語言組合。請調整聽寫語言，或改用其他模型。"
+      },
+      "systemAssets": {
+        "title": "語言語音資源",
+        "checking": "正在檢查系統語音資源…",
+        "unavailable": "系統語音辨識需要 macOS {{version}} 或以上版本。",
+        "noLanguages": "請先在聽寫設定中選擇辨識語言，再檢視對應的語音資源。",
+        "downloadingLabel": "下載中…",
+        "installed": "{{language}}的系統語音資源已就緒",
+        "status": {
+          "installed": "已安裝",
+          "downloadable": "可下載",
+          "downloading": "下載中",
+          "unsupported": "不支援",
+          "downloaded": "已就緒"
+        },
+        "slots": {
+          "summary": "已預約 {{used}} / {{max}}",
+          "manage": "管理名額…",
+          "manageTitle": "已預約的語音資源",
+          "manageDescription": "系統最多同時預約 {{max}} 種語言（目前 {{used}} / {{max}}）。釋放後，系統可能會在儲存空間不足時清理對應的語音資源。",
+          "fullTitle": "語音資源名額已滿",
+          "fullDescription": "系統最多同時預約 {{max}} 種語言（目前 {{used}} / {{max}}）。請先選擇一個語言釋放名額，再下載{{language}}。",
+          "readyToDownload": "已有空餘名額（{{used}} / {{max}}），現在可以下載{{language}}。",
+          "empty": "目前沒有已預約的語言。",
+          "release": "釋放",
+          "released": "已釋放{{language}}的預約名額",
+          "continueDownload": "下載{{language}}",
+          "close": "關閉"
+        },
+        "managedNote": "系統語音套件由作業系統託管，僅在你主動點擊下載時取得，不會在背景靜默下載。",
+        "managedNoteWithSlots": "語音套件由系統託管，僅在你點擊右側下載按鈕時取得；本應用程式最多可保留 {{max}} 個預約名額（目前已用 {{used}} / {{max}}），釋放名額後檔案由系統在需要空間時自動清理。",
+        "firstLanguageOnly": "僅辨識語言清單中的第一種語言。"
+      },
+      "deleteConfirm": {
+        "title": "要刪除 {{name}} 嗎？",
+        "description": "刪除後要重新下載才能使用。",
+        "confirm": "刪除",
+        "cancel": "取消"
+      },
+      "keep": {
+        "title": "模型留在記憶體",
+        "description": "留在記憶體時開口就能辨識，移出記憶體能騰出空間，模型不會被刪除",
+        "always": "一直留在記憶體",
+        "minutes": "閒置 {{count}} 分鐘後移出記憶體",
+        "idleMinutes": "閒置 {{count}} 分鐘後移出",
+        "immediate": "立即"
+      },
+      "location": "存放位置",
+      "searchPlaceholder": "搜尋模型",
+      "searchClear": "清除搜尋",
+      "noSearchResults": "沒有符合的模型",
+      "systemProvidedShort": "系統提供",
+      "languagesCount_one": "{{count}} 種語言",
+      "languagesCount_other": "{{count}} 種語言",
+      "progress": {
+        "downloadingWithTotal": "下載中 {{percent}}% / {{total}}",
+        "downloading": "下載中 {{percent}}%",
+        "verifying": "正在驗證…",
+        "unpacking": "正在解壓縮…"
+      },
+      "inlineDelete": {
+        "confirm": "確認刪除",
+        "cancel": "取消",
+        "deleted": "已刪除 {{name}}"
+      },
+      "emptyEngine": {
+        "local": "目前沒有可用的本機模型",
+        "cloud": "目前沒有可用的雲端服務",
+        "llm": "目前沒有可用的語言模型"
+      },
+      "engine": {
+        "title": "語音辨識供應商",
+        "placeholder": "選擇供應商",
+        "options": {
+          "system": "系統語音辨識",
+          "local": "本機模型",
+          "cloud": "雲端供應商"
+        },
+        "unavailable": {
+          "unsupportedPlatform": "目前系統不支援",
+          "osVersionTooOld": "需要 macOS {{version}} 或以上版本",
+          "noModels": "目前沒有可用模型",
+          "notDownloaded": "尚未下載本機模型",
+          "localModelNotSelected": "尚未選擇本機模型",
+          "cloudNotConfigured": "尚未設定雲端服務商",
+          "cloudModelNotSelected": "尚未選擇雲端模型",
+          "needsSecret": "尚未設定 API 金鑰",
+          "sameAsPrimary": "已作為主選",
+          "alreadyInFallback": "已在備選清單中",
+          "noReadyModel": "目前沒有就緒模型"
+        },
+        "description": "選擇由系統內建、本機模型或雲端服務完成語音轉文字",
+        "optionDescriptions": {
+          "system": "使用系統內建語音辨識，無須下載大模型",
+          "local": "在本機離線執行，語音不離開這台電腦",
+          "cloud": "使用自己的 API 金鑰接入雲端辨識服務"
+        }
+      },
+      "cloudProvider": {
+        "configure": "設定",
+        "modelUnset": "待選模型",
+        "searchPlaceholder": "搜尋供應商",
+        "noSearchResults": "沒有符合的供應商",
+        "dialogTitle": "設定 {{name}}",
+        "dialogDescription_one": "支援 {{count}} 種語言。設定此服務商的金鑰、模型與介面位址。",
+        "dialogDescription_other": "支援 {{count}} 種語言。設定此服務商的金鑰、模型與介面位址。",
+        "apiKeyLabel": "API 金鑰",
+        "apiKeyPlaceholder": "輸入 API 金鑰",
+        "apiKeySavedPlaceholder": "已儲存金鑰，留空保持不變",
+        "apiKeyClearedPlaceholder": "儲存後將刪除已儲存的金鑰",
+        "apiKeyHint": "金鑰儲存在系統鑰匙圈中，儲存後不會再次顯示原文。",
+        "apiKeyClearHint": "儲存後將從系統鑰匙圈移除此服務商的金鑰。",
+        "clearApiKey": "清除金鑰",
+        "keepApiKey": "保留原金鑰",
+        "modelLabel": "模型",
+        "presetModelsLabel": "預設：",
+        "modelPlaceholder": "輸入模型名稱，或點選下方預設",
+        "regionLabel": "地區",
+        "regionPlaceholder": "選擇地區",
+        "customRegionOption": "自訂位址",
+        "endpointLabel": "介面位址",
+        "endpointPlaceholder": "輸入 ws:// 或 wss:// 位址",
+        "endpointInvalid": "請輸入有效的 ws:// 或 wss:// 位址，勿包含使用者名稱或密碼。",
+        "restoreDefaultEndpoint": "恢復預設",
+        "save": "儲存",
+        "cancel": "取消",
+        "saved": "已儲存 {{name}} 設定"
+      },
+      "fallback": {
+        "toggle": "失敗時改用備選",
+        "listLabel": "備選順序",
+        "moveUp": "上移{{name}}",
+        "moveDown": "下移{{name}}",
+        "remove": "移除{{name}}",
+        "removedOnPrimaryChange": "已切換主供應商，並從備選清單中移除",
+        "description": "主供應商辨識失敗時，依序自動嘗試下一個備選項",
+        "addCandidate": "新增備選",
+        "chooseEngine": "選擇引擎",
+        "chooseLocalModel": "選擇本機模型",
+        "chooseCloudModel": "選擇雲端服務",
+        "notDownloaded": "尚未下載"
+      },
+      "llm": {
+        "sectionTitle": "語言模型（翻譯、修正、問答用）",
+        "usedBy": "{{roles}}使用中",
+        "localSize": "{{size}} MB",
+        "capabilities": {
+          "correct": "修正",
+          "translate": "翻譯",
+          "ask": "問答"
+        },
+        "shortUsage": {
+          "correct": "僅修正",
+          "translate": "僅翻譯",
+          "ask": "僅問答"
+        },
+        "usage": {
+          "correct": "僅用於修正",
+          "translate": "僅用於翻譯",
+          "ask": "僅用於問答",
+          "both": "修正與翻譯",
+          "correctAsk": "修正與問答",
+          "translateAsk": "翻譯與問答",
+          "all": "修正、翻譯與問答"
+        },
+        "recommended": {
+          "correct": "推薦用於修正",
+          "translate": "推薦用於翻譯",
+          "ask": "推薦用於問答",
+          "both": "推薦用於修正與翻譯",
+          "correctAsk": "推薦用於修正與問答",
+          "translateAsk": "推薦用於翻譯與問答",
+          "all": "推薦用於修正、翻譯與問答"
+        },
+        "custom": {
+          "rowTitle": "自訂語言模型",
+          "rowDescription": "連接雲端介面或本機模型服務（相容聊天補全介面）",
+          "addButton": "新增模型",
+          "addTitle": "新增語言模型",
+          "addDialogDescription": "可先選預設自動填入位址與推薦模型名稱，隨時可改為任意模型。",
+          "editTitle": "編輯語言模型",
+          "editDescription": "修改介面位址、模型名稱、API 金鑰或用途。",
+          "edit": "編輯",
+          "localServiceTag": "本機服務",
+          "cloudApiTag": "雲端介面",
+          "noKey": "無金鑰",
+          "presetLabel": "預設",
+          "presetCustom": "自訂",
+          "presetCustomDescription": "手動填寫任意相容介面位址",
+          "nameLabel": "顯示名稱（選填）",
+          "namePlaceholder": "留空則顯示模型名稱",
+          "endpointLabel": "介面位址",
+          "endpointPlaceholder": "https://api.example.com/v1 或 http://localhost:11434/v1",
+          "endpointPreview": "實際請求：{{url}}",
+          "endpointInvalid": "請輸入有效的 http:// 或 https:// 位址，且不要在位址中寫入帳號或密碼。",
+          "modelLabel": "模型名稱",
+          "modelPlaceholder": "輸入服務端辨識的模型名稱",
+          "apiKeyLabel": "API 金鑰（選填）",
+          "apiKeyPlaceholder": "選填，本機模型服務可留空",
+          "apiKeySavedPlaceholder": "已儲存金鑰，留空保持不變；輸入新金鑰將替換",
+          "apiKeyClearedPlaceholder": "儲存後將從鑰匙圈移除已儲存的金鑰",
+          "apiKeyHint": "金鑰儲存在系統鑰匙圈中，不寫入設定檔。",
+          "apiKeyClearHint": "儲存後將從系統鑰匙圈中移除已儲存的金鑰。",
+          "clearApiKey": "清除金鑰",
+          "keepApiKey": "保留原金鑰",
+          "capabilitiesLabel": "用途",
+          "capabilitiesRequired": "請至少選擇一種用途。",
+          "testConnection": "測試連線",
+          "cancelTest": "取消測試",
+          "testing": "正在測試連線…",
+          "testSucceeded": "連線成功",
+          "testSucceededWithLatency": "連線成功（{{ms}} ms）",
+          "testErrors": {
+            "invalidEndpoint": "介面位址格式不正確，請檢查是否以 http:// 或 https:// 開頭。",
+            "unreachable": "位址無法連線，請檢查介面位址、網路連線，或確認本機模型服務已啟動。",
+            "timeout": "連線逾時，服務未及時回應，請檢查位址與網路。",
+            "authenticationFailed": "金鑰不正確或沒有權限，請檢查 API 金鑰是否填寫正確。",
+            "modelNotFound": "模型名稱不存在或尚未於服務中載入，請檢查模型名稱是否拼寫正確。",
+            "rateLimited": "請求過於頻繁或額度不足，請稍後再試。",
+            "serviceError": "服務回傳了錯誤，請檢查介面位址、模型名稱與相容協定是否正確。",
+            "serviceErrorWithDetail": "服務回傳了錯誤：{{detail}}",
+            "cancelled": "已取消測試連線。"
+          },
+          "cancel": "取消",
+          "save": "儲存",
+          "added": "已新增 {{name}}",
+          "updated": "已更新 {{name}}",
+          "deleted": "已刪除 {{name}}",
+          "deleteConfirm": {
+            "title": "要刪除 {{name}} 嗎？",
+            "description": "刪除後將移除此模型設定以及儲存在鑰匙圈中的金鑰，且無法復原。",
+            "confirm": "刪除",
+            "cancel": "取消"
+          }
+        },
+        "picker": {
+          "placeholder": "選擇模型",
+          "selectedUnavailableNotice": "所選語言模型目前無法使用，請改選其他模型，或在「模型」中設定。",
+          "none": "目前沒有可用的語言模型。",
+          "noAvailable": "目前沒有可用的語言模型，請先在「模型」中設定。",
+          "openModels": "前往設定語言模型"
+        },
+        "switchInModels": "前往語言模型設定",
+        "summaryUnset": "尚未選擇",
+        "summaryUnavailable": "{{name}}（目前無法使用）",
+        "assignments": {
+          "title": "智慧模型",
+          "noneAvailable": "尚無可用模型",
+          "roles": {
+            "correct": {
+              "title": "辨識後修正",
+              "description": "修正聽寫結果中的錯別字與標點"
+            },
+            "translate": {
+              "title": "語音翻譯",
+              "description": "將口述內容翻譯為目標語言"
+            },
+            "ask": {
+              "title": "隨便問",
+              "description": "在懸浮卡片中回答口述問題"
+            }
+          },
+          "defaultModel": {
+            "title": "預設語言模型",
+            "description": "辨識後修正、語音翻譯與隨便問預設共用此模型"
+          },
+          "perFeature": {
+            "title": "依功能單獨指定",
+            "description": "需要為修正、翻譯或問答分別選不同模型時開啟"
+          }
+        },
+        "library": {
+          "title": "模型庫",
+          "sourceLabel": "模型來源",
+          "sourceDescription": "下載本機模型、接入雲端或本機介面，或檢視系統內建模型",
+          "configureAction": "前往設定模型",
+          "configured": "已設定",
+          "presets": "常用服務"
+        },
+        "sources": {
+          "local": "本機模型",
+          "system": "系統內建",
+          "remote": "雲端與本機服務"
+        },
+        "sourceDescriptions": {
+          "local": "下載後在本機離線執行，文字不離開這台電腦",
+          "remote": "接入雲端介面或本機執行的模型服務",
+          "system": "使用系統內建能力，是否可用取決於目前系統與裝置支援"
+        },
+        "emptyBySource": {
+          "local": "尚無可下載的本機語言模型",
+          "system": "目前系統沒有內建的語言模型",
+          "remote": "還沒有新增雲端或本機介面模型"
+        }
+      },
+      "tabs": {
+        "label": "模型分類",
+        "speech": "語音辨識",
+        "language": "語言模型"
+      },
+      "localSections": {
+        "onThisComputer": "在這台電腦上",
+        "matchingLanguages": "符合你的語言",
+        "available": "可下載",
+        "partialLanguages": "支援部分語言",
+        "paused": "已暫停 {{percent}}%",
+        "pausedWithBytes": "已暫停 {{percent}}% · {{downloaded}} / {{total}}",
+        "pausedBytesOnly": "已暫停 · {{downloaded}}",
+        "pause": "暫停",
+        "resume": "繼續",
+        "discard": "捨棄"
+      }
+    },
+    "dictation": {
+      "languages": {
+        "title": "辨識語言",
+        "noMatch": "找不到語言",
+        "search": "搜尋語言",
+        "separator": "、",
+        "remove": "移除",
+        "edit": "編輯…",
+        "cancel": "取消",
+        "done": "完成",
+        "none": "還沒有選",
+        "summary": "{{names}}等 {{count}} 種",
+        "add": "加入語言",
+        "addAction": "加入",
+        "dialog": "只選一種時辨識最準，選多種時會自動判斷你說的是哪種",
+        "addHint": "可以同時選擇多種"
+      },
+      "microphone": {
+        "title": "麥克風",
+        "description": "從哪裡錄你的聲音",
+        "system": "系統預設",
+        "disconnected": "已中斷連線的麥克風"
+      },
+      "shortcut": {
+        "modes": {
+          "hold-to-talk": "按住說話",
+          "toggle-on-press": "按一下開始，再按一下結束",
+          "double-tap-toggle": "連按兩下開始和結束"
+        },
+        "emoji": "用 Fn 聽寫時，按 Fn + E 開啟表情與符號",
+        "portalLimitations": "目前桌面工作階段要求快速鍵包含主鍵。僅按修飾鍵的快速鍵、連按兩下以及錄音中按 Esc 取消在此工作階段中無法使用。",
+        "recorder": {
+          "changeLabel": "變更快速鍵",
+          "recordingLabel": "正在錄製快速鍵",
+          "notSet": "未設定",
+          "errors": {
+            "modifierOnlyUnsupported": "目前桌面工作階段要求快速鍵包含主鍵，不支援僅按修飾鍵",
+            "needsModifier": "此按鍵需要搭配修飾鍵使用",
+            "needsNonShiftModifier": "輸入或編輯鍵需要搭配 Ctrl、Alt 或 Win/Super/⌘",
+            "capsLockOnlyAlone": "大寫鎖定只能單獨作為快速鍵",
+            "shiftAloneUnsupported": "不能單獨使用 Shift 作為快速鍵",
+            "fnUnsupported": "目前系統無法監聽 Fn 鍵",
+            "fnReplacedKey": "在 macOS 上，Fn 不能與倒退鍵、方向鍵或 Return 組合",
+            "keyUnsupportedOnPlatform": "目前平台不支援將此按鍵設為快速鍵",
+            "duplicateModifierSide": "目前桌面工作階段無法區分同一修飾鍵的左右兩側",
+            "mouseSideUnsupported": "目前桌面工作階段不支援滑鼠側鍵",
+            "bareEscapeUnsupported": "單獨按 Esc 保留用於取消操作",
+            "duplicateShortcut": "這個快速鍵已被其他功能使用"
+          }
+        },
+        "keyRow": {
+          "title": "聽寫快速鍵",
+          "description": "在任意應用程式中按下此快速鍵開始或結束聽寫"
+        },
+        "behaviorRow": {
+          "title": "快速鍵行為",
+          "description": "選擇按鍵切換、按住說話或雙擊切換錄音"
+        }
+      },
+      "sharedNotice": {
+        "title": "快速鍵衝突提醒",
+        "description": "其他應用程式也在用這個快速鍵時，在膠囊上提醒"
+      },
+      "fillers": {
+        "title": "去掉填充詞",
+        "description": "去掉「uh」「hmm」這類聲音"
+      },
+      "audioRetention": {
+        "title": "錄音保留",
+        "description": "在這台電腦上儲存聽寫錄音，方便在歷史中播放或匯出",
+        "off": "不儲存",
+        "days_one": "保留 {{count}} 天",
+        "days_other": "保留 {{count}} 天",
+        "forever": "一直保留",
+        "disableConfirm": {
+          "title": "要停止儲存錄音嗎？",
+          "description": "這台電腦上已儲存的錄音會立即刪除，歷史記錄裡的文字仍會保留，無法復原。",
+          "confirm": "刪除錄音並關閉",
+          "cancel": "取消"
+        }
+      },
+      "keys": {
+        "fn": "Fn",
+        "caps-lock": "大寫鎖定",
+        "left-shift": "左 ⇧",
+        "right-shift": "右 ⇧",
+        "left-control": "左 ⌃",
+        "right-control": "右 ⌃",
+        "left-alt": "左 ⌥",
+        "right-alt": "右 ⌥",
+        "left-meta": "左 ⌘",
+        "right-meta": "右 ⌘",
+        "mouse-side-forward": "滑鼠前進鍵",
+        "mouse-side-back": "滑鼠後退鍵"
+      },
+      "output": {
+        "title": "出字方式",
+        "description": "游標處即時顯示、邊說邊出，或者說完一次寫入",
+        "options": {
+          "live": "即時顯示",
+          "while-speaking": "邊說邊出",
+          "at-the-end": "說完再出"
+        },
+        "optionDescriptions": {
+          "live": "文字會邊說邊出現，辨識過程中可能被改寫，某些應用程式裡可能不穩定。",
+          "while-speaking": "每次停頓後插入已確定的段落。",
+          "at-the-end": "說完後一次插入全部文字。"
+        },
+        "liveNotice": "文字會在游標處邊說邊出現，暫定部分可能被改寫，在某些應用程式裡可能不穩定。"
+      },
+      "chineseScript": {
+        "title": "簡繁轉換",
+        "description": "辨識出的中文用簡體還是繁體",
+        "options": {
+          "as-transcribed": "保持原樣",
+          "simplified": "簡體",
+          "traditional-taiwan": "繁體（台灣）",
+          "traditional-hong-kong": "繁體（香港）"
+        }
+      },
+      "keysByName": {
+        "fn": "Fn",
+        "caps-lock": "大寫鎖定",
+        "left-shift": "左 Shift",
+        "right-shift": "右 Shift",
+        "left-control": "左 Ctrl",
+        "right-control": "右 Ctrl",
+        "left-alt": "左 Alt",
+        "right-alt": "右 Alt",
+        "left-meta": "左 Win",
+        "right-meta": "右 Win",
+        "mouse-side-forward": "滑鼠前進鍵",
+        "mouse-side-back": "滑鼠後退鍵"
+      },
+      "keysOnLinux": {
+        "left-meta": "左 Super",
+        "right-meta": "右 Super"
+      },
+      "keysUnsided": {
+        "control": "Ctrl",
+        "alt": "Alt",
+        "shift": "Shift",
+        "meta": "Super"
+      },
+      "namedKeys": {
+        "space": "空白鍵",
+        "return": "Enter",
+        "tab": "Tab",
+        "escape": "Esc",
+        "backspace": "倒退鍵",
+        "delete": "Delete",
+        "insert": "Insert",
+        "home": "Home",
+        "end": "End",
+        "pageup": "Page Up",
+        "pagedown": "Page Down",
+        "arrowleft": "←",
+        "arrowright": "→",
+        "arrowup": "↑",
+        "arrowdown": "↓",
+        "printscreen": "螢幕截圖鍵",
+        "scrolllock": "Scroll Lock",
+        "pause": "Pause",
+        "contextmenu": "選單鍵",
+        "help": "輔助說明鍵"
+      },
+      "audioExportFormat": {
+        "title": "錄音保存格式",
+        "description": "新錄音保存到本機的音訊格式；匯出時保持檔案原格式，不重新轉檔",
+        "options": {
+          "wav": "WAV (.wav)",
+          "mp3": "MP3 (.mp3)"
+        },
+        "optionDescriptions": {
+          "wav": "無損音訊，相容性最佳",
+          "mp3": "壓縮體積更小"
+        }
+      }
+    },
+    "inserting": {
+      "method": {
+        "title": "插入方式",
+        "description": "聽寫的文字怎麼進入你正在輸入的應用程式",
+        "options": {
+          "paste-with-clipboard-restore": "貼上後還原剪貼簿",
+          "paste-keeping-text": "貼上並保留在剪貼簿",
+          "simulated-typing": "逐字輸入",
+          "copy-only": "只複製"
+        },
+        "copyUnavailable": "目前桌面工作階段不支援背景存取剪貼簿，無法使用只複製",
+        "backgroundClipboardNotice": "目前桌面工作階段不支援背景存取剪貼簿。貼上方式會自動改為逐字輸入，「只複製」無法使用。"
+      },
+      "pasteShortcut": {
+        "title": "貼上快速鍵",
+        "description": "貼上插入文字時傳送的按鍵組合",
+        "options": {
+          "standard": "系統標準貼上",
+          "ctrl-shift-v": "Ctrl+Shift+V",
+          "shift-insert": "Shift+Insert"
+        },
+        "optionDescriptions": {
+          "standard": "使用目前系統的標準貼上快速鍵",
+          "ctrl-shift-v": "適用於使用 Ctrl+Shift+V 貼上的終端機",
+          "shift-insert": "適用於使用 Shift+Insert 貼上的終端機或編輯器"
+        }
+      },
+      "waits": {
+        "default": "預設",
+        "quietAfterReadMs": {
+          "title": "讀取後還原",
+          "description": "應用程式讀取文字後等待的毫秒數"
+        },
+        "unreadTimeoutMs": {
+          "title": "無人讀取時還原",
+          "description": "等待應用程式讀取文字的毫秒數"
+        },
+        "afterFailedPasteMs": {
+          "title": "貼上失敗後保留",
+          "description": "文字留在剪貼簿上的毫秒數"
+        },
+        "unitMs": "毫秒"
+      },
+      "outputMode": {
+        "title": "輸出方式",
+        "description": "聽寫出的文字要如何送到目前使用中的應用程式",
+        "options": {
+          "paste": "剪貼簿貼上",
+          "typing": "逐字輸入",
+          "copy": "僅複製到剪貼簿"
+        },
+        "optionDescriptions": {
+          "paste": "速度最快，支援所有字元",
+          "typing": "模擬打字直接輸入，不改動剪貼簿",
+          "copy": "不自動插入，手動按貼上鍵輸入"
+        }
+      },
+      "keepInClipboard": {
+        "title": "同時保留在剪貼簿",
+        "description": "開啟後將聽寫出的文字留在剪貼簿；關閉時貼上後自動還原原本的剪貼簿內容"
+      }
+    },
+    "fillers": {
+      "custom": {
+        "title": "你的填充詞",
+        "description": "每行一個，任何語言裡都會去掉",
+        "placeholder": "每行輸入一個要去掉的填充詞"
+      }
+    },
+    "correction": {
+      "enabled": {
+        "title": "開啟辨識後修正",
+        "description": "聽寫結束後，用語言模型修正辨識錯誤與標點"
+      },
+      "inactive": {
+        "noModelSelected": "已開啟修正，選擇一個可用的語言模型後才會生效。",
+        "emptyPrompt": "已開啟修正，但提示詞為空，現在不會生效。"
+      },
+      "model": {
+        "title": "修正模型",
+        "description": "用於修正辨識結果的語言模型",
+        "loading": "正在檢查可用的語言模型…",
+        "none": "這台電腦上沒有可用的語言模型。",
+        "local": "在本機執行",
+        "unavailable": "無法使用"
+      },
+      "prompt": {
+        "title": "修正提示詞",
+        "description": "告訴語言模型如何修正辨識出的文字",
+        "reset": "還原初始值"
+      }
+    },
+    "learning": {
+      "enabled": {
+        "title": "詞彙學習",
+        "description": "在本機從辨識後修正的改動和你在歷史裡的手動修改中學習詞彙，都會先進入「待確認」，經你採納才加入詞典，不上傳任何文字"
+      }
+    },
+    "shortcuts": {
+      "actions": {
+        "dictate": "聽寫",
+        "translate": "翻譯",
+        "ask": "隨便問"
+      },
+      "triggerModeLabel": "{{action}}觸發方式",
+      "recorder": {
+        "title": "{{action}}快速鍵",
+        "pressNew": "請按下新的快速鍵…",
+        "quickPick": "也可以直接選：",
+        "cancel": "取消",
+        "edit": "編輯",
+        "description": "按下鍵盤按鍵可設定快速鍵，按下 ⌫ 按鍵可清除快速鍵。",
+        "reset": "重置",
+        "save": "儲存"
+      },
+      "columns": {
+        "action": "功能",
+        "key": "快速鍵",
+        "trigger": "觸發方式"
+      },
+      "modeLabels": {
+        "hold-to-talk": "按住說話",
+        "toggle-on-press": "按鍵切換",
+        "double-tap-toggle": "雙擊切換"
+      }
+    },
+    "translation": {
+      "shortcut": {
+        "title": "翻譯快速鍵",
+        "description": "按下後口述內容，自動翻譯為目標語言並直接輸出"
+      },
+      "targetLanguage": {
+        "title": "目標語言",
+        "none": "尚未選擇",
+        "choose": "選擇…",
+        "change": "變更…",
+        "clear": "清除",
+        "dialog": "口述辨識後的文字會先翻譯成這種語言，再插入到游標處"
+      },
+      "model": {
+        "title": "翻譯模型",
+        "description": "用於翻譯口述內容的模型"
+      },
+      "systemNotice": {
+        "notInstalled": "尚未安裝{{languages}}與目標語言的離線翻譯套件，請前往「系統設定 → 一般 → 語言與地區 → 翻譯語言⋯」下載",
+        "unsupported": "系統翻譯不支援{{languages}}與所選目標語言之間的翻譯。",
+        "notInstalledAndUnsupported": "尚未安裝{{missing}}的離線翻譯套件（請前往「系統設定 → 一般 → 語言與地區 → 翻譯語言⋯」下載），且系統翻譯不支援{{unsupported}}。"
+      }
+    },
+    "ask": {
+      "shortcut": {
+        "title": "隨便問快速鍵",
+        "description": "按下後語音提問，在懸浮卡片中檢視回答"
+      },
+      "model": {
+        "title": "問答模型",
+        "description": "用於回答問題的語言模型"
+      }
+    },
+    "sound": {
+      "muteWhileRecording": {
+        "title": "錄製時靜音",
+        "description": "開始錄音時暫時靜音其他應用程式的聲音"
+      },
+      "cue": {
+        "title": "提示音",
+        "description": "開始與結束錄音時播放提示音"
+      },
+      "outputDevice": {
+        "title": "輸出裝置",
+        "description": "用於播放提示音與錄音播放的揚聲器或耳機",
+        "system": "系統預設",
+        "disconnected": "已中斷連線的輸出裝置"
+      },
+      "volume": {
+        "title": "音量",
+        "description": "調整錄製提示音的音量大小"
+      }
+    },
+    "history": {
+      "enabled": {
+        "title": "保存歷史紀錄",
+        "description": "在本機保留聽寫歷史，方便查閱與播放"
+      },
+      "recordingsFolder": {
+        "title": "錄音存放位置",
+        "defaultDescription": "保存聽寫錄音的本機預設資料夾",
+        "reveal": {
+          "macos": "在 Finder 中開啟錄音資料夾",
+          "windows": "在檔案總管中開啟錄音資料夾",
+          "other": "開啟錄音資料夾"
+        }
+      },
+      "clear": {
+        "title": "清除歷史紀錄",
+        "description": "刪除本機保存的全部歷史紀錄與錄音檔案",
+        "action": "清除…",
+        "confirmTitle": "要清除全部歷史紀錄嗎？",
+        "confirmDescription": "本機保存的全部聽寫歷史與錄音將被移除，且無法復原。",
+        "confirm": "清除",
+        "cancel": "取消",
+        "cleared": "歷史紀錄已清除"
+      },
+      "retention": {
+        "title": "歷史紀錄保留",
+        "description": "超過期限的歷史文字會自動清理，避免紀錄越積越多",
+        "days_one": "保留 {{count}} 天",
+        "days_other": "保留 {{count}} 天",
+        "oneYear": "保留 1 年",
+        "forever": "一直保留"
+      }
+    },
+    "advanced": {
+      "app": {
+        "startHidden": {
+          "title": "隱藏啟動",
+          "description": "啟動時在背景執行，不主動顯示主視窗"
+        },
+        "launchAtLogin": {
+          "title": "開機啟動",
+          "description": "登入系統時自動啟動 VoiceDeck"
+        },
+        "showTrayIcon": {
+          "title": "顯示系統列圖示",
+          "description": "在選單列或系統匣顯示常駐圖示"
+        },
+        "overlay": {
+          "title": "懸浮視窗",
+          "description": "錄音或辨識時顯示懸浮狀態膠囊"
+        },
+        "overlayPosition": {
+          "title": "懸浮視窗位置",
+          "description": "懸浮狀態膠囊在螢幕上的顯示位置",
+          "options": {
+            "bottom": "螢幕底部",
+            "top": "螢幕頂部"
+          }
+        },
+        "unloadModel": {
+          "title": "卸載模型",
+          "description": "本機模型閒置一段時間後自動移出記憶體以釋放空間"
+        }
+      }
+    }
+  },
+  "updates": {
+    "notes": "更新內容",
+    "checking": {
+      "title": "正在檢查更新…"
+    },
+    "unavailable": {
+      "title": "無法檢查更新",
+      "description": "此版本不會檢查更新。"
+    },
+    "latest": {
+      "title": "已是最新版本",
+      "description": "VoiceDeck {{version}} 是最新版本。"
+    },
+    "available": {
+      "title": "VoiceDeck {{version}} 現已可用",
+      "description": "新版本可以下載了。"
+    },
+    "downloading": {
+      "title": "正在下載 VoiceDeck {{version}}…"
+    },
+    "ready": {
+      "title": "VoiceDeck {{version}} 已準備好安裝",
+      "description": "重新啟動 VoiceDeck 即可完成更新。"
+    },
+    "failed": {
+      "title": "更新失敗",
+      "description": "請檢查網路連線後再試一次。"
+    },
+    "actions": {
+      "ok": "好",
+      "download": "下載",
+      "later": "稍後",
+      "skip": "略過此版本",
+      "restart": "重新啟動",
+      "cancel": "取消"
+    }
+  },
+  "native": {
+    "menu": {
+      "about": "關於 {{name}}",
+      "checkForUpdates": "檢查更新…",
+      "settings": "設定…",
+      "services": "服務",
+      "hide": "隱藏 {{name}}",
+      "hideOthers": "隱藏其他",
+      "showAll": "顯示全部",
+      "quit": "結束 {{name}}",
+      "file": "檔案",
+      "closeWindow": "關閉視窗",
+      "edit": "編輯",
+      "undo": "還原",
+      "redo": "重做",
+      "cut": "剪下",
+      "copy": "複製",
+      "paste": "貼上",
+      "selectAll": "全選",
+      "view": "顯示方式",
+      "home": "首頁",
+      "history": "歷史",
+      "dictionary": "詞典",
+      "fullscreen": "切換全螢幕",
+      "window": "視窗",
+      "minimize": "縮到最小",
+      "zoom": "縮放",
+      "bringAllToFront": "將所有視窗移至最前",
+      "help": "輔助說明",
+      "feedback": "意見回饋…",
+      "openLogsFolder": "開啟日誌資料夾"
+    },
+    "tray": {
+      "startDictation": "開始聽寫",
+      "startDictationWithShortcut": "開始聽寫（{{shortcut}}）",
+      "stopDictation": "停止聽寫",
+      "stopDictationWithShortcut": "停止聽寫（{{shortcut}}）",
+      "processing": "正在處理…",
+      "translate": "翻譯",
+      "translateWithShortcut": "翻譯（{{shortcut}}）",
+      "ask": "隨便問",
+      "askWithShortcut": "隨便問（{{shortcut}}）",
+      "pauseShortcuts": "暫停快速鍵",
+      "resumeShortcuts": "恢復快速鍵",
+      "show": "開啟主視窗",
+      "settings": "設定…",
+      "history": "歷史",
+      "checkForUpdates": "檢查更新…",
+      "openLogsFolder": "開啟日誌資料夾",
+      "about": "關於 {{name}}",
+      "quit": "結束 {{name}}",
+      "tooltipListening": "{{name}} — 正在聆聽",
+      "tooltipProcessing": "{{name}} — 正在處理",
+      "tooltipPaused": "{{name}} — 快速鍵已暫停"
+    },
+    "shortcuts": {
+      "dictate": "聽寫快速鍵",
+      "translate": "翻譯快速鍵",
+      "ask": "隨便問快速鍵",
+      "other": "聽寫快速鍵（{{id}}）"
+    }
+  },
+  "nativeOnMacos": {
+    "menu": {
+      "copy": "拷貝"
+    }
+  },
+  "dictation": {
+    "failed": "文字沒能插入",
+    "savedToHistory": "{{reason}}，文字已儲存到歷史記錄",
+    "failedWithOriginal": "處理失敗，原文未插入",
+    "copyOriginal": "複製原文",
+    "originalCopied": "已複製原文",
+    "modelMissing": "先下載一個語音模型才能聽寫",
+    "modeNotReady": {
+      "targetLanguageMissing": "請先在設定中選擇翻譯目標語言",
+      "llmModelMissing": "請先在設定中選擇翻譯所用的語言模型",
+      "llmModelUnavailable": "所選的翻譯語言模型目前無法使用，請在設定中更換",
+      "llmModelLoading": "語言模型正在載入中，請稍後再試",
+      "ask": {
+        "llmModelMissing": "請先在設定中選擇隨便問所用的語言模型",
+        "llmModelUnavailable": "所選的隨便問語言模型目前無法使用，請在設定中更換"
+      }
+    },
+    "error": "聽寫出了問題",
+    "permissions": {
+      "title": "聽寫還缺權限",
+      "description": "允許以後才能用快速鍵聽寫",
+      "later": "稍後",
+      "readyTitle": "權限都已允許",
+      "readyDescription": "現在可以用快速鍵聽寫了",
+      "done": "完成"
+    },
+    "shortcutsStopped": "聽寫快速鍵失效了",
+    "openSettings": "開啟設定",
+    "retry": "重試",
+    "capsule": {
+      "listening": "正在聽",
+      "transcribing": "正在辨識",
+      "polishing": "正在整理",
+      "translating": "正在翻譯",
+      "copied": "已複製",
+      "copiedCommandV": "已複製，⌘V 貼上",
+      "copiedCtrlV": "已複製，Ctrl+V 貼上",
+      "copiedCtrlShiftV": "已複製，Ctrl+Shift+V 貼上",
+      "copiedShiftInsert": "已複製，Shift+Insert 貼上",
+      "noModel": "還沒有語音模型",
+      "modeNotReady": "請先設定翻譯",
+      "modeNotReadyAsk": "請先設定隨便問",
+      "llmModelLoading": "語言模型載入中",
+      "microphoneNoSignal": "麥克風沒有聲音",
+      "shared": "快速鍵可能被其他應用程式佔用",
+      "errors": {
+        "validation": "設定有誤，請檢查",
+        "notFound": "找不到所需內容",
+        "alreadyExists": "該內容已存在",
+        "permissionDenied": "缺少系統權限",
+        "audioDevice": "麥克風無法使用",
+        "asrEngine": "語音辨識失敗",
+        "llmEngine": "文字處理失敗",
+        "textInjection": "文字沒能插入",
+        "hotkey": "快速鍵無法使用",
+        "storage": "本機檔案讀寫失敗",
+        "secretStore": "鑰匙圈讀寫失敗",
+        "secretMissing": "缺少 API 金鑰",
+        "authenticationFailed": "API 金鑰無效",
+        "modelStore": "模型異常，請重試",
+        "systemSpeechAssetMissing": "缺少系統語音資源",
+        "systemSpeechQuotaFull": "系統語音名額已滿",
+        "systemSpeechUnsupportedOsVersion": "系統辨識需 macOS {{version}}+",
+        "systemTranslationUnsupportedOsVersion": "系統翻譯需 macOS {{version}}+",
+        "systemTranslationLanguagePackMissing": "缺少系統翻譯語言套件",
+        "systemTranslationUnsupportedLanguage": "系統翻譯不支援此語言",
+        "checksumMismatch": "模型檔案不符，請重試或更新應用程式",
+        "network": "網路中斷，請重試",
+        "rateLimited": "請求過於頻繁",
+        "timeout": "請求逾時，請重試",
+        "cancelled": "已取消",
+        "unsupported": "目前裝置不支援",
+        "unsupportedLanguage": "模型不支援目前語言",
+        "unsupportedLanguageCombination": "模型不支援這些語言",
+        "unsupportedLanguageVariants": "系統語音不支援同語言多地區",
+        "internal": "應用程式內部出錯",
+        "other": "出了點問題，請重試",
+        "permissions": {
+          "microphone": "需要麥克風權限",
+          "accessibility": "需要輔助使用權限",
+          "inputMonitoring": "需要輸入監控權限",
+          "systemAudio": "需要系統音訊權限",
+          "portalGlobalShortcuts": "快速鍵授權被拒絕",
+          "portalRemoteInput": "遠端輸入授權被拒絕"
+        }
+      }
+    },
+    "unavailable": "聽寫沒能啟動"
+  },
+  "askCard": {
+    "thinking": "正在思考…",
+    "copyAnswer": "複製回答",
+    "copyQuestion": "複製問題",
+    "copied": "已複製",
+    "close": "關閉",
+    "truncated": "回答較長，已截斷。",
+    "failed": "無法取得回答",
+    "openSettings": "開啟設定"
+  },
+  "onboarding": {
+    "back": "上一步",
+    "continue": "繼續",
+    "finish": "開始使用",
+    "language": {
+      "title": "說話代替打字，任何應用程式都能用",
+      "description": "先選好你聽寫時說的語言",
+      "missing": "至少選一種聽寫語言才能繼續"
+    },
+    "permissions": {
+      "title_one": "開啟這項權限，馬上就好",
+      "title_other": "開啟權限，馬上就好",
+      "description_one": "系統要先徵得你的同意，應用程式才能使用這項權限",
+      "description_other": "系統要先徵得你的同意，應用程式才能聽你說話、替你輸入",
+      "group_one": "權限",
+      "group_other": "權限",
+      "allowed": "已允許",
+      "allow": "允許",
+      "turnOn": "在系統設定裡開啟 VoiceDeck，然後回到這裡",
+      "missing_one": "允許這項權限後才能繼續",
+      "missing_other": "全部允許後才能繼續",
+      "microphone": {
+        "title": "麥克風",
+        "description": "讓 VoiceDeck 聽到你的聲音，聲音只在這台電腦上轉成文字，不會上傳"
+      },
+      "accessibility": {
+        "title": "輔助使用",
+        "description": "讓快速鍵在所有應用程式裡都能用，並把文字輸入到游標處"
+      },
+      "inputMonitoring": {
+        "title": "輸入監控",
+        "description": "讓快速鍵在所有應用程式裡都能用"
+      },
+      "systemAudio": {
+        "title": "系統聲音",
+        "description": "讓 VoiceDeck 聽到這台電腦播放的聲音，聲音只在這台電腦上轉成文字，不會上傳"
+      },
+      "portalGlobalShortcuts": {
+        "title": "全域快速鍵",
+        "description": "透過系統桌面授權讓快速鍵在所有應用程式裡都能用，可在桌面環境的系統設定中管理"
+      },
+      "portalRemoteInput": {
+        "title": "遠端輸入",
+        "description": "透過系統桌面授權傳送鍵盤輸入、把文字輸入到游標處，可在桌面環境的系統設定中管理或撤銷"
+      }
+    },
+    "shortcut": {
+      "title": "一個快速鍵，在任何應用程式裡說話",
+      "description": "選一種你順手的方式，之後可以在設定裡改",
+      "group": "開始和結束",
+      "missing": "選一種開始方式才能繼續",
+      "portalHint": "目前桌面工作階段需使用組合快速鍵，不支援連按兩下與錄音中按 Esc 取消。",
+      "steps": {
+        "click": "點一下要輸入的地方",
+        "start": {
+          "toggle-on-press": "按一下 <keys/> 說話",
+          "hold-to-talk": "按住 <keys/> 說話",
+          "double-tap-toggle": "連按兩下 <keys/> 說話"
+        },
+        "end": {
+          "toggle-on-press": "再按一下就出字",
+          "hold-to-talk": "放開就出字",
+          "double-tap-toggle": "再連按兩下就出字"
+        }
+      }
+    },
+    "model": {
+      "title": "選擇語音模型",
+      "description": "語音模型在這台電腦上把你的話變成文字",
+      "missing": "下載一個模型才能繼續",
+      "missingChoose": "選擇一個模型才能繼續",
+      "downloading": "下載時可以接著往下走"
+    },
+    "try": {
+      "title": "來試一下",
+      "description": "點進下面的輸入框，說一句話",
+      "placeholder": "你說的話會出現在這裡",
+      "start": {
+        "toggle-on-press": "按一下 <keys/>，開始說話",
+        "hold-to-talk": "按住 <keys/>，開始說話",
+        "double-tap-toggle": "連按兩下 <keys/>，開始說話"
+      },
+      "speaking": {
+        "toggle-on-press": "說完再按一下 <keys/>",
+        "hold-to-talk": "說完放開 <keys/>",
+        "double-tap-toggle": "說完再連按兩下 <keys/>"
+      },
+      "working": "正在辨識…",
+      "done": "成功了！你說的話已經打進來了",
+      "notTyped": "文字沒打進來，先點一下輸入框再試",
+      "failed": "沒有成功：{{message}}",
+      "noModel": "模型還在下載，下載完就能試",
+      "progress": "模型下載中 {{percent}}%",
+      "silent": "沒聽到你說話，再試一次，說完整的一句"
+    },
+    "done": {
+      "title": "一切就緒",
+      "description": "在任何應用程式裡用 <keys/> 就能說話",
+      "languages": "聽寫語言",
+      "model": "語音模型",
+      "shortcut": "開始方式",
+      "hint": "這些都可以隨時在設定裡改"
+    }
+  },
+  "errors": {
+    "validation": "設定有誤，請檢查後再試",
+    "notFound": "找不到要用的內容",
+    "alreadyExists": "已經有同樣的內容了",
+    "permissionDenied": "缺少系統權限",
+    "audioDevice": "麥克風用不了，請檢查麥克風",
+    "asrEngine": "語音辨識出錯了，請再試一次",
+    "llmEngine": "文字處理出錯了，請再試一次",
+    "textInjection": "文字沒能寫進目前的應用程式",
+    "hotkey": "快速鍵設定不了，請換一個",
+    "storage": "讀寫本機檔案失敗",
+    "secretStore": "讀寫鑰匙圈失敗",
+    "secretMissing": "使用這項服務需要先填入 API 金鑰，請在設定中加入",
+    "authenticationFailed": "API 金鑰驗證失敗，請在設定中檢查後再試一次",
+    "modelStore": "模型下載或本機檔案出了問題，請稍後再試",
+    "systemSpeechAssetMissing": "系統尚未安裝這種語言的語音資源，請在「設定 → 模型」中下載",
+    "systemSpeechQuotaFull": "系統語音資源名額已滿，請先在「設定 → 模型」中釋放一個已預約的語言",
+    "systemSpeechUnsupportedOsVersion": "系統語音辨識需要 macOS {{version}} 或以上版本",
+    "systemTranslationUnsupportedOsVersion": "系統翻譯需要 macOS {{version}} 或以上版本",
+    "systemTranslationLanguagePackMissing": "尚未安裝此語言配對的系統翻譯語言套件，請前往「系統設定 → 一般 → 語言與地區 → 翻譯語言⋯」下載",
+    "systemTranslationUnsupportedLanguage": "系統翻譯不支援目前的來源語言或目標語言",
+    "checksumMismatch": "下載的模型檔案與目前版本清單不符，可能是檔案損壞或下載來源已更新。請重試，若仍失敗請更新應用程式",
+    "network": "網路連線失敗或下載中斷，請檢查網路後重試",
+    "rateLimited": "請求太頻繁，請稍後再試",
+    "timeout": "等太久沒有回應，請再試一次",
+    "cancelled": "已取消",
+    "unsupported": "這台電腦不支援這個功能",
+    "unsupportedLanguage": "所選語音模型不支援目前的聽寫語言",
+    "unsupportedLanguageCombination": "所選語音模型不支援同時辨識這些語言",
+    "unsupportedLanguageVariants": "系統語音一次只能使用同一語言的一種書寫形式或地區，請只保留其中一種或改用其他模型",
+    "internal": "應用程式內部出錯了，請再試一次",
+    "other": "出了點問題，請再試一次",
+    "unknown": "出了點問題，請再試一次",
+    "permissions": {
+      "microphone": "需要麥克風權限",
+      "accessibility": "需要輔助使用權限",
+      "inputMonitoring": "需要輸入監控權限",
+      "systemAudio": "需要系統音訊錄製權限",
+      "portalGlobalShortcuts": "全域快速鍵授權被拒絕。請在重新跳出提示時允許，或在桌面環境的系統設定中開啟",
+      "portalRemoteInput": "遠端輸入授權被拒絕。請在下次跳出提示時允許鍵盤輸入，或在桌面環境的系統設定中開啟"
+    },
+    "llmUnavailable": {
+      "helperMissing": "目前版本不支援此模型",
+      "unsupportedOsVersion": "需要更新的系統版本",
+      "systemTranslationUnsupportedOsVersion": "系統翻譯需要 macOS {{version}} 或以上版本",
+      "featureDisabled": "尚未在系統設定中開啟",
+      "unsupportedHardware": "這台電腦的硬體不支援此模型",
+      "modelNotReady": "系統模型正在準備中，尚未就緒",
+      "secretMissing": "需要 API 金鑰",
+      "other": "暫時無法使用"
+    },
+    "systemAudioUnavailable": {
+      "unsupportedOsVersion": "需要更新的系統版本",
+      "unsupportedPlatform": "目前平台不支援",
+      "other": "暫時無法使用"
+    }
+  },
+  "prompts": {
+    "correction": "修正以下語音聽寫文字中的辨識錯誤（聽錯的詞、同音錯別字、錯字與標點），並去除無實際含義的猶豫詞、口頭禪與停頓語氣詞。保留原文語言、含義、語氣與所有實意內容，不要補充資訊、摘要或回答問題。只輸出修正後的文字。",
+    "translation": "將以下語音聽寫文字翻譯為 BCP 47 標籤 {target_language} 對應的語言。保留原意、格式與語氣，不要加上解釋、註解或引號。只輸出翻譯後的文字。",
+    "ask": "用與提問相同的語言簡潔清楚地回答使用者的語音問題，直接輸出純文字，不要加上多餘的開場白。"
+  }
+}

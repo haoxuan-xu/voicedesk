@@ -1,0 +1,82 @@
+{
+  "testFiles": [
+    "src/active_monitor/tests.rs",
+    "src/app_behavior_tests.rs",
+    "src/ask_card/tests.rs",
+    "src/capsule/tests.rs",
+    "src/dictation/cloud_asr/migration_tests.rs",
+    "src/dictation/cloud_asr/tests.rs",
+    "src/dictation/custom_llm/migration_tests.rs",
+    "src/dictation/custom_llm/preset_params_tests.rs",
+    "src/dictation/custom_llm/probe_tests.rs",
+    "src/dictation/custom_llm/tests.rs",
+    "src/dictation/file_dialog/tests.rs",
+    "src/dictation/history_export/mp3_tests.rs",
+    "src/dictation/history_export/tests.rs",
+    "src/dictation/history_retranscribe_tests.rs",
+    "src/dictation/history_settings_tests.rs",
+    "src/dictation/history_tests.rs",
+    "src/dictation/key_capture_tests.rs",
+    "src/dictation/llm_tests.rs",
+    "src/dictation/macos_shortcut_tests.rs",
+    "src/dictation/models_tests.rs",
+    "src/dictation/overlay_notification_tests.rs",
+    "src/dictation/overlay_tests.rs",
+    "src/dictation/privacy_and_dedup_tests.rs",
+    "src/dictation/saved_overlay_tests.rs",
+    "src/dictation/saved_sound_tests.rs",
+    "src/dictation/saved_tests.rs",
+    "src/dictation/saved_translation_tests.rs",
+    "src/dictation/system_speech_assets_tests.rs",
+    "src/dictation/tray_bridge_tests.rs",
+    "src/dictation/views_tests.rs",
+    "src/dictation/views_tests/history.rs",
+    "src/lib_tests.rs",
+    "src/logging_tests.rs",
+    "src/menu_tests.rs",
+    "src/system_notification/tests.rs",
+    "src/tray_menu_tests.rs"
+  ],
+  "facts": [
+    {
+      "file": "src/i18n.rs",
+      "number": "4",
+      "why": "length of a script subtag in the standard"
+    },
+    {
+      "file": "src/i18n.rs",
+      "number": "3",
+      "why": "number of languages in the list next to it"
+    },
+    {
+      "file": "src/capsule/mod.rs",
+      "number": "2.0",
+      "why": "half the free width, which centres the capsule"
+    },
+    {
+      "file": "src/active_monitor/mod.rs",
+      "number": "2.0",
+      "why": "half the width and height of a foreground window to compute its center point"
+    },
+    {
+      "file": "src/ask_card/mod.rs",
+      "number": "2.0",
+      "why": "half the free width, which centres the floating answer card"
+    },
+    {
+      "file": "src/dictation/history_export/time.rs",
+      "number": "4",
+      "why": "digits in a year field and end of HHMM"
+    },
+    {
+      "file": "src/dictation/history_export/time.rs",
+      "number": "6",
+      "why": "digits in HHMMSS and end of YYYYMM"
+    },
+    {
+      "file": "src/dictation/history_export/time.rs",
+      "number": "8",
+      "why": "digits in a YYYYMMDD calendar date"
+    }
+  ]
+}

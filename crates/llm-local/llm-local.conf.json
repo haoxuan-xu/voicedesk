@@ -1,0 +1,19 @@
+{
+  "handshakeTimeoutMs": 5000,
+  "availabilityTimeoutMs": 5000,
+  "loadTimeoutMs": 120000,
+  "idleTimeoutMs": 30000,
+  "threadShare": 0.5,
+  "penaltyLastN": 256,
+  "executionProviders": {
+    "macos": {
+      "llama-cpp": "gpu"
+    },
+    "windows": {
+      "llama-cpp": "cpu"
+    },
+    "linux": {
+      "llama-cpp": "cpu"
+    }
+  }
+}

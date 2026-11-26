@@ -1,0 +1,188 @@
+{
+  "thresholds": {
+    "maxErrorRateIncrease": 0.02,
+    "maxFailed": 0
+  },
+  "entries": [
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "zh",
+      "unit": "character",
+      "rate": 0.02054794520547945,
+      "recordings": 15,
+      "errors": 9,
+      "total": 438
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "yue",
+      "unit": "character",
+      "rate": 0.1839080459770115,
+      "recordings": 14,
+      "errors": 96,
+      "total": 522
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "en",
+      "unit": "word",
+      "rate": 0.05860805860805861,
+      "recordings": 15,
+      "errors": 16,
+      "total": 273
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "ja",
+      "unit": "character",
+      "rate": 0.07094594594594594,
+      "recordings": 12,
+      "errors": 42,
+      "total": 592
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "ko",
+      "unit": "word",
+      "rate": 0.23577235772357724,
+      "recordings": 13,
+      "errors": 58,
+      "total": 246
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "de",
+      "unit": "word",
+      "rate": 0.076158940397351,
+      "recordings": 15,
+      "errors": 23,
+      "total": 302
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "fr",
+      "unit": "word",
+      "rate": 0.08262108262108261,
+      "recordings": 15,
+      "errors": 29,
+      "total": 351
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "es",
+      "unit": "word",
+      "rate": 0.061971830985915494,
+      "recordings": 14,
+      "errors": 22,
+      "total": 355
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "pt",
+      "unit": "word",
+      "rate": 0.1320754716981132,
+      "recordings": 14,
+      "errors": 42,
+      "total": 318
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "it",
+      "unit": "word",
+      "rate": 0.1388888888888889,
+      "recordings": 13,
+      "errors": 40,
+      "total": 288
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "nl",
+      "unit": "word",
+      "rate": 0.17801047120418848,
+      "recordings": 15,
+      "errors": 68,
+      "total": 382
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "ru",
+      "unit": "word",
+      "rate": 0.16785714285714284,
+      "recordings": 15,
+      "errors": 47,
+      "total": 280
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "ar",
+      "unit": "word",
+      "rate": 0.33948339483394835,
+      "recordings": 15,
+      "errors": 92,
+      "total": 271
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "hi",
+      "unit": "word",
+      "rate": 0.19293478260869565,
+      "recordings": 15,
+      "errors": 71,
+      "total": 368
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "th",
+      "unit": "character",
+      "rate": 0.09535918626827718,
+      "recordings": 15,
+      "errors": 150,
+      "total": 1573
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "tr",
+      "unit": "word",
+      "rate": 0.35064935064935066,
+      "recordings": 13,
+      "errors": 81,
+      "total": 231
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "vi",
+      "unit": "word",
+      "rate": 0.11711711711711711,
+      "recordings": 15,
+      "errors": 52,
+      "total": 444
+    },
+    {
+      "model": "qwen3-asr-0.6b-int8",
+      "dataset": "read-speech",
+      "language": "id",
+      "unit": "word",
+      "rate": 0.17928286852589642,
+      "recordings": 15,
+      "errors": 45,
+      "total": 251
+    }
+  ]
+}

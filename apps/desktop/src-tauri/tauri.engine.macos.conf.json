@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "externalBin": [
+      "../../../target/installer/engine-worker",
+      "../../../target/installer/llama-cpp-llm",
+      "../../../target/installer/system-speech",
+      "../../../target/installer/system-llm",
+      "../../../target/installer/system-translate"
+    ],
+    "macOS": {
+      "frameworks": [
+        "../../../target/installer/libsherpa-onnx-c-api.dylib",
+        "../../../target/installer/libonnxruntime.dylib"
+      ]
+    }
+  }
+}

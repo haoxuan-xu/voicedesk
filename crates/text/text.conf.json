@@ -1,0 +1,11 @@
+{
+  "universalFillers": ["uh", "uhm", "umm", "uhh", "uhhh", "ehh", "ehm", "ahm", "hmm", "hm", "mmm", "хм", "ммм"],
+  "fillers": [
+    {"language": "en", "word": "um", "ordinaryIn": ["de", "pt"]},
+    {"language": "en", "word": "ah", "ordinaryIn": []},
+    {"language": "en", "word": "eh", "ordinaryIn": []},
+    {"language": "de", "word": "äh", "ordinaryIn": []},
+    {"language": "de", "word": "ähm", "ordinaryIn": []},
+    {"language": "fr", "word": "euh", "ordinaryIn": []}
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "testFiles": [
+    "src/runtime/ask_mode_tests.rs",
+    "src/runtime/audio_source_tests.rs",
+    "src/runtime/capability_tests.rs",
+    "src/runtime/cloud_and_fallback_tests.rs",
+    "src/runtime/cloud_and_fallback_tests/fallback_order.rs",
+    "src/runtime/escape_cancel_tests.rs",
+    "src/runtime/history_tests.rs",
+    "src/runtime/history_trace_tests.rs",
+    "src/runtime/idle_unload_tests.rs",
+    "src/runtime/idle_unload_tests/fakes.rs",
+    "src/runtime/learning_tests.rs",
+    "src/runtime/llm_tests.rs",
+    "src/runtime/llm_tests/cloud.rs",
+    "src/runtime/mode_shortcut_supervisor_tests.rs",
+    "src/runtime/mode_tests.rs",
+    "src/runtime/mode_tests/prompt_and_capability.rs",
+    "src/runtime/mode_tests/support.rs",
+    "src/runtime/model_setup_tests.rs",
+    "src/runtime/preload_failure_tests.rs",
+    "src/runtime/recording_tests.rs",
+    "src/runtime/request_tests.rs",
+    "src/runtime/request_tests/hotwords.rs",
+    "src/runtime/request_tests/language_filtering.rs",
+    "src/runtime/retranscribe_tests.rs",
+    "src/runtime/shortcut_pause_tests.rs",
+    "src/runtime/shortcut_recovery_tests.rs",
+    "src/runtime/sound_tests.rs",
+    "src/runtime/sound_tests/harness.rs",
+    "src/runtime/tray_trigger_tests.rs",
+    "src/voice_splitter_tests.rs",
+    "src/voice_splitter_tests/cutting.rs",
+    "src/voice_splitter_tests/latency.rs",
+    "src/voice_splitter_tests/latency_profile.rs",
+    "src/voice_splitter_tests/latency_trace.rs",
+    "src/voice_splitter_tests/quiet.rs",
+    "src/voice_splitter_tests/real.rs"
+  ],
+  "facts": [
+    {
+      "file": "src/clock.rs",
+      "number": "1000",
+      "why": "milliseconds in a second"
+    },
+    {
+      "file": "src/clock.rs",
+      "number": "86400",
+      "why": "seconds in a day"
+    }
+  ]
+}

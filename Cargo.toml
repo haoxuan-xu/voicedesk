@@ -1,0 +1,36 @@
+[workspace]
+resolver = "3"
+members = ["apps/desktop/src-tauri", "crates/*"]
+
+[workspace.package]
+edition = "2024"
+license-file = "LICENSE"
+publish = false
+
+[workspace.dependencies]
+asr-cloud = { path = "crates/asr-cloud" }
+asr-local = { path = "crates/asr-local" }
+audio = { path = "crates/audio" }
+configuration = { path = "crates/configuration" }
+dictation-api = { path = "crates/dictation-api" }
+dictation-types = { path = "crates/dictation-types" }
+engine-worker = { path = "crates/engine-worker" }
+llm-cloud = { path = "crates/llm-cloud" }
+llm-local = { path = "crates/llm-local" }
+log = "0.4.35"
+model-store = { path = "crates/model-store" }
+pipeline = { path = "crates/pipeline" }
+platform-linux = { path = "crates/platform-linux" }
+platform-macos = { path = "crates/platform-macos" }
+platform-windows = { path = "crates/platform-windows" }
+runtime = { path = "crates/runtime" }
+storage = { path = "crates/storage" }
+tauri = "2"
+text = { path = "crates/text" }
+
+# Release builds are optimised for a small binary.
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+strip = true

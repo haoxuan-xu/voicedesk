@@ -1,0 +1,175 @@
+{
+  "app": {
+    "showWindowAfterSeconds": 3,
+    "initialSettings": {
+      "startHidden": false,
+      "launchAtLogin": false,
+      "showTrayIcon": true,
+      "removeFillers": true,
+      "shortcutSharedNotice": true,
+      "showOverlay": true,
+      "overlayPosition": "bottom",
+      "correctionEnabled": false,
+      "correctionPrompt": "Fix speech recognition mistakes (misheard words, homophones, typos, and punctuation) and remove spoken hesitation sounds and meaningless filler words unless they carry real meaning. Keep the original language, meaning, and tone. Do not add information, omit meaningful content, summarize, or answer anything. Output only the corrected text.",
+      "correctionDictionaryTemplate": "Dictionary terms: {terms}",
+      "translationPrompt": "Translate the following dictated text into the language identified by BCP 47 tag {target_language}. Keep the original meaning, formatting, and tone. Do not add explanations, notes, or quotation marks. Output only the translated text.",
+      "translationDictionaryTemplate": "Dictionary terms: {terms}",
+      "askPrompt": "Answer the user's spoken question clearly and concisely in the same language as the question. Return plain text without unnecessary preamble.",
+      "askDictionaryTemplate": "Dictionary terms: {terms}",
+      "llmModel": null,
+      "learningEnabled": true
+    },
+    "keepModelLoadedChoicesSecs": [300, 900, 3600],
+    "historyRetentionChoicesDays": [7, 30, 90, 365],
+    "audioRetentionChoicesDays": [7, 30, 90],
+    "permissionPollMs": 2000,
+    "shortcutCheckAfterLaunchMs": 3000,
+    "downloadProgressIntervalMs": 33,
+    "languagesNamed": 3,
+    "onboarding": {
+      "demoBeatMs": 1600
+    },
+    "capsule": {
+      "width": 220,
+      "height": 48,
+      "bottomOffset": 24,
+      "topOffset": 16,
+      "levelIntervalMs": 33,
+      "levelFloorDb": -50,
+      "levelFullDb": -15,
+      "noticeSeconds": 3,
+      "bars": 7,
+      "barMinHeightPx": 3,
+      "dotDelayMs": 150
+    },
+    "askCard": {
+      "width": 440,
+      "minHeight": 120,
+      "maxHeight": 360,
+      "questionMaxHeight": 72,
+      "bottomOffset": 24,
+      "copiedFeedbackMs": 1500,
+      "autoScrollThresholdPx": 24
+    },
+    "home": {
+      "periodDays": 30,
+      "chartDays": 7,
+      "typingWordsPerMinute": 40
+    },
+    "history": {
+      "waveformBars": 44,
+      "waveformMinHeight": 0.16,
+      "waveformPreloadMarginPx": 120,
+      "highlightDurationMs": 2400,
+      "seekStepMs": 100,
+      "seekLargeStepMs": 5000,
+      "audioCacheEntries": 12
+    },
+    "dictionary": {
+      "maxImportBytes": 10485760,
+      "maxPreviewErrors": 50
+    },
+    "logging": {
+      "maxFileSizeBytes": 5242880,
+      "maxFiles": 5
+    },
+    "llmPresets": [
+      {
+        "id": "openai",
+        "name": "OpenAI",
+        "endpoint": "https://api.openai.com/v1/chat/completions",
+        "recommendedModel": "gpt-6-luna",
+        "maxContextTokens": 1050000,
+        "reasoningEffort": "none",
+        "legacyModelId": "openai-gpt-6-luna",
+        "legacySecretKey": "openai.api_key"
+      },
+      {
+        "id": "deepseek",
+        "name": "DeepSeek",
+        "endpoint": "https://api.deepseek.com/chat/completions",
+        "recommendedModel": "deepseek-flash",
+        "maxContextTokens": 1000000,
+        "reasoningEffort": "none",
+        "legacyModelId": "deepseek-flash",
+        "legacySecretKey": "deepseek.api_key"
+      },
+      {
+        "id": "gemini",
+        "name": "Google Gemini",
+        "endpoint": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+        "recommendedModel": "gemini-4-hydrogen",
+        "maxContextTokens": 1048576,
+        "reasoningEffort": "low",
+        "legacyModelId": "gemini-4-hydrogen",
+        "legacySecretKey": "gemini.api_key"
+      },
+      {
+        "id": "ollama",
+        "name": "Ollama",
+        "endpoint": "http://localhost:11434/v1",
+        "recommendedModel": ""
+      },
+      {
+        "id": "lm-studio",
+        "name": "LM Studio",
+        "endpoint": "http://localhost:1234/v1",
+        "recommendedModel": ""
+      }
+    ]
+  },
+  "dictation": {
+    "initialSettings": {
+      "recordingSource": "microphone",
+      "modelIdleUnloadSecs": 300,
+      "historyEnabled": true,
+      "historyRetentionDays": 90,
+      "audioRetentionDays": 30,
+      "audioFormat": "wav-pcm16",
+      "maxRecordingSecs": 600,
+      "outputTiming": "at-the-end",
+      "insertMethod": "paste-with-clipboard-restore",
+      "pasteShortcut": {
+        "macos": "standard",
+        "windows": "standard",
+        "linux": "standard",
+        "linuxWayland": "standard"
+      },
+      "muteOtherAudioWhileRecording": false,
+      "soundCueEnabled": true,
+      "soundCueVolume": 70,
+      "hotkeys": {
+        "macos": [
+          {"id": "dictate", "modifiers": ["fn"], "key": null, "triggerMode": "toggle-on-press"},
+          {"id": "translate", "modifiers": ["fn", "left-shift"], "key": null, "triggerMode": "toggle-on-press"},
+          {"id": "ask", "modifiers": ["fn"], "key": "space", "triggerMode": "toggle-on-press"}
+        ],
+        "windows": [
+          {"id": "dictate", "modifiers": ["right-alt"], "key": null, "triggerMode": "toggle-on-press"},
+          {"id": "translate", "modifiers": ["right-alt", "right-shift"], "key": null, "triggerMode": "toggle-on-press"},
+          {"id": "ask", "modifiers": ["right-alt"], "key": "space", "triggerMode": "toggle-on-press"}
+        ],
+        "linux": [
+          {"id": "dictate", "modifiers": ["right-control"], "key": null, "triggerMode": "toggle-on-press"},
+          {"id": "translate", "modifiers": ["right-control", "right-shift"], "key": null, "triggerMode": "toggle-on-press"},
+          {"id": "ask", "modifiers": ["right-control"], "key": "space", "triggerMode": "toggle-on-press"}
+        ],
+        "linuxWayland": [
+          {"id": "dictate", "modifiers": ["left-control", "left-alt"], "key": "space", "triggerMode": "toggle-on-press"},
+          {"id": "translate", "modifiers": ["left-control", "left-alt", "left-shift"], "key": "space", "triggerMode": "toggle-on-press"},
+          {"id": "ask", "modifiers": ["left-control", "left-alt"], "key": "return", "triggerMode": "toggle-on-press"}
+        ]
+      }
+    },
+    "overrides": {
+      "model-store": {
+        "localCaches": [
+          { "envVar": "HF_HUB_CACHE", "subPath": "", "filePattern": "*/blobs/{sha256}" },
+          { "envVar": "HF_HOME", "subPath": "hub", "filePattern": "*/blobs/{sha256}" },
+          { "envVar": "XDG_CACHE_HOME", "subPath": "huggingface/hub", "filePattern": "*/blobs/{sha256}" },
+          { "envVar": null, "subPath": ".cache/huggingface/hub", "filePattern": "*/blobs/{sha256}" }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "facts": [
+    {
+      "file": "src/learning.rs",
+      "number": "86400000",
+      "why": "milliseconds in a day"
+    }
+  ]
+}

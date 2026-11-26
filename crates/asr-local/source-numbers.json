@@ -1,0 +1,19 @@
+{
+  "facts": [
+    {
+      "file": "src/engine.rs",
+      "number": "1000",
+      "why": "milliseconds in a second"
+    },
+    {
+      "file": "src/sherpa_onnx_diarization.rs",
+      "number": "1000.0",
+      "why": "milliseconds in a second"
+    },
+    {
+      "file": "src/tuning.rs",
+      "number": "1000",
+      "why": "milliseconds in a second"
+    }
+  ]
+}
